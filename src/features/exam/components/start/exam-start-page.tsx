@@ -17,7 +17,10 @@ import {
 	type TimerChoice,
 	timerMinutes,
 } from "@/features/exam/utils/exam-timer";
-import { isExpired, submitIfExpired } from "@/features/exam/utils/submit-exam";
+import {
+	isExpired,
+	submitActiveIfExpired,
+} from "@/features/exam/utils/submit-exam";
 import { trackExamSubmitted } from "@/features/exam/utils/track-exam-submitted";
 import { track } from "@/lib/analytics/track";
 import useCourse from "@/lib/content/course-context";
@@ -30,6 +33,7 @@ import {
 	finishedExamSessions,
 } from "@/lib/progress/exam-session-selectors";
 import { isFirstAidExempt } from "@/lib/progress/progress-actions";
+import type { IExamSession } from "@/lib/progress/progress-schema";
 import useProgress from "@/lib/progress/use-progress";
 import randomId from "@/lib/random-id";
 
@@ -109,31 +113,32 @@ export default function ExamStartPage() {
 		const seed = randomSeed();
 		const startedAt = Date.now();
 
-		// The reducer below may run twice in development, so the expired exam is reported here, once.
-		if (running && isExpired(running, startedAt)) {
-			trackExamSubmitted(course, running, running.endsAt ?? startedAt);
-		}
+		// Another tab may have submitted the expired exam already, so it is reported only when this update does it.
+		let submitted: IExamSession | undefined;
 
 		update((current) => {
-			const previous = activeExamSession(current);
-			const settled = previous
-				? submitIfExpired(course, current, previous.id, {
-						now: startedAt,
-						makeId: randomId,
-					})
-				: current;
+			const settled = submitActiveIfExpired(course, current, {
+				now: startedAt,
+				makeId: randomId,
+			});
 
-			return startExamSession(settled, {
+			submitted = settled.submitted;
+
+			return startExamSession(settled.progress, {
 				id,
 				level,
 				seed,
 				questionIds: questionsForExam(course, level, seed, {
-					firstAidExempt: isFirstAidExempt(settled, level),
+					firstAidExempt: isFirstAidExempt(settled.progress, level),
 				}).map((question) => question.id),
 				startedAt,
 				endsAt: examEndsAt(startedAt, timerMinutes(course, level, timer)),
 			});
 		});
+
+		if (submitted) {
+			trackExamSubmitted(course, submitted, submitted.endsAt ?? startedAt);
+		}
 
 		track("exam_started", { level });
 		void navigate({ to: "/ispit/$sessionId", params: { sessionId: id } });

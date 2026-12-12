@@ -1,6 +1,7 @@
 import { useAnimationFrame } from "motion/react";
 import { useEffect, useRef, useState } from "react";
 import { getAudioContext } from "@/components/custom/visuals/shared/audio-context";
+import { takeOverSound } from "@/components/custom/visuals/shared/current-sound";
 import { playSchedule } from "@/components/custom/visuals/sound-signal-player/horn-audio";
 import {
 	type PatternId,
@@ -27,6 +28,7 @@ export function useSignalPlayer() {
 	}
 
 	function play(id: PatternId) {
+		takeOverSound(stop);
 		stop();
 		const context = getAudioContext();
 

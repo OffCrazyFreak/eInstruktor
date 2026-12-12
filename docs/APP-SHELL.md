@@ -47,7 +47,7 @@ Under `prefers-reduced-motion: reduce` the `motion-*` entrances only fade or sta
 
 ## Fixed bottom bars
 
-Mark every fixed bottom bar with `data-bottom-bar`, so the back to top button (`src/components/custom/layout/back-to-top-button.tsx`) sits above it.
+Mark every fixed bottom bar (the tab bar, the practice and exam action bars, the install banner) with `data-bottom-bar`, so the back to top button (`src/components/custom/layout/back-to-top-button.tsx`) and the toasts shown while search is open sit above it; `src/lib/bottom-bar-height.ts` measures the highest one.
 
 ## Theme
 

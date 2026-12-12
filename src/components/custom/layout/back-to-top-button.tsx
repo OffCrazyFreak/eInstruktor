@@ -7,26 +7,12 @@ import {
 	TooltipContent,
 	TooltipTrigger,
 } from "@/components/ui/tooltip";
+import bottomBarHeight from "@/lib/bottom-bar-height";
 import scrollToTop from "@/lib/scroll-to-top";
 import { cn } from "@/lib/utils";
 
 /** Far enough down that the button answers a real problem instead of nagging. */
 const THRESHOLD_PX = 600;
-
-/** A fixed bar along the bottom (the tab bar, a question action bar, the install banner) is marked with data-bottom-bar; the button sits above the highest one. */
-function bottomBarHeight(): number {
-	let height = 0;
-
-	for (const bar of document.querySelectorAll("[data-bottom-bar]")) {
-		const rect = bar.getBoundingClientRect();
-
-		if (rect.height > 0) {
-			height = Math.max(height, Math.round(window.innerHeight - rect.top));
-		}
-	}
-
-	return height;
-}
 
 /** Mounted once in the root, so every page has it; it only shows after a long scroll. */
 export default function BackToTopButton() {

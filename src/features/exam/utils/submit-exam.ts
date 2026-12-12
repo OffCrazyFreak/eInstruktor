@@ -5,8 +5,14 @@ import {
 	finishExamSession,
 	type IExamFinish,
 } from "@/lib/progress/exam-session-actions";
-import { findExamSession } from "@/lib/progress/exam-session-selectors";
-import type { IProgressState } from "@/lib/progress/progress-schema";
+import {
+	activeExamSession,
+	findExamSession,
+} from "@/lib/progress/exam-session-selectors";
+import type {
+	IExamSession,
+	IProgressState,
+} from "@/lib/progress/progress-schema";
 
 /** Scores a running exam from its stored answers and hands it in; the runner and the start screen both use it. */
 export function submitExam(
@@ -40,7 +46,7 @@ export function isExpired(
 }
 
 // An exam whose time ran out while the learner was away is a result, so it is handed in at its end time instead of being dropped.
-export function submitIfExpired(
+function submitIfExpired(
 	course: ICourse,
 	progress: IProgressState,
 	sessionId: string,
@@ -57,4 +63,23 @@ export function submitIfExpired(
 		answeredAt: now,
 		makeId,
 	});
+}
+
+/** Hands in the running exam when its time ran out, and returns it as `submitted` only when this call did the handing in. */
+export function submitActiveIfExpired(
+	course: ICourse,
+	progress: IProgressState,
+	options: { now: number; makeId: () => string },
+): { progress: IProgressState; submitted?: IExamSession } {
+	const active = activeExamSession(progress);
+
+	if (!active) {
+		return { progress };
+	}
+
+	const settled = submitIfExpired(course, progress, active.id, options);
+
+	return settled === progress
+		? { progress }
+		: { progress: settled, submitted: active };
 }

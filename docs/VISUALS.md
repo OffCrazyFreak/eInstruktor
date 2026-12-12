@@ -12,6 +12,7 @@ When you add a prop or a visual, add the prop combination to `src/features/visua
 
 - Mobile first at 375 px, SVG drawings, Motion for animation. Animations start on their own unless the reader asked for reduced motion; then they wait for the play button.
 - On iPhone the silent switch mutes the signal player's sound.
+- A player calls `takeOverSound` (`shared/current-sound.ts`) before it starts, so two sounds never play over each other.
 - Questions reuse visuals as media. Render question media with `<VisualFrame hideAnswer>` until the learner answers: every visual then leaves out the names, labels, worked results and built-in quizzes that would give the answer away, and shows only the drawing. Drop `hideAnswer` after answering to show the full visual.
 - Question media never sets a quiz mode (`identify`, `pass`, `quiz`, `drill`, `order`, `builder`): after answering, `hideAnswer` drops and the visual would ask its own second question. Use the explore props instead. When the drawing or sound itself is the correct answer (a stern light, a fog signal, a worked result) or shows nothing useful until answered, set `media.revealOnly` so it appears only after answering.
 - The pure logic in the visuals' `.ts` files has no automatic tests, so check a changed visual in the running app.

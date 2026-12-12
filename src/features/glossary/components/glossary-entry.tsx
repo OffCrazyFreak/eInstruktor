@@ -42,7 +42,7 @@ export default function GlossaryEntry({ term, opened }: IGlossaryEntryProps) {
 						to="/ucenje/$area/$lesson"
 						params={{ area: lesson.area, lesson: lesson.slug }}
 						aria-label={t("lessonLabel", { lesson: lesson.title })}
-						className="mt-1 flex w-fit items-center py-1 text-[0.86rem] font-semibold text-ocean hover:text-primary dark:text-[#4cc2ff]"
+						className="mt-1 flex min-h-11 w-fit items-center text-[0.86rem] font-semibold text-ocean hover:text-primary dark:text-[#4cc2ff]"
 					>
 						{lesson.title}
 					</Link>
