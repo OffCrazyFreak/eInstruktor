@@ -1,27 +1,26 @@
-export default function BrandMark() {
+import {
+	ARROW_FACES,
+	BRAND_MARK_VIEW_BOX,
+	WHEEL_PATH,
+} from "@/components/custom/layout/brand-mark-shape";
+
+interface IBrandMarkProps {
+	className?: string;
+}
+
+// The wood tones repeat WOOD and WOOD_LIGHT from brand-mark-shape.ts, because Tailwind needs literal class names.
+export default function BrandMark({ className = "size-8" }: IBrandMarkProps) {
 	return (
 		<svg
-			width="32"
-			height="32"
-			viewBox="0 0 32 32"
+			viewBox={BRAND_MARK_VIEW_BOX}
 			aria-hidden="true"
-			className="text-ink"
+			className={`shrink-0 text-[#7a3f1a] dark:text-[#a8622f] ${className}`}
 		>
-			<circle
-				cx="16"
-				cy="16"
-				r="15"
-				fill="none"
-				stroke="currentColor"
-				strokeWidth="2"
-			/>
-			<path d="M16 3 L19 16 L16 21 L13 16 Z" fill="#00aef3" />
-			<path d="M16 29 L13 16 L16 11 L19 16 Z" fill="currentColor" />
-			<path
-				d="M3 16 L16 13 L21 16 L16 19 Z"
-				fill="currentColor"
-				opacity="0.5"
-			/>
+			<path d={WHEEL_PATH} fill="currentColor" fillRule="evenodd" />
+
+			{ARROW_FACES.map((face) => (
+				<polygon key={face.points} points={face.points} fill={face.fill} />
+			))}
 		</svg>
 	);
 }

@@ -7,6 +7,7 @@ import {
 } from "@/components/custom/question/grade-answer";
 import QuestionFeedback from "@/components/custom/question/question-feedback";
 import RecurringBadge from "@/components/custom/question/recurring-badge";
+import ReportQuestionButton from "@/components/custom/question/report-question-button";
 import VisualFrame from "@/components/custom/visuals/visual-frame";
 import type { IQuestion } from "@/content/types";
 import { displayOptions } from "@/lib/content/option-order";
@@ -77,9 +78,13 @@ export default function QuestionView({
 		<div className={cn("space-y-4", className)}>
 			<RecurringBadge itemId={question.id} />
 
-			<p id={promptId} className="text-[1.08rem] leading-snug font-semibold">
-				{question.prompt}
-			</p>
+			<div className="flex items-start justify-between gap-2">
+				<p id={promptId} className="text-[1.08rem] leading-snug font-semibold">
+					{question.prompt}
+				</p>
+
+				<ReportQuestionButton questionId={question.id} />
+			</div>
 
 			{question.media && (revealed || !question.media.revealOnly) && (
 				<VisualFrame

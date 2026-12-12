@@ -1,0 +1,55 @@
+{
+	"drawingLabel": "Barca ormeggiata a un distributore di carburante con colonnina",
+	"board": {
+		"label": "Situazione a bordo",
+		"motor": "Motore: <b>{state, select, started {acceso} stopped {spento} other {in funzione}}</b>",
+		"passengers": "Persone: <b>{place, select, ashore {a terra} other {a bordo}}</b>"
+	},
+	"placedLabel": "Già in ordine",
+	"miss": "Secondo l'ordine della lezione ora tocca al passo {number}: <b>{step}</b> {why}",
+	"done": "{mistakes, plural, =0 {L'ordine è corretto, senza errori.} other {L'ordine è corretto. Tocchi sbagliati: {mistakes}.}}",
+	"prompt": "Tocca il passo che viene dopo ({number} di {total}). I passi da 2 a 7 seguono l'ordine della lezione; conta che siano tutti fatti prima del rifornimento.",
+	"restart": "Da capo",
+	"steps": {
+		"moor": {
+			"text": "Accosta e ormeggia bene la barca.",
+			"why": "Prima si ormeggia, solo dopo viene tutto il resto."
+		},
+		"engineOff": {
+			"text": "Spegni il motore e tutti gli apparecchi che possono fare scintille.",
+			"why": "I vapori di carburante e una sola scintilla possono provocare un incendio o un'esplosione."
+		},
+		"disembark": {
+			"text": "Fai scendere a terra le persone a bordo; sulla barca resta solo l'equipaggio.",
+			"why": "In caso di incendio o esplosione, sulla barca deve esserci il minor numero possibile di persone."
+		},
+		"noFlame": {
+			"text": "Vietato fumare e usare fiamme libere.",
+			"why": "I vapori di carburante e le fiamme libere non vanno d'accordo."
+		},
+		"extinguisher": {
+			"text": "Tieni pronto l'estintore.",
+			"why": "L'estintore è pronto prima del rifornimento, non solo quando serve."
+		},
+		"closeOpenings": {
+			"text": "Chiudi le aperture sul ponte perché i vapori non entrino all'interno.",
+			"why": "Le aperture si chiudono prima del rifornimento perché i vapori non entrino all'interno."
+		},
+		"static": {
+			"text": "Scarica l'elettricità statica (pinza di messa a terra o pistola sempre a contatto con la bocca del serbatoio).",
+			"why": "L'elettricità statica si scarica prima e durante il rifornimento."
+		},
+		"fill": {
+			"text": "Fai rifornimento. Chi comanda (voditelj) resta sempre vicino al punto di rifornimento.",
+			"why": "Fai rifornimento solo quando tutto il resto è fatto, e chi comanda non si allontana dal punto di rifornimento."
+		},
+		"ventilate": {
+			"text": "Dopo il rifornimento aera il vano motore e il vano serbatoio con l'aspiratore.",
+			"why": "I vapori vanno eliminati prima della prima scintilla all'accensione."
+		},
+		"restart": {
+			"text": "Solo allora accendi il motore e fai salire a bordo le persone.",
+			"why": "Il motore si accende solo dopo l'aerazione, e le persone salgono per ultime."
+		}
+	}
+}

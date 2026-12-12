@@ -1,0 +1,82 @@
+{
+	"modeLabel": "Tipo di motore",
+	"modes": {
+		"four-stroke": "Benzina a quattro tempi",
+		"two-stroke": "Due tempi",
+		"diesel": "Diesel"
+	},
+	"strokeNames": {
+		"intake": "Aspirazione",
+		"compression": "Compressione",
+		"power": "Espansione (tempo utile)",
+		"exhaust": "Scarico",
+		"twoStrokeCompression": "1° tempo: ricambio della carica e compressione",
+		"twoStrokePower": "2° tempo: combustione ed espansione"
+	},
+	"strokeTexts": {
+		"petrolIntake": "Il pistone scende, la valvola di aspirazione è aperta e nel cilindro entra una miscela di carburante e aria.",
+		"petrolCompression": "Il pistone sale, le due valvole sono chiuse e la miscela viene compressa.",
+		"petrolPower": "La candela accende la miscela, i gas si espandono e spingono il pistone verso il basso. Solo questo tempo produce lavoro.",
+		"exhaust": "Il pistone sale, la valvola di scarico è aperta e i gas combusti escono.",
+		"dieselIntake": "Il pistone scende e aspira solo aria. Il diesel non ha né carburatore né candela.",
+		"dieselCompression": "Il pistone comprime l'aria tanto da scaldarla fino a circa 700 °C.",
+		"dieselPower": "L'iniettore spruzza il carburante nell'aria calda, il carburante si accende da solo e spinge il pistone verso il basso.",
+		"twoStrokeCompression": "Il pistone sale. Sopra comprime la miscela, sotto nel carter entra nuova miscela.",
+		"twoStrokePower": "La candela accende la miscela e il pistone scende. In fondo si aprono i canali: i gas combusti escono e la nuova miscela entra dal carter. Non ci sono valvole."
+	},
+	"strokeLabel": "{name}: {text}",
+	"cylinderLabel": "Sezione del cilindro; la freccia indica dove va il pistone.",
+	"reveal": "Mostra quale tempo è",
+	"twoStrokeNote": "Due tempi in un giro dell'albero motore.",
+	"fourStrokeNote": "Quattro tempi in due giri dell'albero motore.",
+	"cylinder": {
+		"intake": "aspirazione",
+		"exhaust": "scarico",
+		"injector": "iniettore",
+		"sparkPlug": "candela"
+	},
+	"panel": {
+		"situationLabel": "Situazione",
+		"footnote": "La zona verde è normale secondo le indicazioni del produttore. I valori esatti dipendono dal motore; per l'esame è utile sapere che cosa indica ogni strumento e che cosa significa un cambiamento improvviso.",
+		"gaugeState": "{name}: {state, select, normal {nella zona normale} other {fuori dalla zona normale}}"
+	},
+	"gauges": {
+		"oil": {
+			"name": "Pressione dell'olio (manometro)",
+			"unit": "bar"
+		},
+		"temperature": {
+			"name": "Temperatura (termometro)",
+			"unit": "°C"
+		},
+		"rpm": {
+			"name": "Giri (contagiri)",
+			"unit": "giri/min"
+		},
+		"voltage": {
+			"name": "Tensione (voltmetro)",
+			"unit": "V"
+		},
+		"fuel": {
+			"name": "Carburante (indicatore)"
+		}
+	},
+	"situations": {
+		"normal": {
+			"label": "Tutto normale",
+			"text": "Tutte le lancette sono nel verde. Controlli il motore anche con l'udito, con la vista (fumo, getto di controllo dell'acqua) e con la mano sull'acqua in uscita."
+		},
+		"overheating": {
+			"label": "Surriscaldamento",
+			"text": "La temperatura sale. Porta il gas al minimo e guarda il getto di controllo. Se l'acqua non esce, spegni il motore e controlla la presa a mare e la girante."
+		},
+		"oil-pressure": {
+			"label": "Calo della pressione dell'olio",
+			"text": "Calo improvviso della pressione dell'olio: spegni subito il motore, altrimenti può danneggiarsi. Controlla il livello dell'olio con l'astina."
+		},
+		"charging": {
+			"label": "Tensione in calo",
+			"text": "La batteria non si ricarica. Risparmia corrente (il VHF ti serve per chiedere aiuto) e, quando è sicuro, controlla i collegamenti e la cinghia."
+		}
+	}
+}

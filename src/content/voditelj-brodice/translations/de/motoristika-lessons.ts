@@ -63,7 +63,7 @@ const lessons: ILesson[] = [
 				type: "text",
 				level: "B",
 				markdown:
-					"Der **Viertaktmotor** hat vier Takte:\n\n1. **Ansaugen**: Der Kolben geht nach unten, das Einlassventil ist offen, und das Gemisch strömt ein (beim Diesel nur Luft).\n2. **Verdichten**: Beide Ventile sind geschlossen, der Kolben geht nach oben und verdichtet.\n3. **Arbeiten (Arbeitstakt)**: Das Gemisch verbrennt, die Gase drücken den Kolben nach unten. Nur dieser Takt liefert Leistung.\n4. **Ausstoßen**: Das Auslassventil öffnet sich, der Kolben geht nach oben und schiebt die Gase hinaus.\n\nFür den ganzen Zyklus macht die Kurbelwelle zwei Umdrehungen.",
+					"Der **Viertaktmotor** hat vier Takte:\n\n1. **Ansaugen**: Der Kolben geht nach unten, das Einlassventil ist offen, und das Gemisch strömt ein (beim Diesel nur Luft).\n2. **Verdichten**: Beide Ventile sind geschlossen, der Kolben geht nach oben und verdichtet.\n3. **Expansion (Arbeitstakt)**: Das Gemisch verbrennt, die Gase drücken den Kolben nach unten. Nur dieser Takt liefert Leistung.\n4. **Ausstoßen**: Das Auslassventil öffnet sich, der Kolben geht nach oben und schiebt die Gase hinaus.\n\nFür den ganzen Zyklus macht die Kurbelwelle zwei Umdrehungen.",
 			},
 			{
 				type: "visual",
@@ -396,7 +396,7 @@ const lessons: ILesson[] = [
 					],
 					["Stahl (teurer)", "Verdünnte Kalilauge", "Ähnlich wie bei Blei"],
 					[
-						"Trocken, geschlossen, und Gel",
+						"Trocken verschlossen und Gel",
 						"Gebunden, kann nicht auslaufen",
 						"Nur saubere Anschlüsse",
 					],

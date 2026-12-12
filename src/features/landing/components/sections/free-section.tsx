@@ -9,6 +9,8 @@ import {
 } from "@/features/landing/constants/landing-content";
 import { MUTE, NAVY, OCEAN } from "@/features/landing/constants/palette";
 import { reveal } from "@/features/landing/utils/reveal";
+import { formatWrittenDay } from "@/lib/dates/format-day";
+import useAppLocale from "@/lib/i18n/use-app-locale";
 
 interface IFreeSectionProps {
 	reduce: boolean;
@@ -16,6 +18,7 @@ interface IFreeSectionProps {
 
 export default function FreeSection({ reduce }: IFreeSectionProps) {
 	const t = useTranslations("landing.pricing");
+	const locale = useAppLocale();
 
 	return (
 		<section className="relative px-5 py-12 md:px-12">
@@ -65,7 +68,9 @@ export default function FreeSection({ reduce }: IFreeSectionProps) {
 									className="pt-1 text-[0.8rem]"
 									style={{ color: "rgba(0,44,120,0.6)" }}
 								>
-									{t("footnote", { date: factsCheckedOn })}
+									{t("footnote", {
+										date: formatWrittenDay(factsCheckedOn, locale),
+									})}
 								</li>
 							</ul>
 						</div>

@@ -1,0 +1,25 @@
+{
+	"index": {
+		"eyebrow": "DOMANDE D'ESEMPIO",
+		"title": "Domande d'esempio per l'esame da skipper",
+		"intro": "Alcune domande per ogni area dell'esame, con risposta corretta e spiegazione. Puoi esercitarti gratis su tutte le domande nell'app.",
+		"breadcrumb": "Domande d'esempio"
+	},
+	"area": {
+		"title": "{area}: domande d'esempio",
+		"intro": "{shown, plural, one {# domanda} other {# domande}} su un totale di {total} dell'area «{area}». La risposta corretta è evidenziata e sotto ogni domanda c'è la spiegazione.",
+		"otherAreas": "Altre aree"
+	},
+	"question": {
+		"number": "Domanda {number}",
+		"multipleCorrect": "Più di una risposta è corretta.",
+		"correct": "Corretta",
+		"explanation": "Spiegazione:"
+	},
+	"cta": {
+		"title": "Esercitati su tutte le {total} domande",
+		"titleAll": "Esercitati su tutte le domande",
+		"body": "Gratis e senza registrazione: domande per area, simulazione d'esame ed esame orale.",
+		"button": "Esercitati ora"
+	}
+}

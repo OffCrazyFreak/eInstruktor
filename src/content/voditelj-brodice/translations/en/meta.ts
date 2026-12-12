@@ -203,7 +203,7 @@ const meta: Pick<
 				},
 				{
 					when: "2024, Poreč",
-					text: "They asked about the winds pulenat (a sudden westerly) and lebić (a stormy south-westerly). There was no plotting on the chart.",
+					text: "They asked about the winds pulenat and lebić. There was no plotting on the chart.",
 					source: "https://womoguide.de/",
 				},
 			],

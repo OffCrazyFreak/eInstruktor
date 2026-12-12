@@ -1,0 +1,63 @@
+{
+	"shapes": {
+		"ball": "pallone",
+		"cone-up": "cono, vertice in alto",
+		"cone-down": "cono, vertice in basso",
+		"diamond": "due coni uniti per le basi",
+		"hourglass": "due coni uniti per i vertici",
+		"cylinder": "cilindro"
+	},
+	"states": {
+		"anchored": {
+			"name": "Unità all'ancora",
+			"note": "Un pallone nero nella parte di prua, dove si vede meglio."
+		},
+		"not-under-command": {
+			"name": "Unità che non può governare",
+			"note": "Due palloni in verticale, come le due luci rosse di notte."
+		},
+		"aground": {
+			"name": "Unità incagliata",
+			"note": "Tre palloni in verticale."
+		},
+		"restricted-manoeuvrability": {
+			"name": "Manovrabilità limitata",
+			"note": "Pallone, doppio cono (due coni uniti per le basi), pallone. Di notte rosso, bianco, rosso."
+		},
+		"constrained-by-draught": {
+			"name": "Condizionata dall'immersione",
+			"note": "Un cilindro."
+		},
+		"fishing": {
+			"name": "Unità intenta alla pesca",
+			"note": "Due coni uniti per i vertici."
+		},
+		"motor-sailing": {
+			"name": "Barca a vela con motore",
+			"note": "Cono con il vertice in basso, a prua. Per le regole è un'unità a motore."
+		},
+		"towing": {
+			"name": "Rimorchiatore, rimorchio oltre 200 m",
+			"note": "Doppio cono (due coni uniti per le basi), sul rimorchiatore e sull'oggetto rimorchiato."
+		}
+	},
+	"hiddenMastLabel": "Segnale diurno sull'albero",
+	"quizMastLabel": "Segnale diurno: {shapes}",
+	"stateMastLabel": "{name}: {shapes}",
+	"quizPrompt": "Che cosa indica un'unità con questo segnale diurno?",
+	"stateGroup": "Stato dell'unità",
+	"explanation": "I segnali diurni sono neri e si espongono di giorno, quando i fanali non si vedono.",
+	"builder": {
+		"mastLabel": "Sulla cima: {shapes}",
+		"nothing": "niente",
+		"prompt": "Componi il segnale diurno: <b>{name}</b>",
+		"add": "Aggiungi: {shape}",
+		"undo": "Togli l'ultimo",
+		"clear": "Svuota",
+		"check": "Controlla",
+		"correct": "Giusto.",
+		"incorrect": "Non ancora.",
+		"hint": "Guarda l'ordine dall'alto in basso e il numero di forme.",
+		"next": "Segnale successivo"
+	}
+}

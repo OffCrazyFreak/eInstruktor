@@ -195,7 +195,7 @@ const lessons: ILesson[] = [
 			"Vijugava magenta crta: kabel. Isprekidana magenta crta s natpisom: cjevovod.",
 			"Iznad instalacija: zabrana sidrenja i koćarenja.",
 			"Bijela ploča s naopakim crnim sidrom na obali: ne sidri.",
-			"Crno sidro sidrište, prekriženo zabrana, sidro u okviru opasni teret.",
+			"Crno sidro sidrište, prekriženo zabrana, sidro s plamenom u okviru opasni teret.",
 			"Marina: jedrilica u krugu. Pilotska stanica: krug s okomitom crtom.",
 		],
 		source: "original",

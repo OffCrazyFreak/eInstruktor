@@ -1,0 +1,71 @@
+{
+	"question": "Quale segnale trasmetti?",
+	"progress": "Scenario {number} di {total}",
+	"score": "Corrette: {right} su {total}",
+	"next": "Scenario successivo",
+	"feedback": {
+		"correct": "Giusto.",
+		"incorrect": "No. La risposta giusta è: {answer}.",
+		"opening": "La chiamata inizia: «{opening}» {channel}"
+	},
+	"meanings": {
+		"mayday": "Soccorso: pericolo grave e imminente per la vita",
+		"pan-pan": "Urgenza: problema serio, ma nessun pericolo immediato per la vita",
+		"securite": "Sicurezza: avviso agli altri"
+	},
+	"channels": {
+		"mayday": "Canale 16, piena potenza (25 W), a tutte le stazioni.",
+		"pan-pan": "Canale 16, poi un canale di lavoro quando qualcuno risponde.",
+		"securite": "Annuncio sul canale 16, messaggio su un canale di lavoro."
+	},
+	"scenarios": {
+		"fire": {
+			"text": "Un incendio si estende sulla barca e ti prepari ad abbandonarla.",
+			"reason": "Un incendio che si estende e l'abbandono dell'unità sono un pericolo immediato per la vita."
+		},
+		"flooding": {
+			"text": "L'acqua entra nella barca.",
+			"reason": "Una via d'acqua mette a rischio l'unità e le persone: è un pericolo immediato."
+		},
+		"man-overboard": {
+			"text": "Una persona è caduta in mare.",
+			"reason": "Una persona in mare è in pericolo immediato di vita, quindi è MAYDAY."
+		},
+		"rudder": {
+			"text": "Hai perso il timone, ma la barca è stabile e nessuno è ferito.",
+			"reason": "La perdita del timone è un problema serio per cui ti serve aiuto, ma le persone non sono in pericolo immediato di vita."
+		},
+		"propeller": {
+			"text": "Hai perso l'elica, ma la barca è stabile e nessuno è ferito.",
+			"reason": "La perdita dell'elica è un problema serio, ma nessuno è in pericolo immediato di vita."
+		},
+		"engine": {
+			"text": "Il motore si è guastato e la barca è all'ancora in un posto sicuro.",
+			"reason": "Un guasto al motore in un posto sicuro è un problema serio, ma non c'è pericolo immediato per la vita."
+		},
+		"minor-fire": {
+			"text": "Sulla barca c'è un piccolo incendio.",
+			"reason": "Un piccolo incendio è urgenza. Un incendio che si estende o che non riesci a spegnere sarebbe MAYDAY."
+		},
+		"medico": {
+			"text": "Una persona dell'equipaggio ha un forte dolore al petto e fatica a respirare. È cosciente e ti serve un consiglio medico.",
+			"reason": "Una malattia grave è urgenza. A PAN PAN aggiungi MEDICO e descrivi la persona e le sue condizioni."
+		},
+		"log": {
+			"text": "Vedi un tronco che galleggia nel canale navigabile.",
+			"reason": "Il tronco è un pericolo per gli altri, ma nessuno è in difficoltà. È un avviso."
+		},
+		"buoy": {
+			"text": "Vedi una boa staccata che galleggia nel canale navigabile.",
+			"reason": "Un oggetto che galleggia è un pericolo per gli altri, ma nessuno è in difficoltà. È un avviso per la sicurezza della navigazione."
+		},
+		"loose-boat": {
+			"text": "Vedi una barca slegata nel canale.",
+			"reason": "Una barca slegata è un pericolo per gli altri, quindi è un avviso."
+		},
+		"storm": {
+			"text": "Sta arrivando un maltempo più forte del previsto.",
+			"reason": "Un maltempo più forte del previsto è un avviso agli altri."
+		}
+	}
+}

@@ -1,0 +1,15 @@
+{
+	"explainer": {
+		"title": "Come calcoliamo?",
+		"text": "Per ogni materia guardiamo le tue ultime 20 prime risposte negli esercizi e nella simulazione d'esame (le domande dentro le lezioni non contano) e quante domande hai già visto. La valutazione è «Ci sei» con almeno l'85% di risposte corrette e l'80% di domande viste. L'esame si sostiene materia per materia, quindi la valutazione complessiva segue la materia più debole."
+	},
+	"label": {
+		"premalo-podataka": "Dati insufficienti",
+		"za-pocetak": "Per iniziare",
+		"na-dobrom-putu": "Sulla buona strada",
+		"spreman": "Ci sei"
+	},
+	"accuracy": "{percent}%",
+	"target": "Obiettivo per «Ci sei»",
+	"weakest": "La più debole."
+}

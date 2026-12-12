@@ -1,6 +1,7 @@
 import { HardDrive } from "lucide-react";
 import { useTranslations } from "use-intl";
 import GoogleSignInButton from "@/components/custom/auth/google-sign-in-button";
+import SignInConsent from "@/components/custom/auth/sign-in-consent";
 
 /** The quiet note for anonymous learners; it promises only what sign-in does today. */
 export default function LocalOnlyCard() {
@@ -25,6 +26,7 @@ export default function LocalOnlyCard() {
 				{t("description")}
 			</p>
 			<GoogleSignInButton className="mt-4" />
+			<SignInConsent className="mt-2" />
 		</section>
 	);
 }

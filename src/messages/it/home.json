@@ -1,0 +1,60 @@
+{
+	"title": "La tua preparazione",
+	"loading": "Carico i tuoi progressi",
+	"allLessonsDone": {
+		"eyebrow": "TUTTE LE LEZIONI SONO FATTE",
+		"title": "Ora tocca alle domande.",
+		"link": "Agli esercizi"
+	},
+	"dateChip": {
+		"upcoming": "Esame tra {days, plural, one {{days} giorno} other {{days} giorni}}",
+		"today": "L'esame è oggi",
+		"past": "L'esame era il {date}. Superato?",
+		"passed": "Esame superato"
+	},
+	"plan": {
+		"eyebrow": "FINO ALL'ESAME",
+		"title": "{days, plural, =0 {L'esame è oggi} =1 {L'esame è domani} one {Ancora {days} giorno all'esame} other {Ancora {days} giorni all'esame}}",
+		"restHint": "Niente lezioni nuove: ripassa e riposati.",
+		"lastDaysHint": "Questo è ciò che serve di più negli ultimi giorni.",
+		"reviewDue": "Ripassa ciò che è in scadenza ({count, plural, one {{count} domanda} other {{count} domande}})",
+		"weakestSubject": "Esercitati sulla materia più debole",
+		"warmUp": "Dieci domande per scaldarti",
+		"mockExam": "Una simulazione d'esame",
+		"oralCards": "Schede per l'orale",
+		"oralCardsDue": "Schede per l'orale ({count, plural, one {{count} scheda} other {{count} schede}} da ripassare)"
+	},
+	"firstVisit": {
+		"eyebrow": "PER COMINCIARE",
+		"title": "Parti dalla prima lezione",
+		"description": "In {minutes, plural, one {# minuto} other {# minuti}} scopri quale categoria ti serve, dove iscriverti, cosa portare e com'è fatto l'esame orale.",
+		"start": "Inizia con la prima lezione",
+		"chooseLevel": "Scegli il livello",
+		"note": "Senza registrazione. I progressi restano in questo browser."
+	},
+	"readiness": {
+		"title": "Preparazione",
+		"overall": "Totale:",
+		"practiseWeakest": "Esercitati sui punti più deboli"
+	},
+	"today": {
+		"title": "OGGI",
+		"goalMet": "Obiettivo raggiunto",
+		"goalMetByLesson": "Obiettivo raggiunto: lezione completata",
+		"progress": "{answered} domande su {goal}",
+		"rule": "Un giorno vale con {goal} domande o una lezione.",
+		"thisWeek": "{count} degli ultimi 7 giorni",
+		"run": "{count, plural, one {{count} giorno} other {{count} giorni}} di fila"
+	},
+	"weakAreas": {
+		"title": "Aree deboli",
+		"empty": "Qui compaiono le aree con meno del 70% di risposte corrette, quando in quell'area hai risposto ad almeno 5 domande. Per ora non ce n'è nessuna.",
+		"stats": "{percent}% corrette su {answered} risposte"
+	},
+	"officeNotes": {
+		"title": "Cosa raccontano le persone che hanno fatto l'esame in questo ufficio",
+		"disclaimer": "Secondo i resoconti di chi ha sostenuto l'esame, non è ufficiale; dipende anche da chi esamina.",
+		"source": "Fonte: {source}",
+		"checkedOn": "Ultima verifica: {date}"
+	}
+}

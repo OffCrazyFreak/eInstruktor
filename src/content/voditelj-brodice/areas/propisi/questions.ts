@@ -677,7 +677,7 @@ const questions: IQuestion[] = [
 		type: "single",
 		prompt: "Kakav balon vuče ronilac na površini mora?",
 		options: [
-			{ id: "a", text: "Crveni, promjera najmanje 20 cm", correct: false },
+			{ id: "a", text: "Plavi, promjera najmanje 20 cm", correct: false },
 			{
 				id: "b",
 				text: "Žuti ili narančasti, promjera najmanje 30 cm",
@@ -691,7 +691,7 @@ const questions: IQuestion[] = [
 			{ id: "d", text: "Zeleni, promjera najmanje 50 cm", correct: false },
 		],
 		explanation:
-			"Podvodni ribolovac ili ronilac mora za sobom vući žuti ili narančasti balon promjera najmanje 30 cm. Kad ga vidiš, uspori i zaobiđi ga široko.",
+			"Osoba koja se bavi podvodnim ribolovom ili drugom aktivnošću pod morem mora za sobom po površini vući žutu ili narančastu plutaču promjera najmanje 30 cm (NN 72/21, čl. 51.). Kad je vidiš, uspori i zaobiđi je široko.",
 		difficulty: 2,
 		source: "original",
 	},

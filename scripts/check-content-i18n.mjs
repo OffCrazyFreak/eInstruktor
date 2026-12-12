@@ -3,10 +3,24 @@
 // `--report` lists what is missing without failing; by default only a language that is live (ENABLED_LOCALES) must be complete.
 import { createHash } from "node:crypto";
 import { readFileSync, writeFileSync } from "node:fs";
-import { LOCALES, loadModules, ROOT, TEXT_KEYS } from "./lib-load-content.mjs";
+import {
+	LOCALES,
+	loadModules,
+	OWN_KEYS,
+	ROOT,
+	TEXT_KEYS,
+} from "./lib-load-content.mjs";
 
 // A translation that is the same as its Croatian text is only suspicious above this length.
 const SAME_TEXT_LENGTH = 40;
+
+// Lists that read the same in every language (wind names, the ITU alphabet, the coast radio call signs), so a copy is correct.
+const SAME_ON_PURPOSE = new Set([
+	"N tramontana, NE bura, E levanat, SE jugo.",
+	"S oštro, SW lebić, W ponente, NW maestral.",
+	"A Alfa, B Bravo, C Charlie, D Delta, E Echo ... Z Zulu.",
+	"9AS Split radio, 9AR Rijeka radio, 9AD Dubrovnik radio",
+]);
 
 const updateHashes = process.argv.includes("--update-hashes");
 const reportOnly = process.argv.includes("--report");
@@ -34,10 +48,12 @@ function skeleton(value) {
 
 	if (value && typeof value === "object") {
 		return Object.fromEntries(
-			Object.entries(value).map(([key, inner]) => [
-				key,
-				TEXT_KEYS.has(key) ? blank(inner) : skeleton(inner),
-			]),
+			Object.entries(value)
+				.filter(([key]) => !OWN_KEYS.has(key))
+				.map(([key, inner]) => [
+					key,
+					TEXT_KEYS.has(key) ? blank(inner) : skeleton(inner),
+				]),
 		);
 	}
 
@@ -54,7 +70,7 @@ function texts(value, found = []) {
 		for (const [key, inner] of Object.entries(value)) {
 			if (TEXT_KEYS.has(key)) {
 				flat(inner, found);
-			} else {
+			} else if (!OWN_KEYS.has(key)) {
 				texts(inner, found);
 			}
 		}
@@ -109,6 +125,7 @@ const ENTITIES = [
 	{ name: "lessons", key: (item) => item.slug },
 	{ name: "questions", key: (item) => item.id },
 	{ name: "studyCards", key: (item) => item.id },
+	{ name: "glossary", key: (item) => item.id },
 	{ name: "recurringTopics", key: (item) => item.id },
 	{ name: "examOffices", key: (item) => item.id },
 ];
@@ -173,7 +190,11 @@ for (const locale of LOCALES) {
 			for (let index = 0; index < source.length; index += 1) {
 				const text = source[index];
 
-				if (text.length >= SAME_TEXT_LENGTH && text === target[index]) {
+				if (
+					text.length >= SAME_TEXT_LENGTH &&
+					text === target[index] &&
+					!SAME_ON_PURPOSE.has(text)
+				) {
 					sameAsCroatian.push(`${name}/${id}`);
 					if (process.argv.includes("--show-same")) {
 						console.log(`  same: ${name}/${id}: ${text.slice(0, 120)}`);

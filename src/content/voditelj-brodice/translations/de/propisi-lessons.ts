@@ -15,7 +15,7 @@ const lessons: ILesson[] = [
 				type: "text",
 				level: "B",
 				markdown:
-					"Die Regeln für die Schifffahrt kommen aus dem **Seegesetzbuch (Pomorski zakonik)** und den Verordnungen, die es ausführen.\n\nFür Boote sind heute zwei Verordnungen wichtig:\n\n- **Pravilnik o brodicama, čamcima i jahtama** (Verordnung über Boote, kleine Fahrzeuge und Yachten; NN 13/20, geändert durch NN 52/20): gilt seit 1. Februar 2020 für die technischen Regeln, die Fahrtgebiete (područja plovidbe), die Eintragung, die technischen Prüfungen (pregledi) und die Ausrüstung.\n- **Der alte Pravilnik o brodicama i jahtama** (Verordnung über Boote und Yachten; NN 27/05 und Änderungen): der Teil über die Besatzung gilt weiter, also die Kategorien A, B und C sowie die Bedingungen und Programme der Prüfungen. Dieser Teil gilt, bis eine neue Vorschrift über die Befähigungen erlassen wird.",
+					"Die Regeln für die Schifffahrt kommen aus dem **Seegesetzbuch (Pomorski zakonik)** und den Verordnungen, die es ausführen.\n\nFür Boote sind heute zwei Verordnungen wichtig:\n\n- **Pravilnik o brodicama, čamcima i jahtama** (Verordnung über Boote, kleine Fahrzeuge und Yachten; NN 13/20, geändert durch NN 52/20): gilt seit 1. Februar 2020 für die technischen Regeln, die Fahrtgebiete (područja plovidbe), die Eintragung, die technischen Prüfungen (pregledi) und die Ausrüstung.\n- **Der alte Pravilnik o brodicama i jahtama** (Verordnung über Boote und Yachten; NN 27/05 und Änderungen): der Teil über die Besatzung gilt weiter, also die Kategorien A, B und C sowie die Bedingungen und Programme der Prüfungen. Dieser Teil gilt, bis eine neue Vorschrift über die Befähigungen erlassen wird.\n\nIn dieser Verordnung ist ein **čamac** (Kleinfahrzeug) ein eingetragenes Fahrzeug für Binnengewässer, zum Beispiel Flüsse und Seen (Art. 4), und auf See gelten Boot (brodica) und Yacht (jahta). Im Alltag und in den Lichterregeln heißt auch ein Ruderboot oder ein Beiboot čamac.",
 			},
 			{
 				type: "text",
@@ -347,7 +347,7 @@ const lessons: ILesson[] = [
 		slug: "pregledi",
 		area: "propisi",
 		order: 5,
-		title: "Prüfungen des Bootes",
+		title: "Bootsuntersuchungen",
 		summary:
 			"Erstprüfung, regelmäßige und außerordentliche Prüfung: wann welche fällig ist und wer sie durchführt.",
 		level: "B",
@@ -365,17 +365,14 @@ const lessons: ILesson[] = [
 				caption: "Drei Arten von Prüfungen",
 				columns: ["Prüfung", "Wann"],
 				rows: [
-					[
-						"Erstprüfung (osnovni pregled)",
-						"vor der ersten Eintragung, nach einem Umbau und nach einer Änderung des Zwecks",
-					],
+					["Erstprüfung (osnovni pregled)", "vor der Eintragung"],
 					[
 						"Regelmäßige Prüfung (redovni pregled)",
 						"in vorgeschriebenen Abständen, je nach Zweck, Länge und Alter des Bootes",
 					],
 					[
 						"Außerordentliche Prüfung (izvanredni pregled)",
-						"nach einem Unfall, einer größeren Reparatur oder Änderung, einer Änderung von Zweck oder Fahrtgebiet, wenn eine regelmäßige Prüfung verschoben wurde oder Zweifel an der Sicherheit besteht",
+						"nach einem Unfall, einer größeren Reparatur oder Änderung, eines Wechsels von privater zu gewerblicher Nutzung oder einer Änderung des Fahrtgebiets, wenn eine regelmäßige Prüfung verschoben wurde oder Zweifel an der Sicherheit besteht",
 					],
 				],
 			},
@@ -398,10 +395,10 @@ const lessons: ILesson[] = [
 			{ type: "check", level: "B", questionId: "propisi-026" },
 		],
 		cheatSheet: [
-			"Erstprüfung: vor der Eintragung, nach einem Umbau oder einer Änderung des Zwecks.",
+			"Erstprüfung: vor der Eintragung.",
 			"Regelmäßig: gewerbliche und öffentliche Boote alle 2 Jahre, Boote für den persönlichen Gebrauch (größer als 7 m oder 15 kW, mit mindestens einem von: Toilette, geschlossene Kombüse mit Gas, Ausführung für mehrere Tage, Motor unter Deck, fest eingebauter Benzintank) alle 5.",
 			"Boote älter als 20 Jahre: jede regelmäßige Prüfung an Land.",
-			"Außerordentlich: nach einem Unfall, einer Änderung oder einer Änderung des Zwecks.",
+			"Außerordentlich: nach einem Unfall, einer Änderung oder dem Wechsel zu gewerblicher Nutzung.",
 			"Yachten prüft das HRB.",
 		],
 		source: "original",
@@ -531,13 +528,13 @@ const lessons: ILesson[] = [
 				type: "warning",
 				level: "B",
 				markdown:
-					"Eine **tauchende Person** schleppt an der Oberfläche eine **gelbe oder orangefarbene Tauchboje (balon)** mit mindestens 30 cm Durchmesser. Wenn du sie siehst, werde langsamer und umfahre sie in einem weiten Bogen: Die tauchende Person ist irgendwo darunter, nicht unbedingt genau unter der Boje.",
+					"Eine **tauchende Person** schleppt an der Oberfläche eine **gelbe oder orangefarbene Tauchboje (balon)** mit mindestens 30 cm Durchmesser (NN 72/21, Art. 51). Wenn du sie siehst, werde langsamer und umfahre sie in einem weiten Bogen: Die tauchende Person ist irgendwo darunter, nicht unbedingt genau unter der Boje.",
 			},
 			{
 				type: "text",
 				level: "B",
 				markdown:
-					"**Tauchende und Flaggen:** Freizeittauchende markieren die Tauchstelle mit einer Boje in **Orange oder Rot** mit mindestens 30 cm Durchmesser oder mit einer Tauchflagge (ein oranges Rechteck mit weißer Diagonale oder Flagge **A** (zastava A) des Signalbuchs). Nachts hat die Boje ein Blitzlicht, das mindestens 300 m weit sichtbar ist.\n\nHalte von einer Tauchmarkierung mindestens **50 m** Abstand (NN 52/25, Art. 49 Abs. 12). Ein Schiff bei Taucherarbeiten zeigt eine starre Flagge **A**, mindestens 1 m hoch (Art. 30 Abs. 5).",
+					"**Tauchende und Flaggen:** Freizeittauchende markieren die Tauchstelle mit einer Boje in **Orange oder Rot** mit mindestens 30 cm Durchmesser oder mit einer Tauchflagge (ein oranges Rechteck mit weißer Diagonale oder Flagge **A** (zastava A) des Signalbuchs; NN 47/99, Art. 4). Nachts hat die Boje ein Blitzlicht, das mindestens 300 m weit sichtbar ist.\n\nHalte von einer Tauchmarkierung mindestens **50 m** Abstand (NN 52/25, Art. 49 Abs. 12). Ein Schiff bei Taucherarbeiten zeigt eine starre Flagge **A**, mindestens 1 m hoch (Art. 30 Abs. 5).",
 			},
 			{
 				type: "source-note",

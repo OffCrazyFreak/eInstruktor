@@ -1,0 +1,31 @@
+{
+	"fix": {
+		"figureLabel": "Carta nautica con costa, faro e campanile e linee di rilevamento che si incrociano in mare",
+		"lighthouse": "faro",
+		"church": "campanile",
+		"youAreHere": "qui",
+		"stepCounter": "PASSO {current} DI {total}",
+		"steps": {
+			"marks": "Sulla carta ci sono un faro e un campanile, e dalla barca li vedi entrambi.",
+			"lighthouse": "Nello stesso istante misuri il rilevamento (azimut) del faro: 040°. Tracci una linea dal faro verso il mare, nella direzione opposta (220°). Sei da qualche parte su quella linea.",
+			"church": "Misuri anche il campanile: 310°. Tracci la linea dal campanile verso il mare, in direzione 130°. Sei anche su questa.",
+			"cross": "Su entrambe le linee ci sei solo dove si incrociano. Lì ci sei tu."
+		},
+		"back": "Indietro",
+		"next": "Avanti",
+		"repeat": "Ripeti",
+		"note": "Correggi prima il rilevamento alla bussola per la deviazione (devijacija) e la declinazione (varijacija), poi traccia. Il caso migliore è quando le linee si incrociano quasi ad angolo retto, come qui."
+	},
+	"rule": {
+		"figureLabel": "Una barca naviga su rotta dritta accanto a un faro. Il rilevamento polare ora è {angle}°.",
+		"course": "rotta",
+		"distance": "{distance} NM",
+		"moveBoat": "Sposta la barca",
+		"ahead": "Il faro è ancora davanti alla prua. Naviga con la stessa rotta e la stessa velocità finché il rilevamento polare (pramčani kut) non arriva a 45°.",
+		"at45": "Alle {time} il faro è a 45° di rilevamento polare. Annota l'ora.",
+		"sailOn": "Continua finché il faro non è esattamente al traverso (90°).",
+		"abeam": "Alle {time} è esattamente al traverso (90°). Navighi a {knots, plural, one {# nodo} other {# nodi}}.",
+		"arithmetic": "In {minutes, plural, one {# minuto} other {# minuti}}, {example, select, lesson {un terzo d'ora} other {mezz'ora}}, percorri {knots} x {fraction} = {distance} NM. È la distanza del faro da te quando è al traverso: <b>{distance} NM</b>.",
+		"footnote": "Il rilevamento polare si misura dalla prua, non dal nord. La regola vale se rotta e velocità restano uguali e non c'è corrente. I trattini sulla rotta sono miglia nautiche."
+	}
+}

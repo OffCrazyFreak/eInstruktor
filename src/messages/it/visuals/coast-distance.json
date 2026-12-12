@@ -1,0 +1,16 @@
+{
+	"hiddenLabel": "Dall'alto: la costa in cima e sotto, in mare, tre linee di distanza dalla costa e una barca",
+	"sceneLabel": "Dall'alto: un'unità di {length} m tiene almeno {distance} m dalla costa, entro {zone} m dalla costa va al massimo a {limit} kn e plana solo oltre {zone} m",
+	"heading": "Unità {size, select, long {di 30 m o più} medium {di 15 m o più, ma sotto i 30 m} other {sotto i 15 m}}: almeno {distance} m dalla costa",
+	"speedRule": "Entro {zone} m dalla costa al massimo {limit} kn, se non è disposto diversamente (art. 50 comma 1).",
+	"planingRule": "Planata solo oltre {zone} m, dove non è vietata.",
+	"exceptionRule": "Più vicino puoi andare solo per entrare in un porto o uscirne, per dare fondo o ormeggiare, o se la forma del canale navigabile lo richiede, e a velocità così bassa da poter virare o fermarti in fretta.",
+	"footnote": "Tutto si misura dalla costa. Le recinzioni delle zone di balneazione, l'ancoraggio e l'ormeggio hanno altre misure, vedi la tabella e il testo della lezione. La barca nel disegno non è in scala. Fonte: Pravilnik o sigurnosti pomorske plovidbe (Regolamento sulla sicurezza della navigazione marittima), NN 52/25, modifica NN 40/26.",
+	"lengthSlider": "Lunghezza dell'unità",
+	"scene": {
+		"minDistance": "almeno {distance} m dalla costa",
+		"speedZone": "entro {zone} m: al massimo {limit} kn",
+		"planingZone": "planata solo oltre {zone} m",
+		"shore": "costa"
+	}
+}

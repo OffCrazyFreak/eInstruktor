@@ -1,0 +1,6 @@
+{
+	"change": "Cambia lingua",
+	"changeCurrent": "Cambia lingua, attuale: {language}",
+	"hint": "La pagina si ricarica nella lingua scelta.",
+	"title": "Lingua"
+}

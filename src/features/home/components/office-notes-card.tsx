@@ -2,6 +2,8 @@ import { ChevronDown } from "lucide-react";
 import { useTranslations } from "use-intl";
 import type { IExamOffice } from "@/content/course-types";
 import { EXAM_OFFICES_CHECKED_ON } from "@/content/voditelj-brodice/exam-offices";
+import { formatWrittenDay } from "@/lib/dates/format-day";
+import useAppLocale from "@/lib/i18n/use-app-locale";
 
 interface IOfficeNotesCardProps {
 	office: IExamOffice;
@@ -14,6 +16,7 @@ function sourceName(url: string): string {
 /** Candidate reports from one exam office, folded so it never pushes the learner's own plan aside. */
 export default function OfficeNotesCard({ office }: IOfficeNotesCardProps) {
 	const t = useTranslations("home.officeNotes");
+	const locale = useAppLocale();
 
 	return (
 		<details className="group rounded-2xl border border-border bg-card px-4">
@@ -57,7 +60,9 @@ export default function OfficeNotesCard({ office }: IOfficeNotesCardProps) {
 				</ul>
 
 				<p className="mt-2 text-[0.78rem] text-muted-foreground">
-					{t("checkedOn", { date: EXAM_OFFICES_CHECKED_ON })}
+					{t("checkedOn", {
+						date: formatWrittenDay(EXAM_OFFICES_CHECKED_ON, locale),
+					})}
 				</p>
 			</div>
 		</details>

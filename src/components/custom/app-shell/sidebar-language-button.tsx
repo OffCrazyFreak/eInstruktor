@@ -18,7 +18,7 @@ export default function SidebarLanguageButton() {
 		<SidebarMenuItem>
 			<DropdownMenu>
 				<DropdownMenuTrigger asChild>
-					<SidebarMenuButton tooltip={t("change")} aria-label={t("change")}>
+					<SidebarMenuButton tooltip={t("change")}>
 						<Languages aria-hidden="true" />
 						<span>{t("title")}</span>
 						<span

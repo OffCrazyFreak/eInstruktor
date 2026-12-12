@@ -13,6 +13,30 @@
 		"title": "Preparation",
 		"description": "Your category, exam date, driving licence and office are saved to your account."
 	},
+	"reminders": {
+		"title": "Study reminder",
+		"description": "Every day we send you a notification to come back and study, until you pass the exam. You can change the time or switch it off any time.",
+		"switchLabel": "Daily reminder",
+		"timeLabel": "Reminder time",
+		"timeZone": "The time follows your timezone: {zone}.",
+		"on": "The reminder arrives every day at {time}.",
+		"unsupported": "This browser does not support notifications.",
+		"needsInstall": "On iPhone and iPad, notifications only arrive in an app added to the Home Screen.",
+		"denied": "Notifications are blocked for this site. Turn them on in your browser settings and try again.",
+		"unavailable": "Reminders are not available right now.",
+		"passed": "The exam is marked as passed, so reminders have stopped. Congratulations!",
+		"enabled": "Reminder is on.",
+		"disabled": "Reminder is off.",
+		"timeSaved": "Reminder time saved.",
+		"failed": "Saving failed. Check your connection and try again.",
+		"loadFailed": "The reminder could not be loaded. Check your connection and refresh the page.",
+		"notHere": "The reminder is on for your account, but not in this browser, so nothing arrives here.",
+		"enableHere": "Turn on here too",
+		"push": {
+			"title": "Time to study",
+			"body": "A few questions today bring you closer to the exam. Open Kormilo."
+		}
+	},
 	"deletion": {
 		"title": "Delete account",
 		"description": "Deleting removes the link to Google and your personal data. What exactly we delete is described in the <link>privacy policy</link>."

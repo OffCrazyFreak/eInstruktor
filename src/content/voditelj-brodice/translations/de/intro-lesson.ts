@@ -54,6 +54,12 @@ const lesson: ILesson = {
 				"**Betreff:** Anmeldung zur Prüfung für den Befähigungsnachweis, Kategorie B\n\nGuten Tag,\n\nich möchte mich zur Prüfung für den Befähigungsnachweis der Kategorie B anmelden.\n\nBitte um Auskunft über die ersten freien Termine, die nötigen Unterlagen und die Zahlungsdaten für die Gebühr.\n\nFreundliche Grüße\nVorname und Nachname\nHandynummer",
 		},
 		{
+			type: "text",
+			level: "common",
+			markdown:
+				"Wenn du kein Kroatisch sprichst, schreib auf Englisch und frag in deiner Nachricht, in welcher Sprache du die Prüfung ablegen kannst.",
+		},
+		{
 			type: "remember",
 			level: "common",
 			title: "Unterlagen, nach denen meist gefragt wird",

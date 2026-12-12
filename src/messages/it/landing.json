@@ -1,0 +1,186 @@
+{
+	"free": "100% gratis",
+	"cta": {
+		"start": "Inizia gratis",
+		"continue": "Continua",
+		"signIn": "Accedi con Google",
+		"freeNote": "Senza registrazione. I tuoi progressi restano nel tuo browser finché non accedi."
+	},
+	"hero": {
+		"eyebrow": "SKIPPER / LA TUA ESTATE IN MARE",
+		"title": "Salpa con calma,<br></br>arriva in porto <accent>con le idee chiare</accent>.",
+		"description": "Kormilo ti accompagna in tutto l'esame da skipper (voditelj brodice), con calma e chiarezza, dalla mattina serena alla notte stellata. Mentre il sole attraversa il cielo, la materia ti diventa sempre più chiara."
+	},
+	"intro": {
+		"title": "La licenza non è un pezzo di carta. È l'estate in cui tu<accent> governi</accent> la barca.",
+		"description": "Per fare da skipper non serve talento, serve un po' di ordine. Dividiamo la materia in piccole parti, ripassiamo i tuoi punti deboli e simuliamo l'esame vero. Il resto è il piacere di stare in mare."
+	},
+	"categories": {
+		"title": "Due categorie, un solo mare",
+		"minAge": "da {age, plural, one {# anno} other {# anni}}",
+		"footnote": "Secondo il Pravilnik o brodicama i jahtama (regolamento sulle imbarcazioni e sugli yacht). Le norme possono cambiare. Ultima verifica: {date}",
+		"a": {
+			"title": "Categoria A",
+			"summary": "Livello base, barca piccola vicino alla costa",
+			"detail": "Da 15 anni. Barca (brodica) per uso personale fino a 7 m e fino a 15 kW, entro 6 NM dalla costa. Basta per un'estate tranquilla vicino al porto."
+		},
+		"b": {
+			"title": "Categoria B",
+			"summary": "La scelta più comune: comprende la A e dà molta più libertà",
+			"detail": "Da 16 anni. Barche (brodice) fino a 15 m e yacht (jahte) fino a 18 m per uso personale, entro 12 NM dalla costa. Un motore oltre i 15 kW solo dai 18 anni. Comprende tutto ciò che c'è nella categoria A e per la maggior parte delle persone è la scelta giusta."
+		}
+	},
+	"procedure": {
+		"title": "Otto passi verso il mare",
+		"weAreHere": "SIAMO QUI",
+		"steps": {
+			"category": {
+				"title": "Scegli la categoria",
+				"detail": "A o B, a seconda dell'età e dei tuoi piani."
+			},
+			"study": {
+				"title": "Studia",
+				"detail": "Qui entra in gioco Kormilo. Parti subito, mentre il resto aspetta."
+			},
+			"office": {
+				"title": "Scegli dove sostenere l'esame",
+				"detail": "Il Ministero a Zagreb (Zagabria) o una capitaneria di porto (lučka kapetanija) sulla costa."
+			},
+			"date": {
+				"title": "Chiedi una data",
+				"detail": "Chiedi per e-mail la data dell'esame. Le date non sono uguali in tutte le città."
+			},
+			"documents": {
+				"title": "Prepara i documenti",
+				"detail": "Domanda, copia del documento d'identità, due fotografie 3 x 3,5 cm e copia della patente di guida, se ce l'hai."
+			},
+			"fee": {
+				"title": "Paga la tassa",
+				"detail": "I dati per il pagamento dipendono dall'ufficio in cui sostieni l'esame."
+			},
+			"exam": {
+				"title": "Presentati all'esame",
+				"detail": "Orale, davanti a una commissione di tre membri. Non c'è nessuna prova di guida con la barca."
+			},
+			"result": {
+				"title": "Risultato e revisione",
+				"detail": "Il risultato lo conosci subito. Se non superi l'esame, chiedi una nuova data."
+			}
+		}
+	},
+	"areas": {
+		"title": "Tutto quello che devi sapere",
+		"count": "{count, plural, one {# area} other {# aree}} di materia, 5 materie d'esame per la B"
+	},
+	"pillars": {
+		"title": "Come ti guida Kormilo",
+		"learn": {
+			"name": "Studio",
+			"tagline": "Brevi lezioni visive",
+			"detail": "La materia divisa in parti piccole e chiare. Niente muri di testo."
+		},
+		"practice": {
+			"name": "Esercizi",
+			"tagline": "Domande per area",
+			"detail": "Ti eserciti per argomento e con le schede dell'esame orale, e l'attenzione va ai tuoi punti deboli e agli argomenti che escono spesso."
+		},
+		"exam": {
+			"name": "Esame",
+			"tagline": "Simulazione d'esame per materia",
+			"detail": "Senza risposte subito visibili, con il risultato per materia e la revisione degli errori."
+		}
+	},
+	"readiness": {
+		"eyebrow": "PREPARAZIONE",
+		"title": "Preparazione all'esame",
+		"description": "L'indicatore della preparazione sale man mano che padroneggi le aree, e l'app ti riporta sugli argomenti in cui sbagli.",
+		"gaugeLabel": "PREPARAZIONE",
+		"gaugeValue": "{value}%",
+		"gaugeAria": "Preparazione all'esame {value} per cento",
+		"badges": {
+			"introDone": {
+				"name": "Introduzione completata"
+			},
+			"firstMockExam": {
+				"name": "Prima simulazione d'esame"
+			},
+			"allAreas": {
+				"name": "Tutte le aree"
+			}
+		}
+	},
+	"pricing": {
+		"title": "Tutto è gratis. Per sempre.",
+		"description": "L'intera app funziona senza registrazione. Accedendo con Google conservi progressi e argomenti deboli su tutti i dispositivi, con un clic e senza password.",
+		"noAds": "senza pubblicità e senza pagamenti",
+		"footnote": "Gli importi sono indicativi e possono cambiare, soprattutto quando arriveranno le nuove regole annunciate. Ultima verifica: {date}",
+		"approximate": "circa {amount} EUR",
+		"approximateRange": "da circa {from} a {to} EUR",
+		"costs": {
+			"examA": {
+				"label": "Esame A"
+			},
+			"examB": {
+				"label": "Esame B"
+			},
+			"course": {
+				"label": "Corso (facoltativo)"
+			}
+		},
+		"harbours": {
+			"zagreb": "Zagreb / Ministero",
+			"pula": "Pula",
+			"rijeka": "Rijeka",
+			"senj": "Senj",
+			"zadar": "Zadar",
+			"sibenik": "Šibenik",
+			"split": "Split",
+			"ploce": "Ploče",
+			"dubrovnik": "Dubrovnik"
+		}
+	},
+	"pwa": {
+		"title": "L'app sempre a portata di mano",
+		"perks": {
+			"home": {
+				"title": "Si apre con un tocco",
+				"description": "Ha una sua icona nella schermata iniziale e si apre a schermo intero, senza barra degli indirizzi."
+			},
+			"offline": {
+				"title": "Funziona anche senza rete",
+				"description": "Lezioni, esercizi e simulazione d'esame funzionano anche senza internet. Accesso e sincronizzazione aspettano che torni online."
+			}
+		},
+		"mobileScreenshotAlt": "Kormilo sullo smartphone",
+		"desktopScreenshotAlt": "Kormilo sul computer"
+	},
+	"quote": {
+		"text": "«Un porto sicuro comincia con una buona preparazione.»",
+		"source": "SAGGEZZA ADRIATICA"
+	},
+	"faq": {
+		"title": "Domande frequenti",
+		"items": {
+			"languages": {
+				"question": "Posso sostenere l'esame in inglese o tedesco?",
+				"answer": "Dipende dall'ufficio e dalla data, quindi mettiti d'accordo in anticipo, quando chiedi la data."
+			},
+			"dates": {
+				"question": "Quando sono gli esami?",
+				"answer": "Le date le stabilisce l'ufficio in cui sostieni l'esame e non sono uguali in tutte le città. L'ufficio ti comunica luogo e orario in anticipo."
+			},
+			"duration": {
+				"question": "Quanto dura la preparazione?",
+				"answer": "Dipende dal tuo ritmo e da quello che sai già. La materia è divisa in lezioni brevi, quindi studi a piccoli passi."
+			},
+			"free": {
+				"question": "È davvero gratis?",
+				"answer": "Sì. L'intera app è gratis al 100%, senza costi nascosti."
+			}
+		}
+	},
+	"finalCta": {
+		"title": "Il mare ti chiama. <accent>La tua estate comincia.</accent>",
+		"description": "Comincia stasera, senza registrazione, e studia con i tuoi tempi."
+	}
+}

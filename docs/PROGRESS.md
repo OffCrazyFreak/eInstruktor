@@ -17,7 +17,7 @@ Readiness, the "80 % u svakom predmetu", "Sto odgovora" and correct-run badges, 
 
 For a B learner with a driving licence (`isFirstAidExempt`) the first-aid lessons' questions are left out of the subjects (`subjectGroups(course, level, { firstAidExempt })`), so readiness, the progress page and the "80 % u svakom predmetu" badge ignore them.
 
-The readiness thresholds are the owner's approved starting values, to be tuned with real data; the terms page says that readiness is an estimate, not a guarantee.
+The readiness thresholds are the owner's approved starting values, to be tuned with real data; the terms page says that readiness is an estimate, not a guarantee. They live in `src/lib/progress/readiness.ts`, per subject: accuracy is the share correct over the last 20 first answers. "Spremno" needs 85 % accuracy and 80 % coverage, "Na dobrom putu" 70 % accuracy, below that is "Za početak", and under 10 measured answers in the subject gives "Premalo podataka". The overall label is the weakest measured subject, because the real pass rule is per subject.
 
 ## Last week before the exam
 
@@ -31,4 +31,6 @@ The card Početna shows in the last week before the exam (`ExamPlanCard`) states
 
 All badges are tied to competence (UX research section 7). There are no time-spent or login badges and no leaderboards.
 
-Badges are awarded only on the progress page, on each visit (`useBadgeAwards`), which stores them with `awardBadges` and celebrates them once with a banner and a ring around the new medal; with `prefers-reduced-motion` both appear without movement.
+Badges are awarded only on the progress page, on each visit (`useBadgeAwards`), which stores them with `awardBadges` and celebrates them once with a banner and a ring around the new medal; with `prefers-reduced-motion` the ring is not rendered at all and the banner appears without animation.
+
+The thresholds are in `src/features/progress/utils/badge-rules.ts`: "Sto odgovora" is 100 measured answers, "Serija od 20" is 20 correct first answers in a row, "Učiš redovito" is 7 study days within 14, and "80 % u svakom predmetu" is 80 % accuracy with at least 10 answers in every subject.

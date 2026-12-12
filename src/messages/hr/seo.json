@@ -20,8 +20,13 @@
 		"title": "Lekcije za voditelja brodice",
 		"description": "Kratke vizualne lekcije za ispit za voditelja brodice A i B: plovne oznake, svjetla, izbjegavanje sudara, meteorologija, VHF radio i više."
 	},
+	"glossary": {
+		"title": "Pojmovnik za ispit za voditelja brodice",
+		"description": "Pomorski i nautički pojmovi za ispit za voditelja brodice, ukratko objašnjeni: dijelovi broda, oznake, svjetla, vjetrovi, uzlovi, motor, propisi i VHF radio."
+	},
 	"breadcrumb": {
-		"learn": "Učenje"
+		"learn": "Učenje",
+		"glossary": "Pojmovnik"
 	},
 	"area": {
 		"title": "{area}: lekcije za ispit za voditelja brodice",
@@ -70,12 +75,12 @@
 		"description": "Stranica koju aplikacija prikazuje bez interneta."
 	},
 	"privacy": {
-		"title": "Privatnost",
-		"description": "Što Kormilo sprema u tvom pregledniku, što s Google prijavom u bazi podataka i kako obrisati račun."
+		"title": "Pravila privatnosti",
+		"description": "Tko je odgovoran za tvoje podatke, što Kormilo sprema u pregledniku i na računu, kako broji posjete i prijavljuje greške, i koja su tvoja prava."
 	},
 	"terms": {
 		"title": "Uvjeti korištenja",
-		"description": "Kormilo je besplatno pomagalo za učenje: procjena spremnosti nije jamstvo, a službeni izvori uvijek imaju prednost."
+		"description": "Kormilo je besplatno, neslužbeno pomagalo za učenje: procjena spremnosti nije jamstvo, službeni izvori imaju prednost, a na moru odluke donosiš ti."
 	},
 	"visuals": {
 		"title": "Vizuali"

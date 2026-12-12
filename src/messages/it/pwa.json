@@ -1,0 +1,42 @@
+{
+	"close": "Chiudi",
+	"action": {
+		"desktop": "Installa l'app",
+		"mobile": "Aggiungi alla schermata Home"
+	},
+	"pitch": {
+		"desktop": "Installa Kormilo per accedere più in fretta.",
+		"mobile": "Aggiungi Kormilo alla schermata Home per accedere più in fretta."
+	},
+	"unsupported": {
+		"title": "Questo browser non supporta l'installazione",
+		"text": "Apri Kormilo in un altro browser, ad esempio Google Chrome, per aggiungerlo al dispositivo."
+	},
+	"perk": {
+		"title": "Installa come app",
+		"text": {
+			"desktop": "Senza scaricare da uno store di app: installa Kormilo direttamente dal browser.",
+			"mobile": "Senza scaricare da uno store di app: aggiungi Kormilo alla schermata Home direttamente dal browser."
+		}
+	},
+	"sheetDescription": {
+		"desktop": "Installa Kormilo sul computer in pochi passaggi.",
+		"mobile": "Aggiungi Kormilo alla schermata Home in pochi passaggi."
+	},
+	"steps": {
+		"confirmAdd": "Conferma con <b>Aggiungi</b>.",
+		"confirmInstall": "Conferma con <b>Installa</b>.",
+		"iosShare": "Tocca <more></more> accanto alla barra degli indirizzi, poi <share></share> <b>Condividi</b>. Sugli iPhone più vecchi <b>Condividi</b> è subito nella barra degli strumenti.",
+		"iosAdd": "Scorri in basso nel menu e scegli <add></add> <b>Aggiungi alla schermata Home</b>.",
+		"macFileMenu": "Apri il menu <b>File</b> nella barra dei menu in alto sullo schermo.",
+		"macDock": "Scegli <dock></dock> <b>Aggiungi al Dock</b>.",
+		"androidMenu": "Tocca <menu></menu> per aprire il menu del browser.",
+		"androidInstall": "Scegli <download></download> <b>Installa app</b> oppure <b>Aggiungi alla schermata Home</b>, a seconda del browser.",
+		"desktopAddressBar": "Clicca <monitor></monitor> sul lato destro della barra degli indirizzi.",
+		"desktopMenu": "Se non vedi quell'icona, apri il menu <menu></menu>, poi <b>Salva e condividi</b> › <b>Installa la pagina come app</b>."
+	},
+	"update": {
+		"message": "È disponibile una nuova versione dell'app Kormilo.",
+		"action": "Aggiorna"
+	}
+}

@@ -1,0 +1,36 @@
+{
+	"groupGroup": "Tipo di segnale",
+	"groups": {
+		"lateral": "Laterali",
+		"cardinal": "Cardinali",
+		"isolated-danger": "Pericolo isolato",
+		"safe-water": "Acque sicure",
+		"special": "Speciali",
+		"new-danger": "Nuovo pericolo"
+	},
+	"markGroup": "Segnale",
+	"shortNames": {
+		"port": "S",
+		"starboard": "D",
+		"preferred-channel-starboard": "Biforc., canale D",
+		"preferred-channel-port": "Biforc., canale S",
+		"north": "N",
+		"east": "E",
+		"south": "S",
+		"west": "W"
+	},
+	"region": "IALA regione A",
+	"color": "Colore",
+	"topmark": "Miraglio",
+	"light": "Luce",
+	"alternativeLight": "oppure {light}",
+	"directionGroup": "Direzione di navigazione",
+	"directions": {
+		"inbound": "Entro in porto",
+		"outbound": "Esco dal porto"
+	},
+	"passTitle": "Da che parte passi",
+	"passLabel": "Da che parte passi: {pass}",
+	"lateralPass": "{direction, select, inbound {{side, select, port {Entri in porto: lascia il segnale alla tua sinistra.} other {Entri in porto: lascia il segnale alla tua dritta.}}} other {{side, select, port {Esci dal porto: lascia il segnale alla tua sinistra.} other {Esci dal porto: lascia il segnale alla tua dritta.}}}}",
+	"harbour": "PORTO"
+}

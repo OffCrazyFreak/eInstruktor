@@ -104,14 +104,14 @@ const questions: IQuestion[] = [
 			},
 			{
 				id: "b",
-				text: "Er schließt seinen Zyklus in einer Umdrehung ab und hat Schlitze statt Ventile",
+				text: "Er schließt seinen Zyklus in einer Umdrehung ab und hat Kanäle statt Ventile",
 				correct: true,
 			},
 			{ id: "c", text: "Er läuft nur mit Dieselkraftstoff", correct: false },
 			{ id: "d", text: "Er hat doppelt so viele Ventile", correct: false },
 		],
 		explanation:
-			"Die Zahl der Takte hat nichts mit der Zahl der Zylinder zu tun. Ein Zweitaktmotor erledigt alles in zwei Takten, und das Gemisch strömt durch Schlitze im Zylinder ein und aus, die der Kolben öffnet.",
+			"Die Zahl der Takte hat nichts mit der Zahl der Zylinder zu tun. Ein Zweitaktmotor erledigt alles in zwei Takten, und das Gemisch strömt durch Kanäle im Zylinder ein und aus, die der Kolben öffnet.",
 		ruleRef: DODATAK_7,
 		difficulty: 2,
 		source: "original",

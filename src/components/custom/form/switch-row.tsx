@@ -6,6 +6,7 @@ interface ISwitchRowProps {
 	description: string;
 	checked: boolean;
 	onCheckedChange: (checked: boolean) => void;
+	disabled?: boolean;
 }
 
 export default function SwitchRow({
@@ -13,6 +14,7 @@ export default function SwitchRow({
 	description,
 	checked,
 	onCheckedChange,
+	disabled,
 }: ISwitchRowProps) {
 	const id = useId();
 
@@ -28,6 +30,7 @@ export default function SwitchRow({
 				id={id}
 				checked={checked}
 				onCheckedChange={onCheckedChange}
+				disabled={disabled}
 				className="mt-1"
 			/>
 		</div>

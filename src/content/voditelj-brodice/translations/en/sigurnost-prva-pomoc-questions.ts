@@ -875,7 +875,7 @@ const questions: IQuestion[] = [
 			{ id: "d", text: "Give them alcohol to relax", correct: false },
 		],
 		explanation:
-			"These are signs of heatstroke. They need to be cooled as soon as possible and given fluid if they are conscious, and confusion means they need medical help.",
+			"These are signs of heatstroke. Call 112 at once (at sea also 195), move them into the shade and cool them until help arrives.",
 		difficulty: 2,
 		source: "original",
 	},

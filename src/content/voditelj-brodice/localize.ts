@@ -1,4 +1,4 @@
-import type { ICourse } from "@/content/course-types";
+import type { ICourse, ICourseTerm } from "@/content/course-types";
 import type {
 	IAreasTranslation,
 	ICourseTranslation,
@@ -21,6 +21,21 @@ export function localizeAreas(
 	return overlay(base, translation.areas, (area) => area.slug);
 }
 
+function localizeGlossary(
+	base: ICourse["glossary"],
+	translation: ICourseTranslation,
+): ICourseTerm[] {
+	const croatian = new Map(base.map(({ id, term }) => [id, term]));
+
+	return overlay(base, translation.glossary, (item) => item.id).map((item) => {
+		const original = croatian.get(item.id);
+
+		return original?.toLowerCase() === item.term.toLowerCase()
+			? item
+			: { ...item, croatian: original };
+	});
+}
+
 /** The Croatian course with each item replaced by its translation; an item without one stays Croatian, which the content check forbids for a live language. */
 export function localizeCourse(
 	base: ICourse,
@@ -41,6 +56,7 @@ export function localizeCourse(
 			translation.studyCards,
 			(item) => item.id,
 		),
+		glossary: localizeGlossary(base.glossary, translation),
 		recurringTopics: overlay(
 			base.recurringTopics,
 			translation.recurringTopics,

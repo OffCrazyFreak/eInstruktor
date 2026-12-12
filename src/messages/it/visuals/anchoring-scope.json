@@ -1,0 +1,65 @@
+{
+	"weather": {
+		"label": "Tempo",
+		"calm": "Bel tempo",
+		"wind": "C'è vento"
+	},
+	"sideHeading": "Di lato",
+	"topHeading": "Dall'alto: area di evitaggio",
+	"topNote": "Nell'area di evitaggio non devono esserci altre unità né secche.",
+	"procedureHeading": "Manovra di ancoraggio",
+	"stepsLabel": "Passaggio dell'ancoraggio",
+	"stepHint": "Tocca un passaggio per vederlo nel disegno.",
+	"steps": {
+		"karta": {
+			"label": "1 Carta",
+			"text": "Controlla sulla carta fondale, profondità e divieti (cavi, condotte)."
+		},
+		"prilaz": {
+			"label": "2 Avvicinamento",
+			"text": "Avvicinati piano al punto di ancoraggio, con la prua verso il vento o la corrente."
+		},
+		"spusti": {
+			"label": "3 Cala",
+			"text": "Ferma la barca e cala l'ancora (sidro), non lanciarla."
+		},
+		"popustaj": {
+			"label": "4 Fila",
+			"text": "Lasciati spingere indietro dal vento e fila la catena."
+		},
+		"krmom": {
+			"label": "5 Indietro",
+			"text": "Vai piano a marcia indietro, così l'ancora fa presa."
+		},
+		"provjeri": {
+			"label": "6 Controlla",
+			"text": "Fissa due punti a terra e controlla ogni tanto di non spostarti."
+		}
+	},
+	"depthSlider": "Profondità",
+	"chainRange": "da {min} a {max}",
+	"note": {
+		"calm": "Profondità {depth}: fila <b>{range}</b> di catena o cima, da 3 a 4 volte la profondità.",
+		"wind": "Quando c'è vento, se lo aspetti o se resti per la notte, fila <b>ancora più</b> catena che con il bel tempo. Con il bel tempo sono {range}, per il vento la lezione non dà un numero.",
+		"scale": "Il disegno è indicativo, la barca non è in scala."
+	},
+	"sideView": {
+		"label": "Barca all'ancora vista di lato, profondità {depth}",
+		"strongWind": "vento forte",
+		"windOrCurrent": "vento o corrente",
+		"depth": "profondità {depth}",
+		"slowly": "piano",
+		"astern": "indietro",
+		"chain": "catena {range}",
+		"chainMore": "catena: più lunga",
+		"ratio": "da 3 a 4 × profondità",
+		"ratioMore": "di 3 o 4 × profondità"
+	},
+	"swingCircle": {
+		"label": "Barca all'ancora vista dall'alto e il cerchio in cui ruota attorno all'ancora",
+		"wind": "vento",
+		"shallows": "secca",
+		"radius": "raggio: dall'ancora alla poppa"
+	},
+	"shorePoint": "punto {number}"
+}

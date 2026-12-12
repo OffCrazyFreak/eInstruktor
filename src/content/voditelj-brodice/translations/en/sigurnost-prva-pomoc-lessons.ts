@@ -590,7 +590,7 @@ const lessons: ILesson[] = [
 				type: "text",
 				level: "B",
 				markdown:
-					"**Heat:** for sunstroke and heat stroke, move the person into the shade, cool them with wet towels or seawater on the skin and give them something to drink if they are conscious. Confusion or loss of consciousness mean: call for help urgently.\n\n**Burns:** cool them for a long time with lukewarm to cold water, not ice, and cover them with clean gauze. **Battery acid** on the skin or in the eye: rinse with plenty of water.",
+					"**Heat:** for sunstroke and heat stroke, call 112 at once (at sea also 195). Move the person into the shade and cool them with wet towels or seawater on the skin until help arrives.\n\n**Burns:** cool them for a long time with lukewarm to cold water, not ice, and cover them with clean gauze. **Battery acid** on the skin or in the eye: rinse with plenty of water.",
 			},
 			{
 				type: "warning",
@@ -618,7 +618,7 @@ const lessons: ILesson[] = [
 			"Drowning: 5 breaths first.",
 			"Breathing but unconscious: recovery position.",
 			"Hypothermia: remove wet clothes, wrap up, no alcohol.",
-			"Heat stroke: shade, cooling, fluids.",
+			"Heat stroke: 112 at once, shade, cooling.",
 		],
 		source: "original",
 	},

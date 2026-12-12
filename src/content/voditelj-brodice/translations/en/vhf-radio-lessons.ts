@@ -579,7 +579,7 @@ const lessons: ILesson[] = [
 				type: "text",
 				level: "B",
 				markdown:
-					"Before you press the button, **listen** to check that the channel is free. Speak slowly, clearly and briefly. With the word **OVER** you hand the turn to the other side and wait for the reply (the link is simplex, see lesson Channels and listening watch), and you end the conversation only with **OUT**.",
+					"Before you press the button, **listen** to check that the channel is free. Speak slowly, clearly and briefly. With the word **OVER (prijem)** you hand the turn to the other side and wait for the reply (the link is simplex, see lesson Channels and listening watch), and you end the conversation only with **OUT (gotovo)**.",
 			},
 			{
 				type: "visual",
@@ -606,10 +606,10 @@ const lessons: ILesson[] = [
 				type: "remember",
 				level: "B",
 				items: [
-					'The name of the station you call up to three times, then "THIS IS" and your own name.',
+					'The name of the station you call up to three times, then "THIS IS" (ovdje) and your own name.',
 					"On 16 you only make the call, the conversation goes on a working channel.",
-					"OVER: your turn is finished, the other side speaks.",
-					"OUT: the conversation is finished.",
+					"OVER (prijem): your turn is finished, the other side speaks.",
+					"OUT (gotovo): the conversation is finished.",
 					"Use low power (1 W) for stations nearby.",
 				],
 			},
@@ -619,7 +619,7 @@ const lessons: ILesson[] = [
 		cheatSheet: [
 			"Listen first, then call.",
 			"Call on 16 for one minute at most, talk on a working channel.",
-			"OVER hands over the turn, OUT ends the conversation.",
+			"OVER (prijem) hands over the turn, OUT (gotovo) ends the conversation.",
 			"Marina: channel 17, low power.",
 		],
 		source: "original",

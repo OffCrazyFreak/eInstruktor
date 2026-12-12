@@ -30,7 +30,7 @@
 		},
 		"fishing": {
 			"name": "Fishing vessel engaged in fishing",
-			"note": "Two cones with their apexes together. A vessel shorter than 20 m may show a basket instead."
+			"note": "Two cones with their apexes together."
 		},
 		"motor-sailing": {
 			"name": "Sailing vessel under sail and engine",

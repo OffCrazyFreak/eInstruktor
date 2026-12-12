@@ -498,7 +498,8 @@ const questions: IQuestion[] = [
 		lesson: "svjetla-jedrilica-i-vesla",
 		level: "common",
 		type: "single",
-		prompt: "What must a rowing boat 4 m long have when it is out at night?",
+		prompt:
+			"What must a rowing boat 4 m long have when it is out at night and does not show sailing-vessel lights?",
 		options: [
 			{
 				id: "a",
@@ -518,7 +519,7 @@ const questions: IQuestion[] = [
 			},
 		],
 		explanation:
-			"A small rowing boat does not have to carry permanent lights, but it must have a white lantern ready. Light it in good time to prevent a collision.",
+			"A rowing boat may show the lights of a sailing vessel. If it does not, it must have a white lantern ready. Light it in good time to prevent a collision.",
 		ruleRef: "COLREG, Rule 25",
 		difficulty: 1,
 		source: "original",
@@ -662,7 +663,7 @@ const questions: IQuestion[] = [
 		],
 		explanation:
 			"A trawler (koćar) shows green over white. When it is making way through the water, it also shows sidelights and a sternlight.",
-		ruleRef: "COLREG, Rule 26",
+		ruleRef: "NN 52/25, Art. 29, para. 2 (COLREG, Rule 26)",
 		difficulty: 2,
 		source: "original",
 	},
@@ -686,7 +687,7 @@ const questions: IQuestion[] = [
 		],
 		explanation:
 			"Red over white is shown by a vessel engaged in fishing other than trawling, for example with set nets or longlines. The reverse order, white over red, belongs to a pilot vessel.",
-		ruleRef: "COLREG, Rule 26",
+		ruleRef: "NN 52/25, Art. 29, para. 3 (COLREG, Rule 26)",
 		difficulty: 2,
 		source: "original",
 	},
@@ -920,8 +921,8 @@ const questions: IQuestion[] = [
 			{ id: "d", text: "The vessel is at anchor", correct: false },
 		],
 		explanation:
-			"Cones joined at their apexes (the shape of an hourglass) are the sign of fishing. A vessel shorter than 20 m may show a basket instead.",
-		ruleRef: "COLREG, Rule 26",
+			"Cones joined at their apexes (the shape of an hourglass) are the sign of fishing.",
+		ruleRef: "NN 52/25, Art. 29, paras. 2 and 3 (COLREG, Rule 26)",
 		difficulty: 2,
 		source: "original",
 	},

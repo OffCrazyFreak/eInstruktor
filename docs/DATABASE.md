@@ -6,15 +6,15 @@ Which database is used is decided by `DB_MODE`; see "Database switch" in [DEVELO
 
 ## Tables
 
-`question_attempt` is append-only and uses ids made on the device, so merging progress kept in the browser before sign-in is an insert with `onConflictDoNothing`: sending the same rows twice changes nothing.
+`question_attempt` is append-only and uses ids made on the device, so merging progress kept in the browser before sign-in is an insert with `onConflictDoNothing`: sending the same rows twice changes nothing. The primary key pairs the id with `user_id`, and `(user_id, exam_session_id)` is a composite foreign key to `exam_session` with cascade delete, so an attempt can only belong to an exam of the same learner.
 
 `study_day.day` is a `YYYY-MM-DD` string for the calendar day in Europe/Zagreb. Make it with `toStudyDay()` from `src/lib/dates/study-day.ts`, never from a UTC date, or a session after midnight lands on the wrong day.
 
 Question ids, lesson slugs and badge ids are plain text with no foreign key, because the things they point to live in code.
 
-Times that sync with the browser are stored in milliseconds (`timestamp_ms`), so a value pulled back into the browser equals the one sent. The better-auth tables keep seconds.
+Times that sync with the browser are stored in milliseconds (`timestamp_ms`), so a value pulled back into the browser equals the one sent. The better-auth tables and the `created_at` and `updated_at` of `user_profile` keep seconds.
 
-How the browser fills these tables is in [SYNC.md](./SYNC.md); what account deletion removes is in [ACCOUNTS.md](./ACCOUNTS.md).
+How the browser fills these tables, and the row caps and filters the server applies, is in [SYNC.md](./SYNC.md); what account deletion removes is in [ACCOUNTS.md](./ACCOUNTS.md).
 
 ## Migrations
 
@@ -25,6 +25,8 @@ How the browser fills these tables is in [SYNC.md](./SYNC.md); what account dele
 `pnpm db:push` applies the schema straight to the database without a migration. Use it only for a quick experiment on `local.db`, and delete `local.db` afterwards, because a database made by push and then migrated fails on tables that already exist.
 
 Turso gets the same migrations with a deliberate `DB_MODE=turso pnpm db:migrate`.
+
+There are three migrations: `0000_init.sql`, `0001_exam-licence-and-office.sql`, which added `has_driving_licence` and `exam_office` to `user_profile`, and `0002_study-reminders.sql`, which added `study_reminder` and `push_subscription` (see [REMINDERS.md](./REMINDERS.md)).
 
 ## Seed
 

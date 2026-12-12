@@ -5,7 +5,7 @@ import { join, resolve } from "node:path";
 import { build } from "vite";
 
 export const ROOT = resolve("src/content/voditelj-brodice");
-export const LOCALES = ["en", "de"];
+export const LOCALES = ["en", "de", "it"];
 
 export async function loadModules() {
 	const dir = mkdtempSync(join(tmpdir(), "content-i18n-"));
@@ -67,4 +67,9 @@ export const TEXT_KEYS = new Set([
 	"ref",
 	"when",
 	"name",
+	"term",
+	"definition",
 ]);
+
+// Texts that belong to one language alone (other names of a glossary term), so their number may differ from the Croatian.
+export const OWN_KEYS = new Set(["aka"]);

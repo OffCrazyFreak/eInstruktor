@@ -1,5 +1,6 @@
 {
 	"signInFailed": "Prijava nije uspjela. Pokušaj ponovno.",
 	"signOutFailed": "Odjava nije uspjela. Pokušaj ponovno.",
-	"progressNotSaved": "Napredak se ne može spremiti u ovom pregledniku"
+	"progressNotSaved": "Napredak se ne može spremiti u ovom pregledniku",
+	"searchUnavailable": "Pretraga se nije učitala. Osvježi stranicu i pokušaj ponovno."
 }

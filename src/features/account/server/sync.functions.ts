@@ -4,6 +4,7 @@ import { lookupRequestSession } from "@/features/account/server/request-session.
 import { requireUser } from "@/features/account/server/require-user";
 import { syncProgressForUser } from "@/features/account/server/sync-progress.server";
 import { syncRequestSchema } from "@/features/account/utils/sync-schema";
+import { trackServerEvent } from "@/lib/analytics/server-events.server";
 
 export const syncProgress = createServerFn({ method: "POST" })
 	.validator(syncRequestSchema)
@@ -15,6 +16,9 @@ export const syncProgress = createServerFn({ method: "POST" })
 		} catch (error) {
 			// A raw database error can carry the SQL and its values, so only the log keeps it.
 			console.error("syncProgress failed", error);
+			await trackServerEvent("progress_sync_failed", {
+				error_name: error instanceof Error ? error.name : "unknown",
+			});
 
 			throw new Error("Sinkronizacija nije uspjela");
 		}

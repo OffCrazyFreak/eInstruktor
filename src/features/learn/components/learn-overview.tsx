@@ -2,6 +2,7 @@ import { useTranslations } from "use-intl";
 import ContinueCard from "@/components/custom/content/continue-card";
 import PageShell from "@/components/custom/layout/page-shell";
 import AreaCard from "@/features/learn/components/area-card";
+import GlossaryCard from "@/features/learn/components/glossary-card";
 import IntroLessonCard from "@/features/learn/components/intro-lesson-card";
 import useCourse from "@/lib/content/course-context";
 import {
@@ -91,6 +92,9 @@ export default function LearnOverview() {
 						</li>
 					);
 				})}
+				<li>
+					<GlossaryCard count={course.glossary.length} />
+				</li>
 			</ul>
 		</PageShell>
 	);

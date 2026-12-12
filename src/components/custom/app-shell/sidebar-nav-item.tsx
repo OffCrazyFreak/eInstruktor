@@ -57,6 +57,10 @@ export default function SidebarNavItem({
 			return t(`practiceLinks.${label.key}`);
 		}
 
+		if ("page" in label) {
+			return t(`learnLinks.${label.page}`);
+		}
+
 		if ("area" in label) {
 			return (
 				areas.find((area) => area.slug === label.area)?.title ?? label.area

@@ -14,11 +14,13 @@ import {
 	StaleWhileRevalidate,
 } from "workbox-strategies";
 import {
+	DEFAULT_LOCALE,
 	LOCALES,
 	localeOfPath,
 	stripLocale,
 	withLocale,
 } from "../lib/i18n/locales";
+import "./push";
 
 declare const self: ServiceWorkerGlobalScope & {
 	__WB_MANIFEST: { url: string; revision: string | null }[];
@@ -32,7 +34,9 @@ const PAGES_CACHE = "pages";
 const PRIVATE_PATHS = ["/racun"];
 
 // The message, area and course chunks of each language: only Croatian is precached, the others are kept the first time a visitor loads them, so offline works for the languages that were opened.
-const LANGUAGE_CHUNK = /^\/assets\/(messages-|content-(en|de)-|areas-(en|de)-)/;
+const LANGUAGE_CHUNK = new RegExp(
+	`^/assets/(messages|content|areas)-(${LOCALES.filter((locale) => locale !== DEFAULT_LOCALE).join("|")})-`,
+);
 
 function isPrivatePath(pathname: string): boolean {
 	const path = stripLocale(pathname, LOCALES);
@@ -88,7 +92,8 @@ registerRoute(
 		cacheName: "language-chunks",
 		plugins: [
 			new CacheableResponsePlugin({ statuses: [200] }),
-			new ExpirationPlugin({ maxEntries: 12, maxAgeSeconds: 30 * DAY_SECONDS }),
+			// Room for the chunks of every language across two deploys, so renamed files do not evict a language the visitor opened.
+			new ExpirationPlugin({ maxEntries: 24, maxAgeSeconds: 30 * DAY_SECONDS }),
 		],
 	}),
 );

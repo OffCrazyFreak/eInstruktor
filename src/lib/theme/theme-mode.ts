@@ -85,3 +85,34 @@ function subscribe(onChange: () => void) {
 export function useThemeMode(): ThemeMode {
 	return useSyncExternalStore(subscribe, readThemeMode, () => "auto");
 }
+
+function subscribeResolved(onChange: () => void) {
+	const query = window.matchMedia("(prefers-color-scheme: dark)");
+	const unsubscribeMode = subscribe(onChange);
+
+	query.addEventListener("change", onChange);
+
+	return () => {
+		unsubscribeMode();
+		query.removeEventListener("change", onChange);
+	};
+}
+
+function readResolvedTheme(): "light" | "dark" {
+	const mode = readThemeMode();
+
+	if (mode === "auto") {
+		return systemIsDark() ? "dark" : "light";
+	}
+
+	return mode;
+}
+
+/** The theme being shown, "light" or "dark", also when the mode is "auto"; "light" on the server and during hydration. */
+export function useResolvedTheme(): "light" | "dark" {
+	return useSyncExternalStore(
+		subscribeResolved,
+		readResolvedTheme,
+		() => "light",
+	);
+}

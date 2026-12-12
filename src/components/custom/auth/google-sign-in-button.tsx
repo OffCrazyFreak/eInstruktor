@@ -1,6 +1,7 @@
 import { useTranslations } from "use-intl";
 import GoogleIcon from "@/components/custom/icons/google-icon";
 import { Button } from "@/components/ui/button";
+import { track } from "@/lib/analytics/track";
 import signInWithGoogle from "@/lib/auth/sign-in-with-google";
 import useAuthStatus from "@/lib/auth/use-auth-status";
 import { cn } from "@/lib/utils";
@@ -31,7 +32,10 @@ export default function GoogleSignInButton({
 	return (
 		<Button
 			type="button"
-			onClick={() => signInWithGoogle(returnTo)}
+			onClick={() => {
+				track("sign_in_started", { provider: "google" });
+				signInWithGoogle(returnTo);
+			}}
 			className={cn("h-12 gap-2 rounded-full px-6 font-semibold", className)}
 		>
 			<GoogleIcon className="size-4" />

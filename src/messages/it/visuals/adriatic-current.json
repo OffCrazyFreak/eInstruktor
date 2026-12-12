@@ -1,0 +1,28 @@
+{
+	"hiddenMapLabel": "Sagoma dell'Adriatico con frecce della corrente marina.",
+	"mapLabel": "Adriatico con la corrente, passo {step} di {total}: {text}",
+	"stepCounter": "Passo {step} di {total}",
+	"stepOption": "{number}. {label}",
+	"stepGroup": "Tratti della corrente",
+	"steps": {
+		"entry": {
+			"label": "Ingresso",
+			"text": "La corrente entra nell'Adriatico dal Canale d'Otranto (Otrantska vrata), a sud."
+		},
+		"east": {
+			"label": "Costa orientale",
+			"text": "Risale lungo la costa orientale (Albania, Montenegro, Croazia) verso nord-ovest."
+		},
+		"west": {
+			"label": "Costa italiana",
+			"text": "Torna indietro lungo la costa italiana e così esce dall'Adriatico."
+		},
+		"loop": {
+			"label": "Giro completo",
+			"text": "Gira in senso antiorario. Di solito è debole, più forte nei canali e negli stretti."
+		}
+	},
+	"croatia": "Croazia",
+	"italy": "Italia",
+	"otranto": "Canale d'Otranto"
+}

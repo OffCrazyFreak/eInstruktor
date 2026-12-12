@@ -1,0 +1,13 @@
+{
+	"title": "Glossar",
+	"intro": "{count, plural, one {# Begriff} other {# Begriffe}} aus dem Prüfungsstoff, kurz erklärt, mit Link zur Lektion. Daneben steht der kroatische Begriff, denn ihn verwendet die Prüfung.",
+	"filter": "Begriff finden",
+	"letters": "Buchstaben",
+	"found": "{count, plural, one {# Begriff} other {# Begriffe}}",
+	"empty": "Kein Begriff „{query}“. Versuch es mit einem kürzeren oder anderen Wort.",
+	"lessonLabel": "Lektion: {lesson}",
+	"card": {
+		"summary": "Alle Begriffe aus dem Kurs, kurz erklärt.",
+		"count": "{count, plural, one {# Begriff} other {# Begriffe}}"
+	}
+}

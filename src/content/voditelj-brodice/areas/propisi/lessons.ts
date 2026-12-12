@@ -15,7 +15,7 @@ const lessons: ILesson[] = [
 				type: "text",
 				level: "B",
 				markdown:
-					"Pravila za plovidbu dolaze iz **Pomorskog zakonika** i pravilnika koji ga razrađuju.\n\nZa brodice su danas važna dva pravilnika:\n\n- **Pravilnik o brodicama, čamcima i jahtama** (NN 13/20, izmjena NN 52/20): od 01.02.2020. vrijedi za tehnička pravila, područja plovidbe, upis, preglede i opremu.\n- **Stari Pravilnik o brodicama i jahtama** (NN 27/05 i izmjene): iz njega i dalje vrijedi dio o posadi, dakle kategorije A, B i C, uvjeti i programi ispita. Taj dio vrijedi dok se ne donese novi propis o zvanjima.",
+					"Pravila za plovidbu dolaze iz **Pomorskog zakonika** i pravilnika koji ga razrađuju.\n\nZa brodice su danas važna dva pravilnika:\n\n- **Pravilnik o brodicama, čamcima i jahtama** (NN 13/20, izmjena NN 52/20): od 01.02.2020. vrijedi za tehnička pravila, područja plovidbe, upis, preglede i opremu.\n- **Stari Pravilnik o brodicama i jahtama** (NN 27/05 i izmjene): iz njega i dalje vrijedi dio o posadi, dakle kategorije A, B i C, uvjeti i programi ispita. Taj dio vrijedi dok se ne donese novi propis o zvanjima.\n\nU tom pravilniku je **čamac** upisano plovilo za unutarnje vode, na primjer rijeke i jezera (čl. 4.), a za more vrijede brodica i jahta. U svakodnevnom govoru i u pravilima o svjetlima čamcem zovemo i čamac na vesla ili brodski čamac.",
 			},
 			{
 				type: "text",
@@ -360,17 +360,14 @@ const lessons: ILesson[] = [
 				caption: "Tri vrste pregleda",
 				columns: ["Pregled", "Kada"],
 				rows: [
-					[
-						"Osnovni",
-						"prije prvog upisa, nakon obnove i nakon promjene namjene",
-					],
+					["Osnovni", "prije upisa u upisnik"],
 					[
 						"Redovni",
 						"u propisanim razmacima, ovisno o namjeni, duljini i starosti brodice",
 					],
 					[
 						"Izvanredni",
-						"nakon nesreće, većeg popravka ili preinake, promjene namjene ili područja, kad je redovni odgođen ili postoji sumnja u sigurnost",
+						"nakon nesreće, većeg popravka ili preinake, prelaska s osobne na gospodarsku namjenu ili promjene područja, kad je redovni odgođen ili postoji sumnja u sigurnost",
 					],
 				],
 			},
@@ -393,10 +390,10 @@ const lessons: ILesson[] = [
 			{ type: "check", level: "B", questionId: "propisi-026" },
 		],
 		cheatSheet: [
-			"Osnovni: prije upisa, nakon obnove ili promjene namjene.",
+			"Osnovni: prije upisa.",
 			"Redovni: gospodarske i javne svake 2 godine, osobne (veće od 7 m ili 15 kW, s barem jednim od: zahod, zatvorena kuhinja s plinom, izvedba za više dana, motor u potpalublju, ugrađeni spremnik benzina) svakih 5.",
 			"Brodice starije od 20 godina: svaki redovni pregled na suhom.",
-			"Izvanredni: nakon nesreće, preinake ili promjene namjene.",
+			"Izvanredni: nakon nesreće, preinake ili prelaska na gospodarsku namjenu.",
 			"Jahte pregledava HRB.",
 		],
 		source: "original",
@@ -526,13 +523,13 @@ const lessons: ILesson[] = [
 				type: "warning",
 				level: "B",
 				markdown:
-					"**Ronilac** na površini vuče **žuti ili narančasti balon** promjera najmanje 30 cm. Kad ga vidiš, uspori i zaobiđi ga u širokom luku: ronilac je negdje ispod, a ne nužno točno ispod balona.",
+					"**Ronilac** na površini vuče **žuti ili narančasti balon** promjera najmanje 30 cm (NN 72/21, čl. 51.). Kad ga vidiš, uspori i zaobiđi ga u širokom luku: ronilac je negdje ispod, a ne nužno točno ispod balona.",
 			},
 			{
 				type: "text",
 				level: "B",
 				markdown:
-					"**Ronioci i zastave:** ronilac rekreativac označava mjesto ronjenja plutačom **narančaste ili crvene** boje, promjera najmanje 30 cm, ili ronilačkom zastavicom (narančasti pravokutnik s bijelom dijagonalom ili zastava **A** signalnog kodeksa). Noću plutača ima bljeskalicu vidljivu najmanje 300 m.\n\nOd ronilačke oznake drži najmanje **50 m** (NN 52/25, čl. 49. st. 12). Brod zauzet ronilačkim radovima pokazuje krutu zastavu **A** visoku najmanje 1 m (čl. 30. st. 5).",
+					"**Ronioci i zastave:** ronilac rekreativac označava mjesto ronjenja plutačom **narančaste ili crvene** boje, promjera najmanje 30 cm, ili ronilačkom zastavicom (narančasti pravokutnik s bijelom dijagonalom ili zastava **A** signalnog kodeksa; NN 47/99, čl. 4.). Noću plutača ima bljeskalicu vidljivu najmanje 300 m.\n\nOd ronilačke oznake drži najmanje **50 m** (NN 52/25, čl. 49. st. 12). Brod zauzet ronilačkim radovima pokazuje krutu zastavu **A** visoku najmanje 1 m (čl. 30. st. 5).",
 			},
 			{
 				type: "source-note",

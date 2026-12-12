@@ -1,0 +1,58 @@
+{
+	"diagramHiddenLabel": "Diagramma: la persona non risponde. La prima domanda è se risponde, la seconda se respira normalmente, e ogni risposta porta a un solo passo finale.",
+	"diagramLabel": "Diagramma di primo soccorso: la persona risponde, chiama il 112 e controlla il respiro, poi posizione laterale di sicurezza o rianimazione.",
+	"nodes": {
+		"start": "Il luogo è sicuro? Chiama forte\ne scuoti piano le spalle.",
+		"responds": "Risponde?",
+		"end-responds": "Risponde",
+		"call": "Chiama il 112 (in mare 195). Testa indietro,\nmento in su, al massimo 10 s\nguarda, ascolta, senti.",
+		"breathes": "Respira normalmente?",
+		"end-recovery": "Posizione laterale\ndi sicurezza",
+		"end-cpr": "Rianimazione\n30 : 2"
+	},
+	"yes": "Sì",
+	"no": "No",
+	"back": "Indietro",
+	"restart": "Da capo",
+	"questions": {
+		"check-response": "La persona risponde alla voce e allo scuotimento?",
+		"check-breathing": "La persona respira normalmente?"
+	},
+	"casualtyGroup": "Dove si trova la persona",
+	"casualties": {
+		"adult": "All'asciutto",
+		"drowned": "Tolta dall'acqua"
+	},
+	"cards": {
+		"check-response": {
+			"title": "Controlla la persona",
+			"safety": "Controlla che il luogo sia sicuro.",
+			"shout": "Chiama la persona a voce alta e scuotila piano per le spalle."
+		},
+		"responds": {
+			"title": "La persona risponde",
+			"scope": "Questa sequenza vale per una persona che non risponde.",
+			"notNeeded": "Questa persona risponde, quindi non ti serve."
+		},
+		"check-breathing": {
+			"title": "Chiama aiuto e controlla il respiro",
+			"call": "Chiama subito il 112 (in mare 195) o fai chiamare qualcun altro.",
+			"airway": "Inclina indietro la testa della persona e solleva il mento.",
+			"look": "Per al massimo 10 secondi guarda, ascolta e senti se respira normalmente."
+		},
+		"recovery": {
+			"title": "Posizione laterale di sicurezza",
+			"turn": "Mettila nella posizione laterale di sicurezza e tienila sempre sotto controllo.",
+			"monitor": "Se smette di respirare normalmente, inizia subito la rianimazione."
+		},
+		"cpr": {
+			"title": "Rianimazione di una persona adulta",
+			"hands": "Mani al centro del petto, gomiti tesi.",
+			"compressions": "30 compressioni toraciche, rapide e forti (circa da 100 a 120 al minuto, profonde da 5 a 6 cm).",
+			"breaths": "2 ventilazioni bocca a bocca.",
+			"repeat": "Ripeti 30 : 2 finché arriva aiuto o la persona riprende a respirare."
+		}
+	},
+	"drowningFirst": "A una persona tolta dall'acqua dai prima 5 ventilazioni, poi continua con 30 : 2.",
+	"aedNote": "Se c'è un DAE (defibrillatore automatico esterno) vicino, accendilo e segui le istruzioni vocali."
+}

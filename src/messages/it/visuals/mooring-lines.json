@@ -1,0 +1,39 @@
+{
+	"modeGroup": "Tipo di ormeggio",
+	"modes": {
+		"side": {
+			"label": "Di fianco",
+			"note": "La barca si ormeggia di fianco alla banchina o a un'altra unità.",
+			"description": "La barca sta di fianco alla banchina (vez bokom), ormeggiata con cima di prua, cima di poppa e spring."
+		},
+		"four-buoy": {
+			"label": "Di poppa, gavitello",
+			"note": "Così alla stessa banchina entrano più unità.",
+			"description": "Ormeggio alla mediterranea (četverovez): la barca ha la poppa verso la banchina ed è ormeggiata a essa, mentre la prua è tenuta da un gavitello."
+		},
+		"four-anchor": {
+			"label": "Di poppa, ancora",
+			"note": "Così alla stessa banchina entrano più unità.",
+			"description": "Ormeggio alla mediterranea (četverovez): la barca ha la poppa verso la banchina ed è ormeggiata a essa, mentre la prua è tenuta dall'ancora."
+		}
+	},
+	"legend": {
+		"bowLine": "<name>Cima di prua</name> (pramčani konop): tiene la prua alla banchina",
+		"sternLine": "<name>Cima di poppa</name> (krmeni konop): tiene la poppa alla banchina",
+		"spring": "<name>Spring</name> (špring): impedisce alla barca di scivolare avanti o indietro lungo la banchina",
+		"stern": "<name>Poppa</name>: ormeggiata alla banchina",
+		"bowBuoy": "<name>Prua</name>: sul gavitello (mooring)",
+		"bowAnchor": "<name>Prua</name>: sull'ancora"
+	},
+	"drawingNote": "Il disegno è schematico: mostra a cosa serve ogni cima, non le misure esatte.",
+	"hiddenSceneLabel": "Barca ormeggiata alla banchina, vista dall'alto.",
+	"scene": {
+		"quay": "banchina",
+		"sternTied": "poppa ormeggiata alla banchina",
+		"bowOnBuoy": "prua sul gavitello",
+		"bowOnAnchor": "prua sull'ancora",
+		"sternLine": "di poppa",
+		"spring": "spring",
+		"bowLine": "di prua"
+	}
+}

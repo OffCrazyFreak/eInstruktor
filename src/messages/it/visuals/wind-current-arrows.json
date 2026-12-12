@@ -1,0 +1,35 @@
+{
+	"course": "La barca naviga con rotta 090° (verso est).",
+	"rule": "Il vento prende il nome dalla direzione da cui soffia, la corrente dalla direzione verso cui scorre. La freccia rossa mostra dove ti spinge.",
+	"titles": {
+		"wind": "Vento",
+		"current": "Corrente"
+	},
+	"names": {
+		"wind": {
+			"N": "Vento da nord",
+			"E": "Vento da est",
+			"S": "Vento da sud",
+			"W": "Vento da ovest"
+		},
+		"current": {
+			"N": "Corrente verso nord",
+			"E": "Corrente verso est",
+			"S": "Corrente verso sud",
+			"W": "Corrente verso ovest"
+		}
+	},
+	"origin": {
+		"wind": "Arriva {from, select, N {da nord} E {da est} S {da sud} other {da ovest}} e soffia {to, select, N {verso nord} E {verso est} S {verso sud} other {verso ovest}}.",
+		"current": "Scorre {to, select, N {verso nord} E {verso est} S {verso sud} other {verso ovest}}."
+	},
+	"effect": {
+		"bow": "Dalla prua ti rallenta.",
+		"stern": "Da poppa ti accelera.",
+		"side": "Di lato ti sposta {to, select, N {verso nord} E {verso est} S {verso sud} other {verso ovest}}."
+	},
+	"nameLead": "{name}: ",
+	"panelLabel": "{name}. {origin} La barca naviga verso est. {effect}",
+	"hiddenPanelLabel": "{kind, select, wind {Vento} other {Corrente}} e una barca che naviga verso est",
+	"directionLabel": "Direzione: {kind, select, wind {vento} other {corrente}}"
+}

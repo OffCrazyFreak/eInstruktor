@@ -1,0 +1,38 @@
+{
+	"roseLabel": "Rosa della bussola, prora {course}",
+	"scaleNote": "Gli angoli di errore nel disegno sono ingranditi tre volte, così si vedono.",
+	"sliders": {
+		"trueCourse": "Prora vera (Kp)",
+		"course": "Prora",
+		"variation": "Declinazione",
+		"deviation": "Deviazione",
+		"drift": "Scarroccio e deriva (vento o corrente)",
+		"noDrift": "nessuno",
+		"driftValue": "{side, select, right {a destra} other {a sinistra}} {degrees}°"
+	},
+	"formulas": {
+		"magnetic": "Km (magnetica) = Kp (vera) - var",
+		"compass": "Kk (bussola) = Km (magnetica) - dev"
+	},
+	"conversionNote": "Dalla carta alla bussola sottrai, dalla bussola alla carta sommi. Est (E) è più, ovest (W) è meno. Sulla rosa: la linea blu è il nord magnetico, quella rossa il nord bussola.",
+	"driftNote": "La linea tratteggiata è il percorso reale sul fondo: <mono>{course}</mono>. Per restare sulla linea della carta, tieni la prua di {degrees}° dall'altra parte.",
+	"reading": {
+		"course": "Prora",
+		"direction": "Direzione",
+		"directionValue": "{name} ({code})",
+		"quadrant": "Quadrante",
+		"reciprocal": "Rotta inversa",
+		"inQuadrant": "quadrante {quadrant}",
+		"onBorder": "confine tra i quadranti {first} e {second}"
+	},
+	"points": {
+		"N": "nord",
+		"NE": "nord-est",
+		"E": "est",
+		"SE": "sud-est",
+		"S": "sud",
+		"SW": "sud-ovest",
+		"W": "ovest",
+		"NW": "nord-ovest"
+	}
+}

@@ -53,7 +53,7 @@ const studyCards: IStudyCard[] = [
 		level: "B",
 		prompt: "Was zeigt eine orange oder gelbe Boje im Wasser an?",
 		answer:
-			"Darunter taucht eine Person und zieht an der Oberfläche eine gelbe oder orange Tauchboje (ronilačka oznaka, balon) von mindestens 30 cm hinter sich her. Die Tauchvorschriften verlangen, dass Freizeittauchende die Tauchstelle mit einer orangen oder roten Boje von mindestens 30 cm oder mit einer Tauchflagge kennzeichnen (ein oranges Rechteck mit weißer Diagonale oder die Flagge A). Nachts hat die Boje ein Blinklicht, das mindestens 300 m weit zu sehen ist.\nFahr langsamer und halte mindestens 50 m Abstand zur Markierung: Die tauchende Person ist irgendwo darunter, nicht unbedingt genau unter der Boje.",
+			"Darunter taucht eine Person und zieht an der Oberfläche eine gelbe oder orange Tauchboje (ronilačka oznaka, balon) von mindestens 30 cm hinter sich her (NN 72/21, Art. 51). Freizeittauchende kennzeichnen die Tauchstelle mit einer orangen oder roten Boje von mindestens 30 cm oder mit einer Tauchflagge (ein oranges Rechteck mit weißer Diagonale oder die Flagge A; NN 47/99, Art. 4). Nachts hat die Boje ein Blinklicht, das mindestens 300 m weit zu sehen ist.\nFahr langsamer und halte mindestens 50 m Abstand zur Markierung: Die tauchende Person ist irgendwo darunter, nicht unbedingt genau unter der Boje.",
 		ref: "Mündlich 5",
 		source: "qa-doc-question",
 	},

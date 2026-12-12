@@ -1,5 +1,11 @@
 import type { IExamOffice, IRecurringTopic } from "@/content/course-types";
-import type { IArea, ILesson, IQuestion, IStudyCard } from "@/content/types";
+import type {
+	IArea,
+	IGlossaryTerm,
+	ILesson,
+	IQuestion,
+	IStudyCard,
+} from "@/content/types";
 import type { ReadinessSubjectId } from "@/content/voditelj-brodice/subjects";
 
 /**
@@ -15,6 +21,7 @@ export interface ICourseTranslation extends IAreasTranslation {
 	lessons: ILesson[];
 	questions: IQuestion[];
 	studyCards: IStudyCard[];
+	glossary: IGlossaryTerm[];
 	recurringTopics: IRecurringTopic[];
 	examOffices: IExamOffice[];
 }

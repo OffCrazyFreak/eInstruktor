@@ -498,7 +498,7 @@ const questions: IQuestion[] = [
 			},
 		],
 		explanation:
-			"The nevera (a short summer thunderstorm squall) arrives suddenly, usually from the west (from NW to SW), is short and brings strong wind and a heavy shower. It is hard to forecast exactly.",
+			"The nevera arrives suddenly, usually from the west (from NW to SW), is short and brings strong wind and a heavy shower. It is hard to forecast exactly.",
 		difficulty: 2,
 		source: "original",
 	},
@@ -706,7 +706,7 @@ const questions: IQuestion[] = [
 		options: [
 			{
 				id: "a",
-				text: "The weather getting worse and stronger wind",
+				text: "Worsening weather and stronger wind",
 				correct: true,
 			},
 			{ id: "b", text: "Calm, clear weather", correct: false },

@@ -1,7 +1,7 @@
-// One-off generator for the app icons, iOS launch screens and shortcut tiles. Run from the repo root:
+// One-off generator for the favicons, app icons, iOS launch screens and shortcut tiles. Run from the repo root:
 //   SHARP_FROM=/path/to/folder/with/sharp/ node scripts/generate-pwa-assets.mjs
 // sharp is not a dependency of the app: install it in a throwaway folder (npm i sharp) and point SHARP_FROM at it.
-import { mkdir, readFile } from "node:fs/promises";
+import { mkdir, readFile, writeFile } from "node:fs/promises";
 import { createRequire } from "node:module";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
@@ -15,22 +15,21 @@ const requireApp = createRequire(path.join(ROOT, "noop.js"));
 const { createElement } = requireApp("react");
 const { renderToStaticMarkup } = requireApp("react-dom/server");
 const lucide = requireApp("lucide-react");
+const { ARROW_FACES, BRAND_MARK_VIEW_BOX, WHEEL_PATH, WOOD, WOOD_LIGHT } =
+	await import("../src/components/custom/layout/brand-mark-shape.ts");
 
-const NAVY = "#002c78";
 const APP_NAVY = "#04122a"; // the dark app background, also the manifest background_color
-const SKY = "#00aef3";
-const WHITE = "#ffffff";
+const CREAM = "#fbf6ec"; // the icon tile behind the wood wheel
 const CORNER = 96 / 512; // brand corner radius, as a share of the tile
 
-// The compass mark of the logo (BrandMark), white on the navy tile.
-function markSvg(px) {
+// The ship's wheel with a compass arrow, the same shapes as BrandMark.
+function markSvg(px, wood = WOOD) {
+	const faces = ARROW_FACES.map(
+		(face) => `<polygon points="${face.points}" fill="${face.fill}"/>`,
+	).join("");
+
 	return Buffer.from(
-		`<svg xmlns="http://www.w3.org/2000/svg" width="${px}" height="${px}" viewBox="0 0 32 32">
-<circle cx="16" cy="16" r="15" fill="none" stroke="${WHITE}" stroke-width="2"/>
-<path d="M16 3 L19 16 L16 21 L13 16 Z" fill="${SKY}"/>
-<path d="M16 29 L13 16 L16 11 L19 16 Z" fill="${WHITE}"/>
-<path d="M3 16 L16 13 L21 16 L16 19 Z" fill="${WHITE}" opacity="0.6"/>
-</svg>`,
+		`<svg xmlns="http://www.w3.org/2000/svg" width="${px}" height="${px}" viewBox="${BRAND_MARK_VIEW_BOX}"><path d="${WHEEL_PATH}" fill="${wood}" fill-rule="evenodd"/>${faces}</svg>`,
 	);
 }
 
@@ -38,7 +37,7 @@ function tileSvg(size, rounded) {
 	const radius = rounded ? Math.round(size * CORNER) : 0;
 
 	return Buffer.from(
-		`<svg xmlns="http://www.w3.org/2000/svg" width="${size}" height="${size}"><rect width="${size}" height="${size}" rx="${radius}" fill="${NAVY}"/></svg>`,
+		`<svg xmlns="http://www.w3.org/2000/svg" width="${size}" height="${size}"><rect width="${size}" height="${size}" rx="${radius}" fill="${CREAM}"/></svg>`,
 	);
 }
 
@@ -56,6 +55,59 @@ async function iconTile(size, { rounded, markRatio }) {
 		.png();
 }
 
+// Favicons: the full wheel on a rounded cream tile, as SVG and as an ICO holding 16, 32 and 48 px PNGs.
+function faviconSvg() {
+	const mark = markSvg(28)
+		.toString()
+		.replace(/^<svg[^>]*>/, "")
+		.replace(/<\/svg>$/, "");
+
+	return `<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32">
+<rect width="32" height="32" rx="6" fill="${CREAM}"/>
+<svg x="2" y="2" width="28" height="28" viewBox="${BRAND_MARK_VIEW_BOX}">${mark}</svg>
+</svg>
+`;
+}
+
+function icoFromPngs(pngs) {
+	const header = Buffer.alloc(6 + 16 * pngs.length);
+	header.writeUInt16LE(1, 2);
+	header.writeUInt16LE(pngs.length, 4);
+	let offset = header.length;
+
+	pngs.forEach(({ size, data }, index) => {
+		const entry = 6 + 16 * index;
+		header.writeUInt8(size, entry);
+		header.writeUInt8(size, entry + 1);
+		header.writeUInt16LE(1, entry + 4);
+		header.writeUInt16LE(32, entry + 6);
+		header.writeUInt32LE(data.length, entry + 8);
+		header.writeUInt32LE(offset, entry + 12);
+		offset += data.length;
+	});
+
+	return Buffer.concat([header, ...pngs.map(({ data }) => data)]);
+}
+
+// The bare wheel, for the share image source (scripts/og-image.html) and other artwork.
+await writeFile(path.join(ROOT, "public/brand/mark.svg"), markSvg(512));
+
+const favicon = faviconSvg();
+await writeFile(path.join(ROOT, "public/favicon.svg"), favicon);
+const faviconPngs = await Promise.all(
+	[16, 32, 48].map(async (size) => ({
+		size,
+		data: await sharp(Buffer.from(favicon), { density: (72 * size) / 32 })
+			.resize(size, size)
+			.png()
+			.toBuffer(),
+	})),
+);
+await writeFile(
+	path.join(ROOT, "public/favicon.ico"),
+	icoFromPngs(faviconPngs),
+);
+
 const icons = path.join(ROOT, "public/brand/icons");
 await mkdir(icons, { recursive: true });
 
@@ -72,7 +124,7 @@ await (await iconTile(180, { rounded: false, markRatio: 0.62 })).toFile(
 	path.join(icons, "apple-touch-icon-180.png"),
 );
 
-// iOS launch screens: the app navy the manifest uses, so the launch screen and the first frame match, with the mark in the middle.
+// iOS launch screens: the app navy the manifest uses, so the launch screen and the first frame match, with the lighter wheel in the middle.
 const splash = path.join(ROOT, "public/splash");
 await mkdir(splash, { recursive: true });
 const devices = JSON.parse(
@@ -97,7 +149,7 @@ for (const device of devices) {
 	})
 		.composite([
 			{
-				input: await sharp(markSvg(mark)).png().toBuffer(),
+				input: await sharp(markSvg(mark, WOOD_LIGHT)).png().toBuffer(),
 				left: Math.round((pxWidth - mark) / 2),
 				top: Math.round((pxHeight - mark) / 2),
 			},
@@ -106,7 +158,7 @@ for (const device of devices) {
 		.toFile(path.join(splash, `apple-splash-${pxWidth}-${pxHeight}.png`));
 }
 
-// Shortcut tiles: the same lucide icons as the navigation, white on navy; a masked tile is full bleed, an unmasked one keeps the corner radius.
+// Shortcut tiles: the same lucide icons as the navigation, wood on cream; a masked tile is full bleed, an unmasked one keeps the corner radius.
 const shortcuts = path.join(ROOT, "public/brand/shortcuts");
 await mkdir(shortcuts, { recursive: true });
 const SHORTCUTS = {
@@ -120,7 +172,7 @@ for (const [id, iconName] of Object.entries(SHORTCUTS)) {
 	const glyph = renderToStaticMarkup(
 		createElement(lucide[iconName], {
 			size: glyphPx,
-			color: WHITE,
+			color: WOOD,
 			strokeWidth: 2,
 		}),
 	);
@@ -142,4 +194,4 @@ for (const [id, iconName] of Object.entries(SHORTCUTS)) {
 	}
 }
 
-console.log("Generated icons, launch screens and shortcut tiles.");
+console.log("Generated favicons, icons, launch screens and shortcut tiles.");

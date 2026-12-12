@@ -1,0 +1,13 @@
+{
+	"inputLabel": "Caratteristica della luce",
+	"boatPosition": "Posizione della barca",
+	"sectorName": "Settore {color, select, red {rosso} other {bianco}}",
+	"redSectorNote": "La luce è rossa: nel settore sei sopra una secca. Cambia rotta finché non vedi di nuovo il bianco.",
+	"whiteSectorNote": "La luce è bianca: navighi nel settore sicuro.",
+	"multiColorNote": "Più colori significano settori: da direzioni diverse vedi un altro colore. Il ritmo è lo stesso in ogni settore.",
+	"lighthouseLabel": "Faro con caratteristica {code}",
+	"sectorChart": {
+		"label": "La barca si trova sul rilevamento {degrees}° dal faro.",
+		"shallows": "secca"
+	}
+}

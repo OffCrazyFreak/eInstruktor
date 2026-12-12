@@ -119,7 +119,7 @@ const lessons: ILesson[] = [
 				type: "warning",
 				level: "common",
 				markdown:
-					"As soon as you see signs of the bura, **head straight for the nearest safe harbour or cove**. With the jugo you have more time, but the waves grow for hours, so do not wait until the last moment then either.",
+					"As soon as you see signs of the bura, **head straight for the nearest safe harbour or cove**. With the jugo you have more time, but the waves grow for hours, so do not wait for the last moment even then.",
 			},
 			{
 				type: "remember",
@@ -530,7 +530,7 @@ const lessons: ILesson[] = [
 				type: "text",
 				level: "B",
 				markdown:
-					"The **Adriatic current** is part of the Mediterranean one. It enters through the Strait of Otranto (Otrantska vrata), runs along the eastern coast (Albania, Montenegro, Croatia) towards the north-west and returns along the Italian coast. It circulates **anticlockwise**. It is usually weak, and stronger in channels and narrows.",
+					"The **Adriatic current** is part of the Mediterranean one. It enters through the Strait of Otranto (Otrantska vrata), runs along the eastern coast (Albania, Montenegro, Croatia) towards the north-west and returns along the Italian coast. It circulates **anticlockwise**. It is usually weak, and stronger in channels and straits.",
 			},
 			{
 				type: "visual",

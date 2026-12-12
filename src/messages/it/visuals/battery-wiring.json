@@ -1,0 +1,24 @@
+{
+	"wiringGroup": "Tipo di collegamento",
+	"wirings": {
+		"serijski": {
+			"label": "In serie",
+			"summary": "Collegamento in serie (positivo dell'una al negativo dell'altra): 12 V + 12 V = 24 V.",
+			"drawingLabel": "Due batterie collegate in serie: il positivo della prima con un cavo al negativo della seconda, il negativo e il positivo liberi sono l'uscita"
+		},
+		"paralelni": {
+			"label": "In parallelo",
+			"summary": "Collegamento in parallelo (positivo con positivo, negativo con negativo): 100 Ah + 100 Ah = 200 Ah.",
+			"drawingLabel": "Due batterie collegate in parallelo: positivo con positivo e negativo con negativo"
+		}
+	},
+	"note": "Due batterie da 12 V e 100 Ah. Ah è la capacità, non la tensione.",
+	"voltage": "Tensione",
+	"capacity": "Capacità",
+	"added": "si somma",
+	"unchanged": "resta uguale",
+	"outputMinus": "uscita −",
+	"outputPlus": "uscita +",
+	"volts": "{value} V",
+	"ampereHours": "{value} Ah"
+}

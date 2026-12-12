@@ -1,0 +1,11 @@
+{
+	"continueCard": {
+		"eyebrow": "CONTINUA",
+		"beforeEverything": "Prima di tutto",
+		"read": "Letto al {percent}%",
+		"newLesson": "Nuova lezione, {minutes} min",
+		"resume": "Riprendi",
+		"start": "Inizia"
+	},
+	"exemptBadge": "Esente con la patente"
+}

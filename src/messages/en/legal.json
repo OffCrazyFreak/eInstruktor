@@ -1,103 +1,346 @@
 {
 	"updatedOn": "Last updated {date}",
 	"inShort": "In short",
-	"contact": "Contact: through the <link>GitHub repository</link>",
+	"contact": "Contact: <contact>contact@kormilo.eu</contact> or <issues>GitHub</issues>",
 	"privacy": {
-		"eyebrow": "PRIVACY POLICY",
-		"title": "Privacy",
+		"eyebrow": "LEGAL",
+		"title": "Privacy Policy",
 		"summary": {
-			"local": "Without signing in, your progress stays in your browser and we send it nowhere. Hosting, as with every website, sees your IP address when you visit.",
-			"google": "With Google sign-in we save your name, email, profile picture, Google account ID, sign-in tokens and progress, so you see them on every device.",
-			"deletion": "Once you have signed in, you delete your account on the Account page. Deleting removes the Google ID, the sign-in tokens and all sessions, and replaces the name, email and picture with anonymous data.",
-			"noTracking": "We have no ads and no tracking cookies."
+			"local": "Without an account, your progress stays in your browser and we send it nowhere.",
+			"google": "With Google sign-in we save your name, email, profile picture and progress, so you see them on every device. You can delete your account whenever you want.",
+			"analytics": "We count visits with PostHog, without cookies and without recognising anyone, and you can switch counting off.",
+			"errors": "When something breaks, Sentry gets a technical description of the error, without your name, email or account data, and we do not store your IP address.",
+			"noTracking": "We have no ads, we do not sell data and we have no tracking cookies."
 		},
-		"whoWeAre": {
-			"title": "Who we are",
-			"body": "Kormilo is a free app for preparing for the boat skipper exam. It is run and maintained by the author of the project, who is responsible for the data described on this page."
-		},
-		"signedOut": {
-			"title": "Without signing in: everything is in your browser",
-			"intro": "You can use the app without an account. Your progress is then saved only in the <b>localStorage</b> of your browser, on your device:",
-			"profile": "the category you chose (A or B), your exam date, the office where you take the exam and whether you have a driving licence, if you enter them",
-			"answers": "answers to questions, finished lessons and flagged questions",
-			"exams": "mock exams, badges, study days, the mark that the exam is passed and dismissed notices",
-			"browserMemory": "In sessionStorage we record whether the sign-in offer has already been shown to you, so you do not see it several times in the same visit, and the question sets or cards in progress, so you can continue them when you return to the page. This disappears when you close the browser tab. While you are signed in, the browser also remembers what has already been saved to your account, so that it sends only the changes. It also remembers your name and the address of your Google picture, so that your avatar shows straight away the next time you open the app; this is deleted when you sign out or delete your account. If the session ends on another device, it stays until your next visit, so the avatar may briefly show the old name and picture.",
-			"notSent": "We send this progress nowhere. You delete it by clearing the data of this site in your browser."
-		},
-		"signedIn": {
-			"title": "With Google sign-in",
-			"intro": "Signing in is voluntary and serves only to keep your progress and carry it to other devices. When you sign in with Google, we save the following in our database:",
-			"identity": "the name, email address and profile picture that Google sends us",
-			"progress": "progress: answers, lessons, mock exams, flags, badges, study days, category, exam date, the office where you take the exam, whether you have a driving licence and the day the exam was marked as passed",
-			"tokens": "the Google ID of your account and the sign-in tokens that Google issues (access, refresh and ID token)",
-			"session": "session data: the session cookie, the IP address and the type of browser you sign in from",
-			"sync": "When you sign in, we carry the progress that is already in your browser over to your account, and while you are signed in, every change is also saved to your account a few seconds later. This way you see it on every device where you sign in.",
-			"cookies": "The session cookie is necessary for signing in to work. Next to it is a second cookie with a signed copy of the session data (name, email, picture address, IP address, browser type and session ID) that is valid for at most 5 minutes, so the page does not have to ask the database every time. We do not save a password because there is none: signing in goes only through Google."
-		},
-		"retention": {
-			"title": "Why and for how long",
-			"purpose": "We use the data only to make the app work for you: so you see your progress, weak topics and exam readiness. We do not sell it, we do not share it for advertising and we do not use third-party analytics.",
-			"legalBasis": "Data that comes with an account is kept as long as you have the account. The legal basis is the service you ask for when you sign in (Article 6(1)(b) of the General Data Protection Regulation, GDPR)."
-		},
-		"processors": {
-			"title": "Who else processes data",
-			"google": "Google, for signing in (we receive the name, email, picture and ID from it)",
-			"netlify": "Netlify, the hosting on which the app runs",
-			"database": "the provider of the database in which the progress that comes with an account is kept",
-			"hostingLogs": "At every visit the hosting sees your IP address and may keep technical logs for a short time for security and server operation, even when you are not signed in.",
-			"outsideEu": "Google and Netlify are companies from the USA, so the data they process may also be processed outside the European Union."
-		},
-		"deletion": {
-			"title": "Deleting your account",
-			"intro": "Once you have signed in, you delete your account on the <link>Account</link> page with the button “Delete account”. Deleting immediately:",
-			"unlinksGoogle": "removes the link with Google: the Google ID of your account and the sign-in tokens (access, refresh and ID token)",
-			"removesSessions": "deletes all sessions, so you are signed out on all devices, and the confirmation requests that are still waiting",
-			"removesProfile": "deletes the category, exam date, office, the driving licence information and the mark that the exam is passed",
-			"anonymises": "permanently replaces the name, email and picture with anonymous data, so they can no longer be restored",
-			"whatStays": "Answers to questions, lessons, mock exams, flags, badges and study days stay in the database without a name, an email or a link to a Google account, as statistics about which questions are hard. We delete the progress in this browser only if you choose that in the same step. If you later sign in again with the same Google account, you get a new, empty account.",
-			"noAccess": "If you cannot get into your account, request the deletion through the <link>GitHub repository</link>: open an issue titled “Deletion request” and do not enter personal data in it. We will reply to you through your GitHub account."
-		},
-		"rights": {
-			"title": "Your rights",
-			"body": "You can ask for access to your data, correction, deletion or restriction of processing. Contact us through the <link>GitHub repository</link>, as for deletion, without personal data in the issue itself. If you think we process data in breach of the rules, you can contact the Croatian Personal Data Protection Agency (Agencija za zaštitu osobnih podataka, AZOP).",
-			"terms": "The rules for using the app are in the <link>terms of use</link>."
+		"sections": {
+			"controller": {
+				"title": "Who is responsible for your data",
+				"blocks": {
+					"intro": "Kormilo is a free app for preparing for the Croatian boat operator exam. One person runs it, with no company, ads or payments. The controller of your personal data is:",
+					"who": {
+						"name": "Jakov Jakovac, Zagreb, Croatia",
+						"email": "email: <contact>contact@kormilo.eu</contact>"
+					},
+					"dpo": "We have no data protection officer, because the law does not require one for this kind of processing."
+				}
+			},
+			"signedOut": {
+				"title": "Without signing in: everything stays in your browser",
+				"blocks": {
+					"intro": "You can use the app without an account. Your progress is then saved only in your browser's <b>localStorage</b>, on your device:",
+					"list": {
+						"profile": "the chosen category (A or B), the exam date, the office where you take the exam and whether you have a driving licence, if you enter them",
+						"answers": "answers to questions, finished lessons and flagged questions",
+						"exams": "mock exams, badges, study days, the mark that you passed the exam and dismissed notices"
+					},
+					"browserMemory": "In sessionStorage we note whether the sign-in offer has already been shown, so you do not see it several times in one visit, and any question sets or cards in progress, so you can continue after coming back to the page. This disappears when you close the browser tab. While you are signed in, the browser also remembers what has already been saved to the account, so it sends only changes. It also remembers your name and the address of your Google picture, so your avatar appears at once the next time you open the app; this is deleted when you sign out or delete your account. If the session ends on another device, it stays until your next visit, so the avatar may briefly show the old name and picture.",
+					"notSent": "We send this progress nowhere. You delete it by clearing this site's data in your browser.",
+					"basis": "Your browser stores only what the app needs to work the way you ask and to remember your settings, and none of it is used for tracking, so no consent is needed for it (Article 43(4) of the Croatian Electronic Communications Act)."
+				}
+			},
+			"signedIn": {
+				"title": "With Google sign-in",
+				"blocks": {
+					"intro": "Signing in is voluntary and only serves to keep your progress and carry it to other devices. When you sign in with Google, we save in our database:",
+					"list": {
+						"identity": "the name, email address and profile picture that Google sends us",
+						"progress": "progress: answers, lessons, mock exams, flags, badges, study days, category, exam date, the office where you take the exam, whether you have a driving licence and the day the exam was marked as passed",
+						"tokens": "your Google account ID and the sign-in tokens Google issues (access, refresh and ID token)",
+						"session": "session data: the session cookie, the IP address and the type of browser you sign in from",
+						"reminder": "if you turn on the daily reminder: the chosen time, timezone and language, plus the address and keys of your browser's push service, so we can send you the notification (we delete the addresses when you switch the reminder off or delete your account)"
+					},
+					"sync": "When you sign in, the progress already in your browser is moved to your account, and while you are signed in every change is also saved to the account a few seconds later. That way you see it on every device where you sign in.",
+					"cookies": "The session cookie is needed for sign-in to work. It is valid for 7 days and is extended while you use the app. Next to it is a second cookie with a signed copy of the session data (name, email, picture address, IP address, browser type and session ID), valid for at most 5 minutes, so the site does not have to ask the database every time. We store no password because there is none: sign-in works only through Google.",
+					"basis": "The legal basis is the service you ask for when you sign in (Article 6(1)(b) of the General Data Protection Regulation, GDPR).",
+					"optional": "Signing in is not required. Without an account you can use every lesson, practice set and the mock exam, only without saving to an account and carrying progress to other devices."
+				}
+			},
+			"analytics": {
+				"title": "Counting visits",
+				"blocks": {
+					"intro": "To learn which lessons and questions help and where people get stuck, we count visits and steps in the app on kormilo.eu with PostHog. We do it without cookies and without storing anything in your browser, and we recognise no one, also while you are signed in. We send:",
+					"list": {
+						"pages": "which page you open (the address without the part after the question mark, except campaign tags such as utm_source, utm_medium and utm_campaign, which we keep if the link has them), the page language, the name of the site you came from and whether you use the installed app",
+						"device": "the type of browser, operating system and device, the screen and window size and how far you scrolled down the page",
+						"clicks": "what you click and where on the page, for click maps; we do not record clicks or text where your name or email is shown",
+						"steps": "steps in learning: a finished lesson, a practice result, the start and result of a mock exam, starting to sign in and installing the app, with a mark for whether you use an account (yes or no)",
+						"speed": "how fast the page loaded"
+					},
+					"server": "The server also counts new accounts, sign-ins, deleted accounts and failed progress saves, with no link to you or your account. This count does not follow the switch below, because the server cannot see a choice saved in your browser.",
+					"hash": "PostHog computes a one-way digest from the IP address, the browser type and the day, so it counts visits on the same day as one visitor, and it does not store the IP address. The digest changes every day, so it cannot follow you from one day to the next.",
+					"where": "PostHog keeps visit data on servers in Frankfurt (EU) for at most one year.",
+					"basis": "The legal basis is our legitimate interest in seeing what in the app helps and what gets stuck, so we can keep improving it (Article 6(1)(f) GDPR).",
+					"optOut": "You can switch counting off here. The choice is remembered in this browser. We also count nothing when <gpc>Global Privacy Control</gpc> is on in your browser.",
+					"optOutSwitch": "Count my visits"
+				}
+			},
+			"errors": {
+				"title": "Error reports",
+				"blocks": {
+					"intro": "When an error happens in the app or on the server, we send its technical description to Sentry so we can find and fix it. We send:",
+					"list": {
+						"error": "the type and description of the error and the place in the code where it happened",
+						"page": "the page address without the part after the question mark",
+						"browser": "the type of browser and operating system",
+						"timing": "the app version and, for one visit in ten, how long the page load and the server actions took, also when no error happens"
+					},
+					"notSent": "Error reports do not include your IP address, and the address that comes with the connection is not stored. We do not send your name, email, cookies or anything you type or save.",
+					"where": "Sentry keeps reports on servers in Frankfurt (EU) for 30 days.",
+					"basis": "The legal basis is our legitimate interest in the app working safely and without errors (Article 6(1)(f) GDPR)."
+				}
+			},
+			"hosting": {
+				"title": "Hosting and technical logs",
+				"blocks": {
+					"body": "The app runs on Netlify. As with every website, Netlify records your IP address, browser type, the page address and the page you came from at every visit, even when you are not signed in. It keeps traffic logs for up to 30 days and archive copies for up to 13 months; security and abuse logs for up to one year and their archive for up to 6 years. The legal basis is our legitimate interest in the site working and being protected (Article 6(1)(f) GDPR).",
+					"fonts": "We serve fonts and images ourselves, so your browser does not contact Google Fonts or similar services. The only exception is your Google profile picture while you are signed in: your browser loads it directly from Google."
+				}
+			},
+			"messages": {
+				"title": "When you write to us",
+				"blocks": {
+					"email": "If you write to <contact>contact@kormilo.eu</contact>, we use your message only to reply and keep it as long as it is needed for the reply and any follow-up. The legal basis is our legitimate interest in answering your message (Article 6(1)(f) GDPR).",
+					"github": "If you open an issue on <issues>GitHub</issues>, it is public and GitHub's privacy rules apply to it. Do not put personal data in it."
+				}
+			},
+			"processors": {
+				"title": "Who else processes data",
+				"blocks": {
+					"intro": "We work with these providers, each only for its own purpose:",
+					"list": {
+						"google": "Google (USA): sign-in; for sign-in Google is a separate controller, and we receive the name, email, picture and account ID from it",
+						"netlify": "Netlify (USA): hosting of the app",
+						"turso": "Turso (USA): the database for accounts and progress, on a server in Ireland (EU)",
+						"sentry": "Sentry (USA): error reports, with data in Frankfurt (EU)",
+						"posthog": "PostHog (USA): counting visits, with data in Frankfurt (EU)",
+						"push": "your browser's push service (Google, Apple, Mozilla or Microsoft), only if you turn on the reminder: it passes the notification on to your device",
+						"cloudflare": "Cloudflare (USA): DNS and email forwarding"
+					},
+					"transfers": "These are all companies from the USA, so data may also be processed outside the European Union. Google, Netlify, Sentry, PostHog and Cloudflare are therefore part of the EU-U.S. Data Privacy Framework, for which the European Commission has decided that it ensures an adequate level of protection. Turso is not on that list, but it keeps the database on a server in the EU.",
+					"noSale": "We do not sell data and we do not share it for advertising."
+				}
+			},
+			"retention": {
+				"title": "How long we keep data",
+				"blocks": {
+					"list": {
+						"browser": "data in your browser: until you delete it or clear this site's data in your browser",
+						"account": "account data: as long as you have the account; after deletion only learning data (answers, lessons, mock exams, flags, badges and study days) without a name, email or link to a Google account remains. Database backups are kept for up to one day.",
+						"session": "session cookie: 7 days, extended while you use the app; the signed copy of the session data: 5 minutes",
+						"reminder": "study reminder settings: until you delete your account; notification addresses: until you switch the reminder off or delete your account",
+						"analytics": "visit data: at most one year",
+						"errors": "error reports: 30 days",
+						"hosting": "hosting logs (Netlify): traffic logs up to 30 days, archive up to 13 months; security logs up to one year, archive up to 6 years",
+						"messages": "emails: as long as they are needed for the reply"
+					}
+				}
+			},
+			"deletion": {
+				"title": "Deleting your account",
+				"blocks": {
+					"intro": "Once you have signed in, you delete your account on the <account>Account</account> page with the \"Delete account\" button. Deleting immediately:",
+					"list": {
+						"unlinksGoogle": "removes the link to Google: your Google account ID and the sign-in tokens (access, refresh and ID token)",
+						"removesSessions": "deletes all sessions, so it signs you out on all devices, and any pending verification requests",
+						"removesProfile": "deletes the category, exam date, office, driving licence information and the mark that you passed the exam",
+						"removesReminder": "deletes the study reminder and the notification addresses",
+						"anonymises": "replaces the name, email and picture with anonymous data; a database backup could bring them back for at most one more day, and after that never"
+					},
+					"whatStays": "Answers to questions, lessons, mock exams, flags, badges and study days stay in the database without a name, email or link to a Google account, as statistics on which questions are hard. We delete the progress in this browser only if you choose that in the same step. If you later sign in again with the same Google account, you get a new account without the old data; any progress still in this browser is then moved into it.",
+					"noAccess": "If you cannot get into your account, ask for deletion at <contact>contact@kormilo.eu</contact>."
+				}
+			},
+			"storage": {
+				"title": "Cookies and browser storage",
+				"blocks": {
+					"body": "We use only the cookies needed for sign-in, described above, short-lived cookies (up to 10 minutes) while a sign-in with Google is in progress, and browser storage for your progress and settings. We have no tracking or advertising cookies, and PostHog and Sentry store nothing in your browser. If you switch visit counting off, we remember that choice in your browser."
+				}
+			},
+			"rights": {
+				"title": "Your rights",
+				"blocks": {
+					"intro": "You have the right to ask for:",
+					"list": {
+						"access": "access to the data we hold about you and a copy of it",
+						"rectification": "correction of inaccurate data",
+						"erasure": "deletion of your data (you can also delete your account on the <account>Account</account> page)",
+						"restriction": "restriction of processing",
+						"portability": "your account data in a machine-readable format"
+					},
+					"objection": "<b>Right to object:</b> you can object at any time to processing based on our legitimate interest (counting visits, error reports, technical logs, messages). You switch visit counting off with the switch above; for the rest, write to us. The server's counts of sign-ins, new accounts and deleted accounts stay on even then, because the server cannot see your choice, and they are not linked to you.",
+					"how": "Send requests to <contact>contact@kormilo.eu</contact>. We reply without undue delay and within one month at the latest; in complex cases this can be extended by two more months, and then we tell you why. We may ask you to confirm that the account is yours, for example with a message from the account's email address.",
+					"complaint": "If you think we process data against the rules, you can complain to the Croatian <azop>Personal Data Protection Agency (AZOP)</azop>, Ulica Metela Ožegovića 16, 10000 Zagreb, or to the supervisory authority of the country where you live."
+				}
+			},
+			"children": {
+				"title": "Children",
+				"blocks": {
+					"body": "You can learn without an account at any age. Open an account if you are at least 16, or with the permission of a parent or guardian."
+				}
+			},
+			"decisions": {
+				"title": "Automated decisions",
+				"blocks": {
+					"body": "The app works out exam readiness and weak topics from your answers. It is only a study aid and makes no decision about you."
+				}
+			},
+			"changes": {
+				"title": "Changes",
+				"blocks": {
+					"body": "When we change how we process data, we update this policy and the date at the top of the page. Before we use data for a new purpose, we will tell you in the app."
+				}
+			}
 		}
 	},
 	"terms": {
-		"eyebrow": "TERMS OF USE",
-		"title": "Terms of use",
+		"eyebrow": "LEGAL",
+		"title": "Terms of Use",
 		"summary": {
-			"unofficial": "Kormilo is a free study aid. It is not an official app of the Ministry or of a harbour master''s office (lučka kapetanija).",
+			"unofficial": "Kormilo is a free, unofficial study aid. It is not an official app of the Ministry or the harbour master's office.",
 			"estimate": "Readiness and the mock exam are an estimate, not a guarantee that you will pass.",
-			"officialSources": "Where something in the app differs from the official sources, the official sources apply."
+			"sea": "At sea you make the decisions: the app does not replace training, official regulations or good seamanship.",
+			"officialSources": "When something in the app differs from official sources, the official sources apply."
 		},
-		"about": {
-			"title": "What Kormilo is",
-			"body": "Kormilo is a free app for preparing for the boat skipper exam, categories A and B: short lessons, practice questions and a mock exam. You use it with or without an account, with no payment and no ads.",
-			"unofficial": "The app is not an official source. You take the exam in front of a panel of the Ministry of the Sea, Transport and Infrastructure (Ministarstvo mora, prometa i infrastrukture) or of a harbour master''s office, and only they decide whether it is passed."
-		},
-		"estimate": {
-			"title": "An estimate, not a guarantee",
-			"body": "The app calculates exam readiness, weak topics and the mock exam result from your answers. This is an <b>estimate</b>, not a guarantee that you will pass. The real exam is oral, and there is no official list of questions or prescribed number of questions, so our mock exam is a simulation, not an official format."
-		},
-		"sources": {
-			"title": "Where the content comes from",
-			"lessons": "We wrote the lessons and practice questions ourselves, based on the Ordinance on Boats and Yachts (Pravilnik o brodicama i jahtama, NN 27/05 and amendments) and the Ordinance on Boats, Small Craft and Yachts (Pravilnik o brodicama, čamcima i jahtama, NN 13/20, 52/20).",
-			"oralCards": "We wrote the questions and answers on the oral exam cards ourselves, based on the rules that apply today (Ordinance on the Safety of Maritime Navigation, Pravilnik o sigurnosti pomorske plovidbe, NN 52/25).",
-			"changes": "Fees, the application procedure and the rules may change. Next to the facts we write when we last checked them.",
-			"precedence": "If something in the app differs from the Official Gazette (Narodne novine, NN), the Ministry or a harbour master''s office, <b>the official sources apply</b>."
-		},
-		"errors": {
-			"title": "Errors in the content",
-			"body": "We try to make everything correct, but mistakes are possible. If you find a wrong answer or an outdated rule, tell us through the <link>GitHub repository</link>."
-		},
-		"usage": {
-			"title": "Use and responsibility",
-			"ownStudy": "Use the content for your own study.",
-			"noAbuse": "Do not try to disrupt the app or to access the data of other people.",
-			"asIs": "The app is offered as it is. We are not responsible for damage that arises from relying on its content, either at the exam or at sea.",
-			"changes": "We may change the app and these terms. The date of the last change is at the top of the page.",
-			"privacy": "How we handle your data is described in the <link>privacy policy</link>."
+		"sections": {
+			"provider": {
+				"title": "Who provides the service",
+				"blocks": {
+					"body": "Kormilo is run by Jakov Jakovac from Zagreb as a personal, non-commercial project: no company, ads or payments. Contact: <contact>contact@kormilo.eu</contact>."
+				}
+			},
+			"acceptance": {
+				"title": "Accepting these terms",
+				"blocks": {
+					"body": "These terms apply to every use of the app on kormilo.eu, with or without an account. By signing in you accept these terms and the <privacy>Privacy Policy</privacy>. If you do not agree with the terms, do not use the app."
+				}
+			},
+			"about": {
+				"title": "What Kormilo is and is not",
+				"blocks": {
+					"body": "Kormilo is a free app for preparing for the boat operator exam, categories A and B: short lessons, practice questions and a mock exam. You use it with or without an account, without paying and without ads.",
+					"unofficial": "The app is not an official source. You take the exam before a board of the Ministry of the Sea, Transport and Infrastructure or a harbour master's office, and only they decide whether you have passed.",
+					"notSubstitute": "Kormilo does not replace training at an authorised school, official handbooks or the regulations published in Narodne novine (the Croatian official gazette)."
+				}
+			},
+			"estimate": {
+				"title": "An estimate, not a guarantee",
+				"blocks": {
+					"body": "Exam readiness, weak topics and the mock exam result are calculated by the app from your answers. It is an <b>estimate</b>, not a guarantee that you will pass. The real exam is oral, and there is no official list of questions or a prescribed number of questions, so our mock exam is a simulation, not the official format."
+				}
+			},
+			"sources": {
+				"title": "Where the content comes from",
+				"blocks": {
+					"list": {
+						"lessons": "We wrote the lessons and practice questions ourselves, following the Ordinance on Boats and Yachts (NN 27/05 and amendments) and the Ordinance on Boats, Small Craft and Yachts (NN 13/20, 52/20).",
+						"oralCards": "We wrote the questions and answers on the oral exam cards ourselves, following the regulations in force today (Ordinance on the Safety of Maritime Navigation, NN 52/25).",
+						"changes": "Fees, the application procedure and regulations can change. Next to the facts we show when we last checked them."
+					},
+					"precedence": "If something in the app differs from Narodne novine, the Ministry or the harbour master's office, <b>the official sources apply</b>."
+				}
+			},
+			"sea": {
+				"title": "Safety at sea",
+				"blocks": {
+					"body": "Kormilo is a study aid, not a navigation aid, and you should not use it for decisions at sea. When you are on the water, follow the weather forecast, the harbour master's instructions, nautical charts and the regulations, and do not set out when something is not safe.",
+					"skipper": "The boat operator, not the app, is responsible for handling the boat, the safety of the people on board and following the rules."
+				}
+			},
+			"yours": {
+				"title": "Your responsibility",
+				"blocks": {
+					"list": {
+						"decisions": "The decisions you make based on the app's content, at the exam and at sea, are your responsibility.",
+						"check": "Before the exam, check the rules, fees and procedure with the harbour master's office or the Ministry.",
+						"device": "Look after your device and Google account: whoever can access them can also access your progress in Kormilo.",
+						"browser": "Progress without an account exists only in your browser. If you clear your browser data or change devices, it is gone."
+					}
+				}
+			},
+			"account": {
+				"title": "Account",
+				"blocks": {
+					"list": {
+						"optional": "An account is optional, and you open it with Google sign-in.",
+						"delete": "You can delete your account whenever you want, on the <account>Account</account> page.",
+						"suspend": "We may lock or delete an account that is used for abuse or attacks on the app. When possible, we write to the account's email address first."
+					}
+				}
+			},
+			"availability": {
+				"title": "Availability and changes to the app",
+				"blocks": {
+					"list": {
+						"asIs": "The app is free and we offer it as it is, with no promise that it will always work, be free of errors or be available.",
+						"change": "We may change, add or remove lessons, questions and features, for example when the regulations change.",
+						"end": "We may also shut the app down. If that happens, we will announce it on the site at least 30 days ahead whenever possible, and we then delete accounts and data on the server."
+					}
+				}
+			},
+			"use": {
+				"title": "Acceptable use",
+				"blocks": {
+					"list": {
+						"ownStudy": "Use the content for your own learning.",
+						"noAbuse": "Do not try to disrupt the app, get around its protection or access other people's data.",
+						"noScraping": "Do not download the content automatically in large amounts or publish it elsewhere without our permission."
+					}
+				}
+			},
+			"rights": {
+				"title": "Copyright",
+				"blocks": {
+					"content": "We wrote and drew the lessons, questions, cards and drawings ourselves, and they are our copyrighted work. You may use them for personal, non-commercial learning.",
+					"code": "The source code is public under the <license>PolyForm Noncommercial 1.0.0</license> licence: you may read it and use it for non-commercial purposes, under the terms of the licence.",
+					"regulations": "The regulations we cite are official texts; only our explanation of them is ours."
+				}
+			},
+			"liability": {
+				"title": "Limitation of liability",
+				"blocks": {
+					"intro": "To the fullest extent the law allows, we are not liable for damage caused by ordinary negligence, and in particular not for damage caused by:",
+					"list": {
+						"content": "inaccurate, incomplete or outdated content",
+						"exam": "the outcome of an exam or decisions made on the basis of the readiness estimate",
+						"sea": "events at sea, navigation or handling a boat",
+						"outage": "interruptions, slowness or unavailability of the app",
+						"data": "loss of progress saved in the browser or in an account"
+					},
+					"carveOut": "Nothing in these terms excludes or limits liability for damage caused intentionally or by gross negligence, for death or personal injury, or any other liability that the law does not allow to be excluded. The rights that mandatory consumer protection law gives you stay untouched.",
+					"contribution": "If your own conduct contributes to the damage, for example when you ignore the warnings on this page, that is taken into account."
+				}
+			},
+			"errors": {
+				"title": "Errors in the content",
+				"blocks": {
+					"body": "We try to keep everything accurate, but mistakes are possible. If you find a wrong answer or an outdated rule, tell us at <contact>contact@kormilo.eu</contact> or on <issues>GitHub</issues>."
+				}
+			},
+			"changes": {
+				"title": "Changes to these terms",
+				"blocks": {
+					"body": "We change the terms when the regulations or the app change, or when a mistake needs fixing. The date of the last change is at the top of the page. We will tell you about important changes in the app, whenever possible at least 14 days before they apply, unless the law requires the change. If you do not agree with a change, you can stop using the app and delete your account."
+				}
+			},
+			"law": {
+				"title": "Governing law and disputes",
+				"blocks": {
+					"body": "Croatian law applies to these terms. If you use the app for personal purposes (as a consumer), a dispute against you is decided by the court where you live, and you can sue there or in Zagreb; in all other cases the competent court in Zagreb decides. You keep the protection that the mandatory rules of the country where you live give you."
+				}
+			},
+			"language": {
+				"title": "Language and validity",
+				"blocks": {
+					"language": "We publish the terms in Croatian, English, German and Italian. If the versions differ, the Croatian one applies.",
+					"severability": "If a provision turns out to be invalid, the others still apply.",
+					"privacy": "How we handle your data is described in the <privacy>Privacy Policy</privacy>."
+				}
+			}
 		}
+	},
+	"optOut": {
+		"on": "On: we count your visits without cookies and without recognising you.",
+		"off": "Off: we count no visits or clicks from this browser.",
+		"gpc": "Off because Global Privacy Control is on in your browser."
 	}
 }

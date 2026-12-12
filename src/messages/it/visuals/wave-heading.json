@@ -1,0 +1,32 @@
+{
+	"sourceLabel": "Da dove arriva l'onda",
+	"play": "Avvia le onde",
+	"pause": "Ferma le onde",
+	"hiddenLabel": "Barca vista dall'alto e onde che arrivano dall'alto dell'immagine",
+	"sceneLabel": "{name}: barca vista dall'alto, onde che arrivano dall'alto dell'immagine",
+	"cases": {
+		"bow": {
+			"name": "Onda di prua",
+			"title": "Prua verso l'onda, con un angolo piccolo",
+			"text": "Prendi onda e vento sulla prua, fino a circa 30 gradi a sinistra o a dritta della prua. Regola la velocità in modo che la prua non sbatta con forza su ogni onda."
+		},
+		"beam": {
+			"name": "Onda al traverso",
+			"title": "L'onda al traverso è la più pericolosa",
+			"text": "Un'onda laterale inclina e rovescia più facilmente una piccola barca."
+		},
+		"stern": {
+			"name": "Onda di poppa",
+			"title": "L'onda arriva da poppa",
+			"text": "Fai attenzione che non ti giri di traverso rispetto all'onda."
+		}
+	},
+	"verdicts": {
+		"good": "Così prendi l'onda",
+		"bad": "Evita"
+	},
+	"scene": {
+		"wedge": "circa 30° per lato",
+		"wave": "onda"
+	}
+}

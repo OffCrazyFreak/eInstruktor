@@ -1,0 +1,92 @@
+{
+	"scene": {
+		"hiddenLabel": "Segnale da riconoscere",
+		"label": "{name}: {color}, miraglio {topmark}"
+	},
+	"marks": {
+		"port": {
+			"name": "Segnale laterale di sinistra",
+			"color": "rosso",
+			"topmark": "cilindro rosso",
+			"meaning": "Il margine sinistro del canale navigabile quando entri in porto.",
+			"pass": "Stai entrando: lascialo sul tuo lato sinistro."
+		},
+		"starboard": {
+			"name": "Segnale laterale di dritta",
+			"color": "verde",
+			"topmark": "cono verde, vertice in alto",
+			"meaning": "Il margine destro del canale navigabile quando entri in porto.",
+			"pass": "Stai entrando: lascialo alla tua dritta."
+		},
+		"preferred-channel-starboard": {
+			"name": "Biforcazione: canale principale a dritta",
+			"color": "rosso con fascia verde larga",
+			"topmark": "cilindro rosso",
+			"meaning": "Un punto in cui il canale si divide. Il canale principale prosegue a dritta.",
+			"pass": "Per il canale principale lascialo a sinistra, come un segnale rosso."
+		},
+		"preferred-channel-port": {
+			"name": "Biforcazione: canale principale a sinistra",
+			"color": "verde con fascia rossa larga",
+			"topmark": "cono verde, vertice in alto",
+			"meaning": "Un punto in cui il canale si divide. Il canale principale prosegue a sinistra.",
+			"pass": "Per il canale principale lascialo a dritta, come un segnale verde."
+		},
+		"north": {
+			"name": "Segnale cardinale Nord (N)",
+			"color": "nero sopra, giallo sotto",
+			"topmark": "due coni neri, vertici in alto",
+			"meaning": "L'acqua sicura è a nord del segnale.",
+			"pass": "Passa a nord."
+		},
+		"east": {
+			"name": "Segnale cardinale Est (E)",
+			"color": "nero con fascia gialla larga",
+			"topmark": "due coni neri uniti per le basi",
+			"meaning": "L'acqua sicura è a est del segnale.",
+			"pass": "Passa a est."
+		},
+		"south": {
+			"name": "Segnale cardinale Sud (S)",
+			"color": "giallo sopra, nero sotto",
+			"topmark": "due coni neri, vertici in basso",
+			"meaning": "L'acqua sicura è a sud del segnale.",
+			"pass": "Passa a sud."
+		},
+		"west": {
+			"name": "Segnale cardinale Ovest (W)",
+			"color": "giallo con fascia nera larga",
+			"topmark": "due coni neri uniti per i vertici",
+			"meaning": "L'acqua sicura è a ovest del segnale.",
+			"pass": "Passa a ovest."
+		},
+		"isolated-danger": {
+			"name": "Segnale di pericolo isolato",
+			"color": "nero con una o più fasce rosse",
+			"topmark": "due sfere nere sovrapposte",
+			"meaning": "Un piccolo pericolo (per esempio uno scoglio, hrid) con acqua navigabile tutto intorno.",
+			"pass": "Puoi passare da ogni lato, ma a distanza di sicurezza."
+		},
+		"safe-water": {
+			"name": "Acque sicure",
+			"color": "strisce verticali rosse e bianche",
+			"topmark": "una sfera rossa",
+			"meaning": "Intorno al segnale l'acqua è navigabile, spesso al centro del canale o all'avvicinamento a un porto.",
+			"pass": "L'acqua è sicura da ogni lato."
+		},
+		"special": {
+			"name": "Segnale speciale",
+			"color": "giallo",
+			"topmark": "croce gialla a X",
+			"meaning": "Un'area con uno scopo speciale: cavo, allevamento, zona militare, limite di una zona di balneazione.",
+			"pass": "Non serve a guidare la navigazione. Indica un'area con uno scopo speciale."
+		},
+		"new-danger": {
+			"name": "Nuovo pericolo",
+			"color": "strisce verticali blu e gialle",
+			"topmark": "croce gialla verticale",
+			"meaning": "Un pericolo non ancora segnato sulle carte, per esempio un relitto.",
+			"pass": "Passa al largo, finché segnali permanenti non lo sostituiscono."
+		}
+	}
+}

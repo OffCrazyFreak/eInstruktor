@@ -6,6 +6,9 @@
 		"exam": "Ispit",
 		"progress": "Napredak"
 	},
+	"learnLinks": {
+		"glossary": "Pojmovnik"
+	},
 	"practiceLinks": {
 		"byArea": "Po područjima",
 		"mixed": "Sve mješovito",

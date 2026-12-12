@@ -1,0 +1,346 @@
+{
+	"updatedOn": "Ultimo aggiornamento {date}",
+	"inShort": "In breve",
+	"contact": "Contatto: <contact>contact@kormilo.eu</contact> oppure <issues>GitHub</issues>",
+	"privacy": {
+		"eyebrow": "NOTE LEGALI",
+		"title": "Informativa sulla privacy",
+		"summary": {
+			"local": "Senza account i tuoi progressi restano nel tuo browser e non li inviamo da nessuna parte.",
+			"google": "Con l'accesso Google salviamo il tuo nome, l'e-mail, l'immagine del profilo e i progressi, così li vedi su ogni dispositivo. Puoi eliminare l'account quando vuoi.",
+			"analytics": "Contiamo le visite con PostHog, senza cookie e senza riconoscere nessuno, e puoi disattivare il conteggio.",
+			"errors": "Quando qualcosa si rompe, Sentry riceve una descrizione tecnica dell'errore, senza il tuo nome, la tua e-mail e i dati dell'account, e non conserviamo il tuo indirizzo IP.",
+			"noTracking": "Non abbiamo pubblicità, non vendiamo dati e non usiamo cookie di tracciamento."
+		},
+		"sections": {
+			"controller": {
+				"title": "Chi è il titolare del trattamento dei tuoi dati",
+				"blocks": {
+					"intro": "Kormilo è un'app gratuita per prepararsi all'esame croato di conduttore di unità da diporto. La gestisce una sola persona, senza azienda, pubblicità o pagamenti. Il titolare del trattamento dei tuoi dati personali è:",
+					"who": {
+						"name": "Jakov Jakovac, Zagabria, Croazia",
+						"email": "e-mail: <contact>contact@kormilo.eu</contact>"
+					},
+					"dpo": "Non abbiamo un responsabile della protezione dei dati, perché la legge non lo richiede per questo tipo di trattamento."
+				}
+			},
+			"signedOut": {
+				"title": "Senza accesso: tutto resta nel tuo browser",
+				"blocks": {
+					"intro": "Puoi usare l'app senza account. I tuoi progressi vengono allora salvati solo nel <b>localStorage</b> del tuo browser, sul tuo dispositivo:",
+					"list": {
+						"profile": "la categoria scelta (A o B), la data dell'esame, l'ufficio in cui sostieni l'esame e se hai la patente di guida, se li inserisci",
+						"answers": "le risposte alle domande, le lezioni completate e le domande contrassegnate",
+						"exams": "le simulazioni d'esame, i badge, i giorni di studio, l'indicazione che hai superato l'esame e gli avvisi chiusi"
+					},
+					"browserMemory": "Nel sessionStorage annotiamo se l'invito ad accedere è già stato mostrato, così non lo vedi più volte nella stessa visita, e le serie di domande o le schede in corso, così puoi continuare quando torni sulla pagina. Questi dati spariscono quando chiudi la scheda del browser. Mentre l'accesso è attivo, il browser ricorda anche cosa è già stato salvato nell'account, così invia solo le modifiche. Ricorda inoltre il tuo nome e l'indirizzo della tua immagine Google, così l'avatar compare subito la volta successiva che apri l'app; questi dati si cancellano quando esci o elimini l'account. Se la sessione termina su un altro dispositivo, restano fino alla tua visita successiva, quindi l'avatar può mostrare per poco il vecchio nome e la vecchia immagine.",
+					"notSent": "Non inviamo questi progressi da nessuna parte. Li elimini cancellando i dati di questo sito nel browser.",
+					"basis": "Il tuo browser salva solo ciò che serve all'app per funzionare come chiedi e per ricordare le tue impostazioni, e nulla di questo serve al tracciamento, quindi non serve il consenso (articolo 43, comma 4, della legge croata sulle comunicazioni elettroniche)."
+				}
+			},
+			"signedIn": {
+				"title": "Con l'accesso Google",
+				"blocks": {
+					"intro": "L'accesso è facoltativo e serve solo a conservare i tuoi progressi e a portarli su altri dispositivi. Quando accedi con Google, salviamo nel nostro database:",
+					"list": {
+						"identity": "il nome, l'indirizzo e-mail e l'immagine del profilo che Google ci invia",
+						"progress": "i progressi: risposte, lezioni, simulazioni d'esame, contrassegni, badge, giorni di studio, categoria, data dell'esame, l'ufficio in cui sostieni l'esame, se hai la patente di guida e il giorno in cui l'esame è stato segnato come superato",
+						"tokens": "l'ID del tuo account Google e i token di accesso che Google rilascia (access, refresh e ID token)",
+						"session": "i dati della sessione: il cookie di sessione, l'indirizzo IP e il tipo di browser da cui accedi",
+						"reminder": "se attivi il promemoria giornaliero: l'ora scelta, il fuso orario e la lingua, più l'indirizzo e le chiavi del servizio push del tuo browser, così possiamo mandarti la notifica (cancelliamo gli indirizzi quando disattivi il promemoria o elimini l'account)"
+					},
+					"sync": "Quando accedi, i progressi già presenti nel tuo browser passano al tuo account, e mentre l'accesso è attivo ogni modifica viene salvata anche nell'account qualche secondo dopo. Così li vedi su ogni dispositivo su cui accedi.",
+					"cookies": "Il cookie di sessione serve a far funzionare l'accesso. Vale 7 giorni e si prolunga mentre usi l'app. Accanto c'è un secondo cookie con una copia firmata dei dati della sessione (nome, e-mail, indirizzo dell'immagine, indirizzo IP, tipo di browser e ID della sessione), valido al massimo 5 minuti, così il sito non deve interrogare il database ogni volta. Non salviamo nessuna password perché non esiste: l'accesso funziona solo tramite Google.",
+					"basis": "La base giuridica è il servizio che chiedi quando accedi (articolo 6, paragrafo 1, lettera b) del Regolamento generale sulla protezione dei dati, GDPR).",
+					"optional": "L'accesso non è obbligatorio. Senza account puoi usare ogni lezione, ogni esercizio e la simulazione d'esame, solo senza salvare in un account e senza portare i progressi su altri dispositivi."
+				}
+			},
+			"analytics": {
+				"title": "Conteggio delle visite",
+				"blocks": {
+					"intro": "Per capire quali lezioni e domande aiutano e dove le persone si bloccano, contiamo le visite e i passi nell'app su kormilo.eu con PostHog. Lo facciamo senza cookie e senza salvare nulla nel tuo browser, e non riconosciamo nessuno, anche quando hai effettuato l'accesso. Inviamo:",
+					"list": {
+						"pages": "quale pagina apri (l'indirizzo senza la parte dopo il punto interrogativo, tranne i tag di campagna come utm_source, utm_medium e utm_campaign, che teniamo se il link li ha), la lingua della pagina, il nome del sito da cui arrivi e se usi l'app installata",
+						"device": "il tipo di browser, di sistema operativo e di dispositivo, la dimensione dello schermo e della finestra e quanto hai scorso la pagina",
+						"clicks": "cosa clicchi e dove sulla pagina, per le mappe dei clic; non registriamo clic né testo nei punti in cui compaiono il tuo nome o la tua e-mail",
+						"steps": "i passi nello studio: una lezione completata, il risultato di un esercizio, l'inizio e il risultato di una simulazione d'esame, l'inizio dell'accesso e l'installazione dell'app, con un'indicazione se usi un account (sì o no)",
+						"speed": "quanto velocemente si è caricata la pagina"
+					},
+					"server": "Il server conta inoltre i nuovi account, gli accessi, gli account eliminati e i salvataggi dei progressi non riusciti, senza alcun collegamento con te o con il tuo account. Questo conteggio non segue l'interruttore qui sotto, perché il server non vede una scelta salvata nel tuo browser.",
+					"hash": "PostHog calcola un riassunto a senso unico dall'indirizzo IP, dal tipo di browser e dal giorno, così conta le visite dello stesso giorno come un solo visitatore, e non salva l'indirizzo IP. Il riassunto cambia ogni giorno, quindi non può seguirti da un giorno all'altro.",
+					"where": "PostHog conserva i dati sulle visite su server a Francoforte (UE) per al massimo un anno.",
+					"basis": "La base giuridica è il nostro legittimo interesse a vedere cosa nell'app aiuta e cosa si blocca, per continuare a migliorarla (articolo 6, paragrafo 1, lettera f) del GDPR).",
+					"optOut": "Puoi disattivare il conteggio qui. La scelta viene ricordata in questo browser. Non contiamo nulla neanche quando nel tuo browser è attivo <gpc>Global Privacy Control</gpc>.",
+					"optOutSwitch": "Conta le mie visite"
+				}
+			},
+			"errors": {
+				"title": "Segnalazioni di errori",
+				"blocks": {
+					"intro": "Quando nell'app o sul server si verifica un errore, ne inviamo la descrizione tecnica a Sentry per poterlo trovare e correggere. Inviamo:",
+					"list": {
+						"error": "il tipo e la descrizione dell'errore e il punto del codice in cui si è verificato",
+						"page": "l'indirizzo della pagina senza la parte dopo il punto interrogativo",
+						"browser": "il tipo di browser e di sistema operativo",
+						"timing": "la versione dell'app e, per una visita su dieci, quanto sono durati il caricamento della pagina e le operazioni sul server, anche quando non si verifica nessun errore"
+					},
+					"notSent": "Le segnalazioni di errori non contengono il tuo indirizzo IP, e l'indirizzo che arriva con la connessione non viene conservato. Non inviamo il tuo nome, la tua e-mail, i cookie né ciò che scrivi o salvi.",
+					"where": "Sentry conserva le segnalazioni su server a Francoforte (UE) per 30 giorni.",
+					"basis": "La base giuridica è il nostro legittimo interesse a far funzionare l'app in modo sicuro e senza errori (articolo 6, paragrafo 1, lettera f) del GDPR)."
+				}
+			},
+			"hosting": {
+				"title": "Hosting e registri tecnici",
+				"blocks": {
+					"body": "L'app gira su Netlify. Come per ogni sito web, a ogni visita Netlify registra il tuo indirizzo IP, il tipo di browser, l'indirizzo della pagina e la pagina da cui arrivi, anche quando non hai fatto l'accesso. Conserva i registri del traffico fino a 30 giorni e le copie d'archivio fino a 13 mesi; i registri di sicurezza e di abuso fino a un anno e il loro archivio fino a 6 anni. La base giuridica è il nostro legittimo interesse a far funzionare e proteggere il sito (articolo 6, paragrafo 1, lettera f) del GDPR).",
+					"fonts": "Serviamo noi stessi i caratteri e le immagini, quindi il tuo browser non contatta Google Fonts o servizi simili. L'unica eccezione è la tua immagine del profilo Google mentre l'accesso è attivo: il browser la carica direttamente da Google."
+				}
+			},
+			"messages": {
+				"title": "Quando ci scrivi",
+				"blocks": {
+					"email": "Se scrivi a <contact>contact@kormilo.eu</contact>, usiamo il tuo messaggio solo per risponderti e lo conserviamo finché serve per la risposta ed eventuali seguiti. La base giuridica è il nostro legittimo interesse a rispondere al tuo messaggio (articolo 6, paragrafo 1, lettera f) del GDPR).",
+					"github": "Se apri una segnalazione su <issues>GitHub</issues>, è pubblica e vale l'informativa sulla privacy di GitHub. Non inserirci dati personali."
+				}
+			},
+			"processors": {
+				"title": "Chi altro tratta i dati",
+				"blocks": {
+					"intro": "Lavoriamo con questi fornitori, ciascuno solo per il proprio scopo:",
+					"list": {
+						"google": "Google (USA): accesso; per l'accesso Google è un titolare autonomo, e da lui riceviamo nome, e-mail, immagine e ID dell'account",
+						"netlify": "Netlify (USA): hosting dell'app",
+						"turso": "Turso (USA): il database per account e progressi, su un server in Irlanda (UE)",
+						"sentry": "Sentry (USA): segnalazioni di errori, con i dati a Francoforte (UE)",
+						"posthog": "PostHog (USA): conteggio delle visite, con i dati a Francoforte (UE)",
+						"push": "il servizio push del tuo browser (Google, Apple, Mozilla o Microsoft), solo se attivi il promemoria: inoltra la notifica al tuo dispositivo",
+						"cloudflare": "Cloudflare (USA): DNS e inoltro delle e-mail"
+					},
+					"transfers": "Sono tutte aziende degli Stati Uniti, quindi i dati possono essere trattati anche fuori dall'Unione europea. Google, Netlify, Sentry, PostHog e Cloudflare aderiscono perciò all'EU-U.S. Data Privacy Framework, per il quale la Commissione europea ha stabilito che garantisce un livello di protezione adeguato. Turso non è in quell'elenco, ma tiene il database su un server nell'UE.",
+					"noSale": "Non vendiamo dati e non li condividiamo per la pubblicità."
+				}
+			},
+			"retention": {
+				"title": "Per quanto tempo conserviamo i dati",
+				"blocks": {
+					"list": {
+						"browser": "dati nel tuo browser: finché non li elimini o non cancelli i dati di questo sito nel browser",
+						"account": "dati dell'account: finché hai l'account; dopo l'eliminazione restano solo i dati di studio (risposte, lezioni, simulazioni d'esame, contrassegni, badge e giorni di studio) senza nome, e-mail né collegamento a un account Google. I backup del database si conservano fino a un giorno.",
+						"session": "cookie di sessione: 7 giorni, prolungati mentre usi l'app; la copia firmata dei dati della sessione: 5 minuti",
+						"reminder": "impostazioni del promemoria di studio: finché non elimini l'account; indirizzi per le notifiche: finché non disattivi il promemoria o elimini l'account",
+						"analytics": "dati sulle visite: al massimo un anno",
+						"errors": "segnalazioni di errori: 30 giorni",
+						"hosting": "registri dell'hosting (Netlify): registri del traffico fino a 30 giorni, archivio fino a 13 mesi; registri di sicurezza fino a un anno, archivio fino a 6 anni",
+						"messages": "e-mail: finché servono per la risposta"
+					}
+				}
+			},
+			"deletion": {
+				"title": "Eliminare l'account",
+				"blocks": {
+					"intro": "Dopo aver effettuato l'accesso, elimini l'account nella pagina <account>Account</account> con il pulsante \"Elimina account\". L'eliminazione subito:",
+					"list": {
+						"unlinksGoogle": "rimuove il collegamento con Google: l'ID del tuo account Google e i token di accesso (access, refresh e ID token)",
+						"removesSessions": "elimina tutte le sessioni, quindi ti disconnette su tutti i dispositivi, e le richieste di verifica in sospeso",
+						"removesProfile": "elimina la categoria, la data dell'esame, l'ufficio, l'informazione sulla patente di guida e l'indicazione che hai superato l'esame",
+						"removesReminder": "cancella il promemoria di studio e gli indirizzi per le notifiche",
+						"anonymises": "sostituisce nome, e-mail e immagine con dati anonimi; un backup del database potrebbe recuperarli al massimo per un altro giorno, e poi mai più"
+					},
+					"whatStays": "Le risposte alle domande, le lezioni, le simulazioni d'esame, i contrassegni, i badge e i giorni di studio restano nel database senza nome, e-mail né collegamento a un account Google, come statistica su quali domande sono difficili. Eliminiamo i progressi in questo browser solo se lo scegli nello stesso passaggio. Se in seguito accedi di nuovo con lo stesso account Google, ottieni un account nuovo senza i vecchi dati; i progressi rimasti in questo browser vengono allora trasferiti lì.",
+					"noAccess": "Se non riesci a entrare nell'account, chiedi l'eliminazione a <contact>contact@kormilo.eu</contact>."
+				}
+			},
+			"storage": {
+				"title": "Cookie e memoria del browser",
+				"blocks": {
+					"body": "Usiamo solo i cookie necessari per l'accesso, descritti sopra, cookie di breve durata (fino a 10 minuti) mentre è in corso un accesso con Google e la memoria del browser per i tuoi progressi e le tue impostazioni. Non abbiamo cookie di tracciamento o pubblicitari, e PostHog e Sentry non salvano nulla nel tuo browser. Se disattivi il conteggio delle visite, ricordiamo questa scelta nel tuo browser."
+				}
+			},
+			"rights": {
+				"title": "I tuoi diritti",
+				"blocks": {
+					"intro": "Hai il diritto di chiedere:",
+					"list": {
+						"access": "l'accesso ai dati che abbiamo su di te e una loro copia",
+						"rectification": "la correzione dei dati inesatti",
+						"erasure": "la cancellazione dei tuoi dati (puoi anche eliminare l'account nella pagina <account>Account</account>)",
+						"restriction": "la limitazione del trattamento",
+						"portability": "i dati del tuo account in un formato leggibile da una macchina"
+					},
+					"objection": "<b>Diritto di opposizione:</b> puoi opporti in qualsiasi momento al trattamento basato sul nostro legittimo interesse (conteggio delle visite, segnalazioni di errori, registri tecnici, messaggi). Disattivi il conteggio delle visite con l'interruttore qui sopra; per il resto, scrivici. I conteggi di accessi, nuovi account ed eliminazioni di account sul server restano attivi anche allora, perché il server non vede la tua scelta, e non sono collegati a te.",
+					"how": "Invia le richieste a <contact>contact@kormilo.eu</contact>. Rispondiamo senza ingiustificato ritardo e al più tardi entro un mese; nei casi complessi il termine può essere prorogato di altri due mesi, e in quel caso ti diciamo perché. Possiamo chiederti di confermare che l'account è tuo, ad esempio con un messaggio dall'indirizzo e-mail dell'account.",
+					"complaint": "Se ritieni che trattiamo i dati in modo non conforme, puoi presentare reclamo all''<azop>Agenzia croata per la protezione dei dati personali (AZOP)</azop>, Ulica Metela Ožegovića 16, 10000 Zagabria, oppure all'autorità di controllo del paese in cui vivi."
+				}
+			},
+			"children": {
+				"title": "Minori",
+				"blocks": {
+					"body": "Puoi studiare senza account a qualsiasi età. Apri un account se hai almeno 16 anni, oppure con il permesso di un genitore o tutore."
+				}
+			},
+			"decisions": {
+				"title": "Decisioni automatizzate",
+				"blocks": {
+					"body": "L'app calcola la preparazione all'esame e gli argomenti deboli dalle tue risposte. È solo un aiuto allo studio e non prende nessuna decisione su di te."
+				}
+			},
+			"changes": {
+				"title": "Modifiche",
+				"blocks": {
+					"body": "Quando cambiamo il modo in cui trattiamo i dati, aggiorniamo questa informativa e la data in cima alla pagina. Prima di usare i dati per un nuovo scopo, te lo diremo nell'app."
+				}
+			}
+		}
+	},
+	"terms": {
+		"eyebrow": "NOTE LEGALI",
+		"title": "Condizioni d'uso",
+		"summary": {
+			"unofficial": "Kormilo è un aiuto allo studio gratuito e non ufficiale. Non è un'app ufficiale del Ministero o della capitaneria di porto.",
+			"estimate": "La preparazione e la simulazione d'esame sono una stima, non una garanzia che supererai l'esame.",
+			"sea": "In mare decidi tu: l'app non sostituisce la formazione, le norme ufficiali né la buona pratica marinaresca.",
+			"officialSources": "Quando qualcosa nell'app differisce dalle fonti ufficiali, valgono le fonti ufficiali."
+		},
+		"sections": {
+			"provider": {
+				"title": "Chi fornisce il servizio",
+				"blocks": {
+					"body": "Kormilo è gestito da Jakov Jakovac di Zagabria come progetto personale e non commerciale: senza azienda, pubblicità o pagamenti. Contatto: <contact>contact@kormilo.eu</contact>."
+				}
+			},
+			"acceptance": {
+				"title": "Accettazione di queste condizioni",
+				"blocks": {
+					"body": "Queste condizioni valgono per ogni uso dell'app su kormilo.eu, con o senza account. Accedendo accetti queste condizioni e l''<privacy>Informativa sulla privacy</privacy>. Se non sei d'accordo con le condizioni, non usare l'app."
+				}
+			},
+			"about": {
+				"title": "Che cosa è e che cosa non è Kormilo",
+				"blocks": {
+					"body": "Kormilo è un'app gratuita per prepararsi all'esame di conduttore di unità da diporto, categorie A e B: brevi lezioni, domande di esercizio e una simulazione d'esame. La usi con o senza account, senza pagare e senza pubblicità.",
+					"unofficial": "L'app non è una fonte ufficiale. Sostieni l'esame davanti a una commissione del Ministero del mare, dei trasporti e delle infrastrutture o di una capitaneria di porto, e solo loro decidono se l'hai superato.",
+					"notSubstitute": "Kormilo non sostituisce la formazione presso una scuola autorizzata, i manuali ufficiali né le norme pubblicate nelle Narodne novine (la gazzetta ufficiale croata)."
+				}
+			},
+			"estimate": {
+				"title": "Una stima, non una garanzia",
+				"blocks": {
+					"body": "La preparazione all'esame, gli argomenti deboli e il risultato della simulazione d'esame sono calcolati dall'app in base alle tue risposte. Si tratta di una <b>stima</b>, non di una garanzia che supererai l'esame. L'esame vero è orale, e non esistono un elenco ufficiale di domande né un numero di domande prescritto, quindi la nostra simulazione è un'imitazione, non il formato ufficiale."
+				}
+			},
+			"sources": {
+				"title": "Da dove viene il contenuto",
+				"blocks": {
+					"list": {
+						"lessons": "Abbiamo scritto noi le lezioni e le domande di esercizio, seguendo il Regolamento sulle unità da diporto e gli yacht (NN 27/05 e modifiche) e il Regolamento sulle unità da diporto, le piccole imbarcazioni e gli yacht (NN 13/20, 52/20).",
+						"oralCards": "Abbiamo scritto noi le domande e le risposte delle schede per l'esame orale, seguendo le norme oggi in vigore (Regolamento sulla sicurezza della navigazione marittima, NN 52/25).",
+						"changes": "Tariffe, procedura di iscrizione e norme possono cambiare. Accanto ai fatti indichiamo quando li abbiamo controllati l'ultima volta."
+					},
+					"precedence": "Se qualcosa nell'app differisce dalle Narodne novine, dal Ministero o dalla capitaneria di porto, <b>valgono le fonti ufficiali</b>."
+				}
+			},
+			"sea": {
+				"title": "Sicurezza in mare",
+				"blocks": {
+					"body": "Kormilo è un aiuto allo studio, non un aiuto alla navigazione, e non devi usarlo per decisioni in mare. Quando sei in acqua, segui le previsioni del tempo, le istruzioni della capitaneria di porto, le carte nautiche e le norme, e non partire quando qualcosa non è sicuro.",
+					"skipper": "Della conduzione dell'unità, della sicurezza delle persone a bordo e del rispetto delle regole risponde chi conduce l'unità, non l'app."
+				}
+			},
+			"yours": {
+				"title": "La tua responsabilità",
+				"blocks": {
+					"list": {
+						"decisions": "Le decisioni che prendi in base ai contenuti dell'app, all'esame e in mare, sono una tua responsabilità.",
+						"check": "Prima dell'esame verifica regole, tariffe e procedura con la capitaneria di porto o con il Ministero.",
+						"device": "Proteggi il tuo dispositivo e il tuo account Google: chi può accedervi può accedere anche ai tuoi progressi su Kormilo.",
+						"browser": "I progressi senza account esistono solo nel tuo browser. Se cancelli i dati del browser o cambi dispositivo, vanno persi."
+					}
+				}
+			},
+			"account": {
+				"title": "Account",
+				"blocks": {
+					"list": {
+						"optional": "L'account è facoltativo e lo apri con l'accesso Google.",
+						"delete": "Puoi eliminare l'account quando vuoi, nella pagina <account>Account</account>.",
+						"suspend": "Possiamo bloccare o eliminare un account usato per abusi o attacchi all'app. Quando possibile, prima scriviamo all'indirizzo e-mail dell'account."
+					}
+				}
+			},
+			"availability": {
+				"title": "Disponibilità e modifiche dell'app",
+				"blocks": {
+					"list": {
+						"asIs": "L'app è gratuita e la offriamo così com'è, senza la promessa che funzioni sempre, sia priva di errori o sia disponibile.",
+						"change": "Possiamo modificare, aggiungere o rimuovere lezioni, domande e funzioni, ad esempio quando cambiano le norme.",
+						"end": "Possiamo anche chiudere l'app. Se succede, lo annunceremo sul sito, quando possibile almeno 30 giorni prima, e poi elimineremo gli account e i dati sul server."
+					}
+				}
+			},
+			"use": {
+				"title": "Uso consentito",
+				"blocks": {
+					"list": {
+						"ownStudy": "Usa i contenuti per il tuo studio.",
+						"noAbuse": "Non cercare di disturbare l'app, aggirarne le protezioni o accedere ai dati di altre persone.",
+						"noScraping": "Non scaricare i contenuti in modo automatico in grandi quantità né pubblicarli altrove senza il nostro permesso."
+					}
+				}
+			},
+			"rights": {
+				"title": "Diritto d'autore",
+				"blocks": {
+					"content": "Le lezioni, le domande, le schede e i disegni li abbiamo scritti e disegnati noi, e sono nostre opere protette dal diritto d'autore. Puoi usarli per uno studio personale e non commerciale.",
+					"code": "Il codice sorgente è pubblico con la licenza <license>PolyForm Noncommercial 1.0.0</license>: puoi leggerlo e usarlo per scopi non commerciali, alle condizioni della licenza.",
+					"regulations": "Le norme che citiamo sono testi ufficiali; nostra è solo la loro spiegazione."
+				}
+			},
+			"liability": {
+				"title": "Limitazione di responsabilità",
+				"blocks": {
+					"intro": "Nella misura massima consentita dalla legge, non rispondiamo dei danni causati da colpa lieve, e in particolare non dei danni causati da:",
+					"list": {
+						"content": "contenuti inesatti, incompleti o non aggiornati",
+						"exam": "l'esito di un esame o decisioni prese in base alla stima della preparazione",
+						"sea": "eventi in mare, la navigazione o la conduzione di un'unità",
+						"outage": "interruzioni, lentezza o indisponibilità dell'app",
+						"data": "la perdita dei progressi salvati nel browser o in un account"
+					},
+					"carveOut": "Nulla in queste condizioni esclude o limita la responsabilità per i danni causati con dolo o colpa grave, per morte o lesioni personali, né qualsiasi altra responsabilità che la legge non consente di escludere. I diritti che ti dà la normativa inderogabile a tutela dei consumatori restano intatti.",
+					"contribution": "Se il tuo comportamento contribuisce al danno, ad esempio quando ignori gli avvertimenti di questa pagina, se ne tiene conto."
+				}
+			},
+			"errors": {
+				"title": "Errori nei contenuti",
+				"blocks": {
+					"body": "Cerchiamo di mantenere tutto corretto, ma gli errori sono possibili. Se trovi una risposta sbagliata o una regola superata, scrivici a <contact>contact@kormilo.eu</contact> oppure su <issues>GitHub</issues>."
+				}
+			},
+			"changes": {
+				"title": "Modifiche a queste condizioni",
+				"blocks": {
+					"body": "Modifichiamo le condizioni quando cambiano le norme o l'app, oppure quando serve correggere un errore. La data dell'ultima modifica è in cima alla pagina. Delle modifiche importanti ti informeremo nell'app, quando possibile almeno 14 giorni prima che entrino in vigore, salvo quando la modifica è richiesta dalla legge. Se non sei d'accordo con una modifica, puoi smettere di usare l'app ed eliminare l'account."
+				}
+			},
+			"law": {
+				"title": "Legge applicabile e controversie",
+				"blocks": {
+					"body": "A queste condizioni si applica il diritto croato. Se usi l'app per scopi personali, una causa contro di te è decisa dal giudice del luogo in cui vivi, e tu puoi agire lì oppure a Zagabria; in tutti gli altri casi decide il giudice competente di Zagabria. Mantieni la tutela che ti danno le norme inderogabili del paese in cui vivi."
+				}
+			},
+			"language": {
+				"title": "Lingua e validità",
+				"blocks": {
+					"language": "Pubblichiamo le condizioni in croato, inglese, tedesco e italiano. Se le versioni differiscono, vale quella croata.",
+					"severability": "Se una disposizione risulta invalida, le altre restano valide.",
+					"privacy": "Come trattiamo i tuoi dati è descritto nell''<privacy>Informativa sulla privacy</privacy>."
+				}
+			}
+		}
+	},
+	"optOut": {
+		"on": "Attivo: contiamo le tue visite senza cookie e senza riconoscerti.",
+		"off": "Disattivo: da questo browser non contiamo visite né clic.",
+		"gpc": "Disattivo perché nel tuo browser è attivo Global Privacy Control."
+	}
+}

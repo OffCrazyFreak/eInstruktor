@@ -13,6 +13,30 @@
 		"title": "Priprema",
 		"description": "Kategorija, datum ispita, vozačka dozvola i ured spremaju se na račun."
 	},
+	"reminders": {
+		"title": "Podsjetnik za učenje",
+		"description": "Svaki dan ti pošaljemo obavijest da se vratiš učenju, sve dok ne položiš ispit. Vrijeme možeš promijeniti, a obavijest ugasiti kad god želiš.",
+		"switchLabel": "Dnevni podsjetnik",
+		"timeLabel": "Vrijeme podsjetnika",
+		"timeZone": "Vrijeme vrijedi u tvojoj vremenskoj zoni: {zone}.",
+		"on": "Podsjetnik stiže svaki dan u {time}.",
+		"unsupported": "Ovaj preglednik ne podržava obavijesti.",
+		"needsInstall": "Na iPhoneu i iPadu obavijesti stižu samo u aplikaciji dodanoj na početni zaslon.",
+		"denied": "Obavijesti su blokirane za ovu stranicu. Uključi ih u postavkama preglednika pa pokušaj ponovno.",
+		"unavailable": "Podsjetnici trenutačno nisu dostupni.",
+		"passed": "Ispit je označen kao položen, pa podsjetnici više ne stižu. Čestitamo!",
+		"enabled": "Podsjetnik je uključen.",
+		"disabled": "Podsjetnik je isključen.",
+		"timeSaved": "Vrijeme podsjetnika je spremljeno.",
+		"failed": "Spremanje nije uspjelo. Provjeri vezu i pokušaj ponovno.",
+		"loadFailed": "Podsjetnik se trenutačno ne može učitati. Provjeri vezu i osvježi stranicu.",
+		"notHere": "Podsjetnik je uključen na računu, ali ne i u ovom pregledniku, pa ovdje ništa ne stiže.",
+		"enableHere": "Uključi i ovdje",
+		"push": {
+			"title": "Vrijeme je za učenje",
+			"body": "Nekoliko pitanja danas te približava ispitu. Otvori Kormilo."
+		}
+	},
 	"deletion": {
 		"title": "Brisanje računa",
 		"description": "Brisanje uklanja vezu s Googleom i tvoje osobne podatke. Što točno brišemo piše u <link>pravilima privatnosti</link>."

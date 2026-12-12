@@ -1,0 +1,39 @@
+{
+	"boats": {
+		"pasara": {
+			"name": "Pasara",
+			"hint": "Poppa tagliata dritta (krma, specchio di poppa) e prua a punta (pramac). Una barca molto comune per le gite.",
+			"feel": "Poppa larga, prua affilata."
+		},
+		"gajeta": {
+			"name": "Gajeta",
+			"hint": "Prua e poppa a punta. Larga e stabile, da pesca.",
+			"feel": "La più larga, entrambe le estremità a punta."
+		},
+		"guc": {
+			"name": "Guc",
+			"hint": "Simile alla gajeta, ma più stretta.",
+			"feel": "Più stretta della gajeta, entrambe le estremità a punta."
+		},
+		"leut": {
+			"name": "Leut",
+			"hint": "Prua e poppa a punta, e a prua sporge un rostro (rilo).",
+			"feel": "Come la gajeta, ma con il rostro a prua."
+		},
+		"batana": {
+			"name": "Batana",
+			"hint": "Fondo piatto e poppa dritta. Una piccola barca da pesca.",
+			"feel": "Stretta, fondo piatto, bassa sull'acqua."
+		}
+	},
+	"typeLabel": "Tipo di barca",
+	"hiddenLabel": "Barca di lato e dall'alto, prua a destra",
+	"drawingLabel": "{name} di lato e dall'alto, prua a destra",
+	"footnote": "I disegni sono indicativi: mostrano la forma dello scafo, non le misure esatte.",
+	"drawing": {
+		"side": "Di lato",
+		"top": "Dall'alto",
+		"stern": "poppa",
+		"bow": "prua"
+	}
+}

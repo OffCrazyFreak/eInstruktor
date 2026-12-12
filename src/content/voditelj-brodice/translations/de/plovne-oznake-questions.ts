@@ -354,7 +354,7 @@ const questions: IQuestion[] = [
 		level: "common",
 		type: "single",
 		prompt:
-			"Das Toppzeichen sind zwei schwarze Kegel, beide mit der Spitze nach oben. Welches Zeichen ist das?",
+			"Das Toppzeichen besteht aus zwei schwarzen Kegeln, beide mit der Spitze nach oben. Welches Zeichen ist das?",
 		media: {
 			visual: "cardinal-quadrant",
 			props: { mark: "N" },
@@ -394,7 +394,7 @@ const questions: IQuestion[] = [
 		level: "common",
 		type: "single",
 		prompt:
-			"Das Toppzeichen sind zwei schwarze Kegel, beide mit der Spitze nach unten. Welches Zeichen ist das?",
+			"Das Toppzeichen besteht aus zwei schwarzen Kegeln, beide mit der Spitze nach unten. Welches Zeichen ist das?",
 		options: [
 			{
 				id: "a",
@@ -779,7 +779,7 @@ const questions: IQuestion[] = [
 				text: "Eine neue Gefahr (nova opasnost), die noch nicht in den Karten eingetragen ist, z. B. ein frisches Wrack",
 				correct: true,
 			},
-			{ id: "b", text: "Tauchende unter Wasser", correct: false },
+			{ id: "b", text: "Taucher unter Wasser", correct: false },
 			{ id: "c", text: "Die Grenze eines Badebereichs", correct: false },
 			{
 				id: "d",

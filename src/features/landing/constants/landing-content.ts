@@ -86,7 +86,7 @@ export const costs: CostItem[] = [
 ];
 
 /** The day the facts on this page were last compared with official sources. */
-export const factsCheckedOn = "23.11.2026.";
+export const factsCheckedOn = "2026-11-23";
 
 type Pillar = {
 	id: "ucenje" | "vjezbanje" | "ispit";

@@ -6,9 +6,12 @@ import LevelForm from "@/components/custom/app-shell/level-form";
 import PageShell from "@/components/custom/layout/page-shell";
 import { Button } from "@/components/ui/button";
 import DeleteAccountDialog from "@/features/account/components/delete-account-dialog";
+import ReminderForm from "@/features/account/components/reminder-form";
 import useDeleteAccount from "@/features/account/hooks/use-delete-account";
+import { NO_CAPTURE_CLASS } from "@/lib/analytics/posthog-config";
 import type { IViewer } from "@/lib/auth/auth-status-context";
 import useSignOut from "@/lib/auth/use-sign-out";
+import { cn } from "@/lib/utils";
 
 interface IAccountPageProps {
 	viewer: IViewer;
@@ -43,7 +46,10 @@ export default function AccountPage({ viewer }: IAccountPageProps) {
 				<div className="space-y-4">
 					<section
 						aria-label={t("identity.label")}
-						className="rounded-[0.9rem] bg-brand p-4 text-[#eaf3ff] dark:ring-1 dark:ring-white/15"
+						className={cn(
+							"rounded-[0.9rem] bg-brand p-4 text-[#eaf3ff] dark:ring-1 dark:ring-white/15",
+							NO_CAPTURE_CLASS,
+						)}
 					>
 						<div className="flex items-center gap-4">
 							<span className="grid size-14 shrink-0 place-items-center overflow-hidden rounded-full bg-white/15 font-serif text-2xl text-white">
@@ -76,6 +82,17 @@ export default function AccountPage({ viewer }: IAccountPageProps) {
 							{t("identity.description")}
 						</p>
 					</section>
+
+					{section(
+						"podsjetnik",
+						t("reminders.title"),
+						<>
+							<p className="mt-1 text-[0.95rem] leading-relaxed text-muted-foreground">
+								{t("reminders.description")}
+							</p>
+							<ReminderForm />
+						</>,
+					)}
 
 					{section(
 						"odjava",
@@ -117,7 +134,7 @@ export default function AccountPage({ viewer }: IAccountPageProps) {
 								{t.rich("deletion.description", {
 									link: (chunks) => (
 										<Link
-											to="/privatnost"
+											to="/pravila-privatnosti"
 											className="font-medium text-ocean underline underline-offset-2 dark:text-[#4cc2ff]"
 										>
 											{chunks}

@@ -1,0 +1,12 @@
+{
+	"title": "Search",
+	"shortcut": "Ctrl K",
+	"description": "Search the lessons and terms.",
+	"placeholder": "Lesson or term",
+	"hint": "Type a word, for example anchor, bora or cardinal mark.",
+	"empty": "No results for \"{query}\". Try a shorter or different word.",
+	"count": "{count, plural, one {# result} other {# results}}",
+	"terms": "Terms",
+	"lessons": "Lessons",
+	"allTerms": "All terms in the glossary"
+}

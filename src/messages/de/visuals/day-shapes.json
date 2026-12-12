@@ -30,7 +30,7 @@
 		},
 		"fishing": {
 			"name": "Fischendes Fahrzeug",
-			"note": "Zwei Kegel, Spitze an Spitze. Ein Fahrzeug unter 20 m darf stattdessen einen Korb zeigen."
+			"note": "Zwei Kegel, Spitze an Spitze."
 		},
 		"motor-sailing": {
 			"name": "Segelfahrzeug mit Maschine",

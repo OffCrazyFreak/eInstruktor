@@ -1,0 +1,13 @@
+{
+	"title": "Pojmovnik",
+	"intro": "{count, plural, one {# pojam} few {# pojma} other {# pojmova}} iz gradiva za ispit, ukratko objašnjeni, s poveznicom na lekciju.",
+	"filter": "Pronađi pojam",
+	"letters": "Slova",
+	"found": "{count, plural, one {# pojam} few {# pojma} other {# pojmova}}",
+	"empty": "Nema pojma „{query}“. Pokušaj s kraćom ili drugom riječi.",
+	"lessonLabel": "Lekcija: {lesson}",
+	"card": {
+		"summary": "Svi pojmovi iz gradiva, ukratko objašnjeni.",
+		"count": "{count, plural, one {# pojam} few {# pojma} other {# pojmova}}"
+	}
+}

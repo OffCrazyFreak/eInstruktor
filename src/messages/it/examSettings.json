@@ -1,0 +1,11 @@
+{
+	"drivingLicence": {
+		"title": "Hai la patente di guida?",
+		"description": "All'esame B la patente ti esonera dal primo soccorso, quindi lo escludiamo dalle simulazioni d'esame e dalla valutazione della preparazione."
+	},
+	"office": {
+		"label": "Dove sostieni l'esame?",
+		"hint": "Ti mostriamo cosa riferiscono le persone che si sono presentate in quell'ufficio.",
+		"unknown": "Non lo so ancora"
+	}
+}

@@ -1,0 +1,142 @@
+{
+	"title": "Esercizi",
+	"backToPractice": "Torna agli esercizi",
+	"quickSet": "Serie veloce, 10 domande",
+	"questionCount": "{count, plural, one {{count} domanda} other {{count} domande}}",
+	"modes": {
+		"byArea": {
+			"title": "Per area",
+			"description": "Scegli un'area ed esercitati solo su quella.",
+			"empty": "Per la tua categoria non ci sono ancora domande."
+		},
+		"mixed": {
+			"title": "Tutto mescolato",
+			"description": "Domande di tutte le aree, mescolate.",
+			"empty": "Per la tua categoria non ci sono ancora domande."
+		},
+		"wrong": {
+			"title": "Risposte sbagliate",
+			"description": "Domande in cui hai sbagliato. Spariscono quando le risolvi correttamente in due serie diverse.",
+			"empty": "Ancora nessuna risposta sbagliata. Quando sbagli, la domanda aspetta qui."
+		},
+		"weak": {
+			"title": "Aree deboli",
+			"description": "Aree sotto il 70% di risposte corrette, con almeno 5 risposte.",
+			"empty": "Nessuna area è sotto il 70%. Compaiono qui quando ce ne sono."
+		},
+		"flagged": {
+			"title": "Domande segnate",
+			"description": "Domande segnate con la bandierina per dopo.",
+			"empty": "Nessuna domanda segnata. Con la bandierina in una serie salvi una domanda per dopo."
+		},
+		"due": {
+			"title": "Da ripassare oggi",
+			"description": "Le domande sbagliate tornano subito, quelle corrette dopo 2 e poi dopo 6 giorni.",
+			"empty": "Oggi non c'è niente da ripassare. Le domande tornano qui quando arriva il loro giorno."
+		}
+	},
+	"hub": {
+		"intro": "{count, plural, one {{count} domanda} other {{count} domande}} per la categoria {level}. Ogni risposta entra nella tua valutazione della preparazione.",
+		"areaCount": "{count} aree",
+		"modesHeading": "MODALITÀ",
+		"oralHeading": "ESAME ORALE"
+	},
+	"quickStart": {
+		"eyebrow": "AVVIO RAPIDO",
+		"description": "Domande mescolate di tutte le aree, con la spiegazione dopo ogni risposta.",
+		"due": "Oggi hai anche {count} da ripassare.",
+		"start": "Inizia"
+	},
+	"oralCard": {
+		"description": "L'esame vero è orale. {total, plural, one {{total} scheda} other {{total} schede}}: rispondi a voce alta, poi scopri la risposta.",
+		"due": "Da ripassare: {count}."
+	},
+	"modeSheet": {
+		"area": "Area",
+		"lengthLegend": "Quante domande",
+		"all": "Tutte",
+		"allCount": "Tutte ({count})",
+		"levelLegend": "Domande per",
+		"levelB": "Categoria B",
+		"levelAOnly": "Solo A",
+		"levelANote": "Studi per la categoria A, quindi ricevi solo domande per la A.",
+		"endFeedback": "Risposte a fine serie",
+		"endFeedbackDescription": "Vedi cosa è giusto e cosa è sbagliato solo alla fine, come nella nostra simulazione d'esame.",
+		"start": "Inizia ({count, plural, one {{count} domanda} other {{count} domande}})",
+		"pickArea": "Scegli un'area",
+		"noQuestions": "Nessuna domanda"
+	},
+	"set": {
+		"close": "Chiudi la serie",
+		"check": "Controlla",
+		"finish": "Termina la serie",
+		"next": "Avanti",
+		"seeResult": "Vedi il risultato",
+		"questionPosition": "Domanda {current} di {total}",
+		"questionItem": "Domanda",
+		"flag": "Segna per dopo",
+		"flagged": "Segnata per dopo",
+		"progress": "Avanzamento della serie",
+		"emptyTitle": "Qui adesso non ci sono domande"
+	},
+	"leaveSheet": {
+		"title": "Interrompere la serie?",
+		"description": "Già salvate: {count, plural, one {{count} risposta} other {{count} risposte}}. Se esci, non vedrai il risultato della serie.",
+		"stay": "Continua la serie",
+		"leave": "Esci"
+	},
+	"end": {
+		"heading": "FINE DELLA SERIE",
+		"percentCorrect": "{percent}% corrette",
+		"verdictGreat": "Ottimo, continua così.",
+		"verdictGood": "Va bene. Guarda gli errori finché sono freschi.",
+		"verdictReview": "Guarda gli errori, poi leggi le lezioni che li spiegano.",
+		"hideMistakes": "Nascondi gli errori",
+		"showMistakes": "Guarda gli errori ({count})",
+		"again": "Altre 10",
+		"byArea": "PER AREA",
+		"mistakesLabel": "Errori della serie",
+		"mistakePosition": "ERRORE {current} DI {total}"
+	},
+	"decks": {
+		"recurring": "Esce spesso all'esame",
+		"all": "Tutte le schede"
+	},
+	"oral": {
+		"title": "Esame orale",
+		"intro": "All'esame le domande te le pone una commissione di tre membri e tu rispondi a voce alta. Leggi la domanda, rispondi, poi scopri la risposta e dì se la sapevi.",
+		"asAskedTitle": "Solo domande originali",
+		"asAskedDescription": "Nasconde le domande che abbiamo riformulato dai titoli degli argomenti e lascia quelle che sono già domande.",
+		"statsTotal": "{count, plural, one {{count} scheda} other {{count} schede}}",
+		"statsDue": "{count} da ripassare",
+		"statsNew": "{count, plural, one {{count} nuova} other {{count} nuove}}",
+		"statsUnknown": "{count, plural, one {{count} non conosciuta} other {{count} non conosciute}}"
+	},
+	"cards": {
+		"levelCommon": "A e B",
+		"levelA": "Categoria A",
+		"levelB": "Categoria B",
+		"answerAloud": "Rispondi a voce alta, poi scopri.",
+		"answer": "RISPOSTA",
+		"correction": "Correzione",
+		"emptyAsAsked": "In questa materia non ci sono domande originali. Disattiva l'interruttore nell'elenco delle schede.",
+		"emptyLevel": "In questa materia non ci sono schede per la tua categoria. Scegli un'altra materia nell'elenco delle schede.",
+		"back": "Torna alle schede",
+		"close": "Chiudi le schede",
+		"item": "Scheda",
+		"position": "Scheda {current} di {total}",
+		"reveal": "Mostra la risposta",
+		"known": "La so",
+		"unknown": "Non la so"
+	},
+	"summary": {
+		"firstRound": "FINE DEL GIRO",
+		"laterRound": "FINE DEL {round}° GIRO",
+		"allKnown": "Per ora sai tutto",
+		"remaining": "Ancora {count, plural, one {{count} scheda} other {{count} schede}} da ripassare",
+		"allKnownNote": "Una scheda che sai torna dopo 2 giorni, e quando la sai di nuovo, dopo 6 giorni. Ripassare prima della scadenza non cambia l'intervallo.",
+		"missedNote": "Ripassa subito le schede che non conosci, finché la risposta è fresca. Tornano ogni volta che apri le schede, finché non le sai.",
+		"repeat": "Ripeti {count, plural, one {{count} scheda} other {{count} schede}}",
+		"toQuestions": "Alle domande"
+	}
+}

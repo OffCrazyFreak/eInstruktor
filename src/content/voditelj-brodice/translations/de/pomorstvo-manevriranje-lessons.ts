@@ -51,7 +51,7 @@ const lessons: ILesson[] = [
 				type: "text",
 				level: "B",
 				markdown:
-					"Dazu kommen **Gleitboote** (gliseri), **Wassermotorräder** (skuteri) und **Segelboote**.\n\n**Materialien:** meist **Glasfaserkunststoff** und **Holz**. Kleinere Boote werden aus **Gummi** gebaut (Schlauchboote, oft mit festem Boden und Luftschläuchen, den tubusi), und es gibt auch Aluminium, Stahl und wasserfestes Sperrholz.\n\nHolzboote können Planken haben, die Kante an Kante oder überlappend liegen, und Schlauchboote werden geklebt.",
+					"Dazu kommen **Gleitboote** (gliseri), **Wassermotorräder** (skuteri) und **Segelboote**.\n\n**Materialien:** meist **Glasfaserkunststoff** und **Holz**. Kleinere Boote werden aus **Gummi** gebaut (Schlauchboote, oft mit festem Boden und Luftschläuchen, die sogenannten Tubusi), und es gibt auch Aluminium, Stahl und wasserfestes Sperrholz.\n\nHolzboote können Planken haben, die Kante an Kante oder überlappend liegen, und Schlauchboote werden geklebt.",
 			},
 			{
 				type: "remember",
@@ -264,7 +264,7 @@ const lessons: ILesson[] = [
 				type: "warning",
 				level: "common",
 				markdown:
-					"Den Kreuzknoten knüpfst du so: rechtes Ende über das linke, dann linkes über das rechte. Wenn du beide Male dasselbe Ende auf dieselbe Seite legst, entsteht ein „Altweiberknoten“, der leicht nachgibt. Der Webeleinstek kann rutschen, wenn sich die Last ständig ändert; sichere ihn bei längerem Festmachen deshalb mit einem weiteren halben Schlag.",
+					"Den Kreuzknoten knüpfst du so: rechtes Ende über das linke, dann linkes über das rechte. Wenn du beide Male dasselbe Ende auf dieselbe Seite legst, entsteht ein „falscher Kreuzknoten“, der leicht nachgibt. Der Webeleinstek kann rutschen, wenn sich die Last ständig ändert; sichere ihn bei längerem Festmachen deshalb mit einem weiteren halben Schlag.",
 			},
 			{
 				type: "visual",
@@ -599,7 +599,7 @@ const lessons: ILesson[] = [
 				type: "text",
 				level: "B",
 				markdown:
-					"Das beste Unwetter ist das, das du im Hafen abwartest. Sieh vor dem Auslaufen in die Vorhersage, und wenn du Zeichen von Bora (bura, ein kalter, böiger Nordostwind vom Land) oder Nevera (ein kurzer, heftiger Sommergewittersturm) siehst, such sofort Schutz.\n\nWenn dich ein Unwetter doch erwischt:\n\n- alle ziehen **Rettungswesten** an;\n- verstaue und sichere alles, was sich bewegen kann;\n- schließe Öffnungen und Luken;\n- **verringere die Geschwindigkeit**.",
+					"Das beste Unwetter ist das, das du im Hafen abwartest. Sieh vor dem Auslaufen in die Vorhersage, und wenn du Zeichen von Bora (bura, ein kalter, böiger Nordostwind vom Land) oder Nevera siehst, such sofort Schutz.\n\nWenn dich ein Unwetter doch erwischt:\n\n- alle ziehen **Rettungswesten** an;\n- verstaue und sichere alles, was sich bewegen kann;\n- schließe Öffnungen und Luken;\n- **verringere die Geschwindigkeit**.",
 			},
 			{
 				type: "text",

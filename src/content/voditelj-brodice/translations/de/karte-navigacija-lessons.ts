@@ -184,7 +184,7 @@ const lessons: ILesson[] = [
 				level: "common",
 				title: "Situation in der Bucht",
 				markdown:
-					"Du fährst in eine Bucht ein und siehst auf einem Kap eine weiße Tafel mit einem auf dem Kopf stehenden Anker. Auf der Karte verläuft eine geschlängelte Magentalinie durch die Bucht. Ankere abseits dieser Linie, in dem Teil der Bucht, in dem es keine Anlagen gibt.",
+					"Du fährst in eine Bucht ein und siehst auf einem Kap eine weiße Tafel mit einem auf dem Kopf stehenden Anker. Auf der Karte verläuft eine geschlängelte Magentalinie durch die Bucht. Ankere abseits dieser Linie, im Teil der Bucht ohne Anlagen.",
 			},
 			{
 				type: "remember",
@@ -201,7 +201,7 @@ const lessons: ILesson[] = [
 			"Geschlängelte Magentalinie: Kabel. Gestrichelte Magentalinie mit Aufschrift: Rohrleitung.",
 			"Über Anlagen: Ankern und Schleppnetzfischen verboten.",
 			"Weiße Tafel mit schwarzem, auf dem Kopf stehendem Anker an der Küste: nicht ankern.",
-			"Schwarzer Anker Ankerplatz, durchgestrichen Verbot, Anker im Rahmen gefährliche Ladung.",
+			"Schwarzer Anker Ankerplatz, durchgestrichen Verbot, Anker mit Flamme im Rahmen gefährliche Ladung.",
 			"Marina: Segelboot im Kreis. Lotsenstation: Kreis mit senkrechtem Strich.",
 		],
 		source: "original",

@@ -1,0 +1,28 @@
+{
+	"drawingLabel": "Sezione laterale del vano motore con un motore a benzina e il fondo della barca.",
+	"stepDrawingLabel": "Sezione laterale del vano motore, passo {number} di {total}: {step}",
+	"progress": "Passo {number} di {total}",
+	"pickerLabel": "Passi prima di avviare il motore",
+	"note": "Vale per un motore a benzina in un vano chiuso.",
+	"drawing": {
+		"engine": "Motore",
+		"vapour": "Vapori di benzina",
+		"bilge": "Sentina (fondo)",
+		"spark": "Scintilla",
+		"blower": "Aspiratore"
+	},
+	"steps": {
+		"vapour": {
+			"label": "Vapori in basso",
+			"text": "I vapori di benzina sono più pesanti dell'aria e si raccolgono sul fondo. Una scintilla all'avviamento può incendiarli."
+		},
+		"blower": {
+			"label": "Aspiratore acceso",
+			"text": "Ventila il vano con l'aspiratore. I vapori del fondo vengono espulsi."
+		},
+		"start": {
+			"label": "Avvia il motore",
+			"text": "Avvia il motore solo quando il vano è ventilato. L'impianto deve essere costruito in modo che il motore non si possa avviare prima della ventilazione."
+		}
+	}
+}

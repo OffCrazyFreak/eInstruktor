@@ -1,0 +1,44 @@
+{
+	"pickerLabel": "Esempio",
+	"play": "Avvia",
+	"replay": "Ripeti",
+	"legend": "La linea tratteggiata è il percorso. Cerchio arancione: l'unità che cede il passo.",
+	"rules": {
+		"title": "Controlla in ordine",
+		"size": "La tua unità è lunga fino a 20 m e c'è di mezzo un'unità più grande? Ti scansi, anche quando esci (art. 46 comma 1).",
+		"direction": "Altrimenti l'unità che entra non deve ostacolare quella che esce (art. 46 comma 2).",
+		"source": "Entrambe le regole vengono dal Pravilnik o sigurnosti pomorske plovidbe (Regolamento sulla sicurezza della navigazione marittima), non dal COLREG."
+	},
+	"scene": {
+		"hiddenLabel": "Ingresso di un porto con un semicerchio di 1 NM e due unità vicino all'ingresso.",
+		"label": "Ingresso di un porto con un semicerchio di 1 NM. {title}. {explanation} La regola viene dalla norma croata, non dal COLREG.",
+		"source": "Norma croata (NN 52/25, art. 46), non COLREG",
+		"harbour": "porto",
+		"entrance": "ingresso",
+		"radius": "1 NM"
+	},
+	"roles": {
+		"giveWay": "si scansa",
+		"standOn": "precedenza"
+	},
+	"vessels": {
+		"boat": "Barca 8 m",
+		"ship": "Nave grande",
+		"boatA": "Barca A 8 m",
+		"boatB": "Barca B 8 m"
+	},
+	"scenarios": {
+		"larger-vessel": {
+			"button": "Unità maggiore",
+			"title": "Barca fino a 20 m e un'unità più grande",
+			"explanation": "La tua barca di 8 m esce dal porto mentre un grande traghetto entra. Vicino all'ingresso ti scansi davanti all'unità più grande, anche se sei tu a uscire. Lo stesso vale quando entri tu e l'altra esce.",
+			"rule": "Art. 46 comma 1: fino a 20 m ti scansi davanti a un'unità più grande, in porto e nel semicerchio di 1 NM intorno all'ingresso."
+		},
+		"both-small": {
+			"button": "Due barche",
+			"title": "Due barche di 8 m ciascuna",
+			"explanation": "Nessuna è più grande, quindi la regola sulla dimensione non vale. La barca che esce ha la precedenza e quella che entra non deve ostacolarla: aspetta di lato.",
+			"rule": "Art. 46 comma 2: le unità che entrano non devono ostacolare quelle che escono."
+		}
+	}
+}

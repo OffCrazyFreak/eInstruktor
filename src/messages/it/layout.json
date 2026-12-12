@@ -1,0 +1,27 @@
+{
+	"backToTop": "Torna in alto",
+	"backHome": "Torna alla home",
+	"errorPage": {
+		"eyebrow": "Errore",
+		"title": "Qualcosa è andato storto",
+		"description": "Riprova. Se succede ancora, torna alla home.",
+		"retry": "Riprova"
+	},
+	"notFoundTitle": "Pagina non trovata",
+	"footer": {
+		"legalNav": "Pagine legali",
+		"privacy": "Informativa sulla privacy",
+		"terms": "Condizioni d'uso",
+		"siteNav": "Pagine",
+		"samples": "Domande di esempio"
+	},
+	"header": {
+		"nav": {
+			"lessons": "Lezioni",
+			"practice": "Esercizi",
+			"exam": "Esame"
+		},
+		"openMenu": "Apri il menu",
+		"mobileNav": "Navigazione mobile"
+	}
+}

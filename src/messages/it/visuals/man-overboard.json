@@ -1,0 +1,24 @@
+{
+	"sidePickerLabel": "Da che lato è caduta la persona",
+	"sideOption": "{side, select, desno {Caduta a dritta} other {Caduta a sinistra}}",
+	"helmHint": "{side, select, desno {La persona è caduta dal lato di dritta, quindi il timone va tutto a dritta. Poppa ed elica si allontanano dalla persona.} other {La persona è caduta dal lato sinistro, quindi il timone va tutto a sinistra. Poppa ed elica si allontanano dalla persona.}}",
+	"scene": {
+		"hiddenLabel": "Barca e persona in mare, passaggio {number} di {total}",
+		"label": "La persona è caduta dal lato {side, select, desno {di dritta} other {sinistro}}. Passaggio {number} di {total}: {step}",
+		"engineStopped": "motore spento",
+		"windAndWaves": "vento e onde",
+		"mobMark": "MOB"
+	},
+	"progress": "Passaggio {number} di {total}",
+	"back": "Indietro",
+	"next": "Passaggio successivo",
+	"steps": {
+		"helm": "Metti il timone dal lato della caduta e grida «Persona in mare!» (čovjek u moru).",
+		"throwBuoy": "Lancia il salvagente anulare o qualsiasi cosa che galleggi.",
+		"lookout": "Una persona fa solo da vedetta, indica con la mano dov'è la persona in mare e non la perde d'occhio.",
+		"markPosition": "Segna la posizione (tasto MOB del GPS, se ce l'hai).",
+		"turnBack": "Riduci la velocità e torna in cerchio al punto della caduta. È una normale virata.",
+		"approach": "Avvicinati piano, se possibile con la prua al vento e alle onde, così la persona si trova accanto al tuo fianco.",
+		"stopEngine": "Prima di raggiungerla, spegni il motore o mettilo in folle, così l'elica non la ferisce."
+	}
+}

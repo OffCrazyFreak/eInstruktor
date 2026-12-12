@@ -1,0 +1,24 @@
+{
+	"chartLabel": "Aree di navigazione (područja plovidbe) dalla costa verso il largo. La barca si trova nell'area {area}.",
+	"ring": "{distance} NM",
+	"sliderLabel": "Distanza dalla costa più vicina",
+	"inHarbour": "in porto",
+	"distance": "{distance, number} NM",
+	"areaHeading": "Area",
+	"certificate": "La categoria <b>{certificate}</b> può navigare nelle aree {areas}.",
+	"licence": {
+		"a": "Qui puoi andare con la categoria A o B.",
+		"b": "Qui puoi andare solo con la categoria B: la A arriva al massimo a 6 NM dalla costa.",
+		"none": "Qui non puoi andare né con la A né con la B: la B arriva al massimo a 12 NM dalla costa."
+	},
+	"limitsNote": "I limiti della tua barca sono scritti anche nel certificato di iscrizione (upisni list).",
+	"areas": {
+		"IV": "porti, baie, foci dei fiumi e fiumi fin dove sono navigabili dal mare",
+		"IIIc": "fino a 1 NM dalla costa",
+		"IIIb": "fino a 3 NM dalla costa",
+		"IIIa": "fino a 6 NM dalla costa",
+		"III": "fino a 12 NM dalla costa",
+		"II": "fino a 20 NM dalla costa",
+		"I": "tutti i mari"
+	}
+}

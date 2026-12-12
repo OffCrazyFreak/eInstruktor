@@ -417,7 +417,7 @@ const lessons: ILesson[] = [
 				type: "warning",
 				level: "B",
 				markdown:
-					"Der **Kumulonimbus** wächst hoch hinauf, ist an der Basis dunkel und hat oben oft die Form eines Ambosses. Er bringt Gewitter, Platzregen, manchmal Hagel und starke Windböen. Das ist die Wolke der Nevera (Sommergewittersturm).",
+					"Der **Kumulonimbus** wächst hoch hinauf, ist an der Basis dunkel und hat oben oft die Form eines Ambosses. Er bringt Gewitter, Platzregen, manchmal Hagel und starke Windböen. Das ist die Wolke der Nevera.",
 			},
 			{
 				type: "text",

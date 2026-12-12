@@ -1,0 +1,14 @@
+{
+	"title": "Scrivici",
+	"description": "Qualcosa ti disturba o non funziona? Scrivici via e-mail, leggiamo ogni messaggio.",
+	"menuLabel": "Supporto",
+	"questionTitle": "Segnala un problema con questa domanda",
+	"questionDescription": "Qualcosa non va in questa domanda? Scrivici e indica l'identificativo della domanda.",
+	"questionId": "Identificativo della domanda",
+	"reportQuestion": "Segnala un problema con questa domanda",
+	"copyEmail": "Copia l'indirizzo e-mail",
+	"emailCopied": "Indirizzo e-mail copiato.",
+	"copyQuestionId": "Copia l'identificativo della domanda",
+	"questionIdCopied": "Identificativo della domanda copiato.",
+	"copyFailed": "Non è stato possibile copiare."
+}

@@ -1,5 +1,6 @@
 {
 	"signInFailed": "Die Anmeldung ist fehlgeschlagen. Versuche es noch einmal.",
 	"signOutFailed": "Die Abmeldung ist fehlgeschlagen. Versuche es noch einmal.",
-	"progressNotSaved": "Der Fortschritt kann in diesem Browser nicht gespeichert werden"
+	"progressNotSaved": "Der Fortschritt kann in diesem Browser nicht gespeichert werden",
+	"searchUnavailable": "Die Suche wurde nicht geladen. Lade die Seite neu und versuch es noch einmal."
 }

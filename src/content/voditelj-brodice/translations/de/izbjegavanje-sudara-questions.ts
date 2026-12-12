@@ -720,7 +720,7 @@ const questions: IQuestion[] = [
 		options: [
 			{
 				id: "a",
-				text: "Es ist die Seite, die der Seite gegenüberliegt, auf der das Großsegel steht",
+				text: "Es ist die Seite gegenüber der, auf der das Großsegel steht",
 				correct: true,
 			},
 			{ id: "b", text: "Es ist immer die Steuerbordseite", correct: false },
@@ -1037,7 +1037,7 @@ const questions: IQuestion[] = [
 			{ id: "d", text: "Nebelsignale geben", correct: false },
 		],
 		explanation:
-			"Ortest du ein Fahrzeug nur mit Radar und liegt es vorlicher als querab (ispred poprečnice), drehst du nicht nach Backbord ab (außer du überholst es). Ein Abdrehen nach Backbord könnte dich direkt vor es bringen.",
+			"Erfasst du ein Fahrzeug nur auf dem Radar und liegt es vorlicher als querab (ispred poprečnice), drehst du nicht nach Backbord ab (außer du überholst es). Ein Abdrehen nach Backbord könnte dich direkt vor es bringen.",
 		ruleRef: "KVR (COLREG), Regel 19",
 		difficulty: 3,
 		source: "original",

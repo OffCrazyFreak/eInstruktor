@@ -20,8 +20,13 @@
 		"title": "Lektionen für die Skipper-Prüfung",
 		"description": "Kurze visuelle Lektionen für die Skipper-Prüfung A und B: Seezeichen, Lichter, Kollisionsverhütung, Wetterkunde, UKW-Sprechfunk und mehr."
 	},
+	"glossary": {
+		"title": "Glossar für die kroatische Bootsführerscheinprüfung",
+		"description": "Seemännische Begriffe für die kroatische Bootsführerscheinprüfung, kurz erklärt und mit kroatischem Namen: Bootsteile, Seezeichen, Lichter, Winde, Knoten, Motor, Vorschriften und UKW-Funk."
+	},
 	"breadcrumb": {
-		"learn": "Lernen"
+		"learn": "Lernen",
+		"glossary": "Glossar"
 	},
 	"area": {
 		"title": "{area}: Lektionen für die Skipper-Prüfung",
@@ -70,12 +75,12 @@
 		"description": "Die Seite, die die App ohne Internet anzeigt."
 	},
 	"privacy": {
-		"title": "Datenschutz",
-		"description": "Was Kormilo in deinem Browser speichert, was bei der Google-Anmeldung in der Datenbank gespeichert wird und wie du dein Konto löschst."
+		"title": "Datenschutzerklärung",
+		"description": "Wer für deine Daten verantwortlich ist, was Kormilo im Browser und im Konto speichert, wie es Besuche zählt und Fehler meldet und welche Rechte du hast."
 	},
 	"terms": {
 		"title": "Nutzungsbedingungen",
-		"description": "Kormilo ist ein kostenloses Lernhilfsmittel: Die Einschätzung der Prüfungsreife ist keine Garantie, und die offiziellen Quellen haben immer Vorrang."
+		"description": "Kormilo ist ein kostenloses, inoffizielles Lernhilfsmittel: Die Einschätzung der Prüfungsreife ist keine Garantie, offizielle Quellen haben Vorrang, und auf See entscheidest du."
 	},
 	"visuals": {
 		"title": "Grafiken"

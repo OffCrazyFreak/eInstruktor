@@ -14,7 +14,7 @@ import {
 	examBlocks,
 } from "@/features/exam/utils/exam-blocks";
 import { submitExam } from "@/features/exam/utils/submit-exam";
-import { track } from "@/lib/analytics/track";
+import { trackExamSubmitted } from "@/features/exam/utils/track-exam-submitted";
 import useCourse from "@/lib/content/course-context";
 import {
 	setExamAnswer,
@@ -89,9 +89,7 @@ export default function ExamRunner({
 	}
 
 	function finish(finishedAt: number) {
-		track("exam_submitted", {
-			ended_by_clock: session.endsAt != null && finishedAt >= session.endsAt,
-		});
+		trackExamSubmitted(course, session, finishedAt);
 		setConfirmOpen(false);
 		setGridOpen(false);
 

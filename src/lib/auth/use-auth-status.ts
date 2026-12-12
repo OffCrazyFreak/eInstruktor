@@ -12,3 +12,11 @@ export default function useAuthStatus(): IAuthStatus {
 export function canOfferSignIn({ googleSignIn, viewer }: IAuthStatus): boolean {
 	return googleSignIn && viewer.status !== "signed-in";
 }
+
+// The remembered viewer already fills the account spot while the session loads.
+export function showsAccountMenu({ viewer }: IAuthStatus): boolean {
+	return (
+		viewer.status === "signed-in" ||
+		(viewer.status === "loading" && viewer.hint !== null)
+	);
+}

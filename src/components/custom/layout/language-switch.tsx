@@ -24,7 +24,10 @@ export default function LanguageSwitch({ className }: ILanguageSwitchProps) {
 			<p className="text-[0.85rem] text-muted-foreground">{t("hint")}</p>
 			<nav
 				aria-labelledby={labelId}
-				className="mt-2 grid grid-cols-3 gap-1 rounded-full bg-muted p-1"
+				className="mt-2 grid gap-1 rounded-full bg-muted p-1"
+				style={{
+					gridTemplateColumns: `repeat(${ENABLED_LOCALES.length}, minmax(0, 1fr))`,
+				}}
 			>
 				{ENABLED_LOCALES.map((locale) => {
 					const active = locale === current;

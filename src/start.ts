@@ -1,4 +1,8 @@
 import {
+	sentryGlobalFunctionMiddleware,
+	sentryGlobalRequestMiddleware,
+} from "@sentry/tanstackstart-react";
+import {
 	createCsrfMiddleware,
 	createMiddleware,
 	createStart,
@@ -44,11 +48,13 @@ const csrfMiddleware = createCsrfMiddleware({
 	filter: (ctx) => ctx.handlerType === "serverFn",
 });
 
-// Headers go first so they also reach the 403 that the CSRF check returns.
+// Sentry goes first so it sees every error; headers follow so they also reach the 403 that the CSRF check returns.
 export const startInstance = createStart(() => ({
 	requestMiddleware: [
+		sentryGlobalRequestMiddleware,
 		securityHeadersMiddleware,
 		canonicalSearchMiddleware,
 		csrfMiddleware,
 	],
+	functionMiddleware: [sentryGlobalFunctionMiddleware],
 }));

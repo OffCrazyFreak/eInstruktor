@@ -251,7 +251,7 @@ const lessons: ILesson[] = [
 					"Jedrilica na jedra: bez bijelog jarbolnog svjetla.",
 					"Trobojna svjetiljka: samo do 20 m i bez drugih bočnih i krmenog.",
 					"Jedrilica na motor = motorno plovilo.",
-					"Mali čamac na vesla: spremna bijela svjetiljka.",
+					"Čamac na vesla: svjetla jedrilice ili spremna bijela svjetiljka.",
 				],
 			},
 			{
@@ -264,7 +264,7 @@ const lessons: ILesson[] = [
 			"Jedrilica na jedra: bočna i krmeno, bez jarbolnog.",
 			"Ispod 20 m smije trobojnu na vrhu jarbola.",
 			"Na motor: svjetla motornog plovila i stožac vrhom dolje.",
-			"Vesla i male jedrilice: spremna bijela svjetiljka.",
+			"Vesla i male jedrilice: svjetla jedrilice ili spremna bijela svjetiljka.",
 		],
 		source: "original",
 	},
@@ -402,7 +402,7 @@ const lessons: ILesson[] = [
 						"kugla, dvostruki stožac spojen bazama, kugla",
 					],
 					["Ograničeno gazom", "valjak"],
-					["Ribolov", "dva stošca spojena vrhovima; ispod 20 m smije košara"],
+					["Ribolov", "dva stošca spojena vrhovima"],
 					["Jedrilica na motor", "stožac vrhom prema dolje"],
 					[
 						"Tegljenje, tegalj dulji od 200 m",

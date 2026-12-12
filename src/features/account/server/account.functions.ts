@@ -5,6 +5,7 @@ import { getDb } from "@/db";
 import { deleteAccountData } from "@/features/account/server/delete-account.server";
 import { lookupRequestSession } from "@/features/account/server/request-session.server";
 import { requireUser } from "@/features/account/server/require-user";
+import { trackServerEvent } from "@/lib/analytics/server-events.server";
 import { getAuth } from "@/lib/auth/auth";
 
 // The client must say so explicitly, so a stray or replayed empty call can never delete an account.
@@ -30,6 +31,8 @@ export const deleteAccount = createServerFn({ method: "POST" })
 		} catch {
 			// The cookie then expires on its own and no longer matches a session.
 		}
+
+		await trackServerEvent("account_deleted", {});
 
 		return { deleted: true };
 	});

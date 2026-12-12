@@ -32,13 +32,13 @@ export default function Footer() {
 					</nav>
 					<nav aria-label={t("legalNav")} className="flex gap-3">
 						<Link
-							to="/privatnost"
+							to="/pravila-privatnosti"
 							className="-my-1 rounded-sm py-1 text-muted-foreground underline-offset-2 hover:text-foreground hover:underline"
 						>
 							{t("privacy")}
 						</Link>
 						<Link
-							to="/uvjeti"
+							to="/uvjeti-koristenja"
 							className="-my-1 rounded-sm py-1 text-muted-foreground underline-offset-2 hover:text-foreground hover:underline"
 						>
 							{t("terms")}

@@ -350,7 +350,7 @@ const questions: IQuestion[] = [
 			},
 			{
 				id: "b",
-				text: "Weil eine Längenminute nicht einer Meile entspricht, sie wird zu den Polen hin kleiner",
+				text: "Weil eine Längenminute nicht einer Meile entspricht, und sie wird zu den Polen hin kleiner",
 				correct: true,
 			},
 			{

@@ -1,0 +1,49 @@
+{
+	"askHeading": "L'unità dietro chiede",
+	"askLabel": "Segnale dell'unità dietro",
+	"replyHeading": "L'unità davanti risponde",
+	"replyLabel": "Risposta dell'unità davanti",
+	"astern": "Dietro",
+	"ahead": "Davanti",
+	"marksNote": "Il trattino è un suono prolungato (da 4 a 6 secondi), il punto un suono breve (circa 1 secondo).",
+	"silence": "silenzio",
+	"marks": {
+		"long": "lungo",
+		"short": "breve"
+	},
+	"ask": {
+		"starboard": {
+			"button": "2 lunghi e 1 breve",
+			"meaning": "Voglio passare dalla tua dritta (desni bok)."
+		},
+		"port": {
+			"button": "2 lunghi e 2 brevi",
+			"meaning": "Voglio passare dalla tua sinistra (lijevi bok)."
+		}
+	},
+	"replies": {
+		"agree": {
+			"button": "Accetta",
+			"meaning": "Sono d'accordo."
+		},
+		"refuse": {
+			"button": "Non risponde",
+			"meaning": "Nessuna risposta o almeno 5 suoni brevi: senza assenso non sorpassi."
+		}
+	},
+	"scene": {
+		"hiddenLabel": "Canale stretto: due unità navigano verso l'alto, una dietro l'altra.",
+		"overtakingLabel": "L'unità dietro sorpassa quella davanti sul suo lato di {side, select, starboard {dritta} other {sinistra}}.",
+		"holdingLabel": "L'unità dietro resta dietro a quella davanti, perché manca l'assenso al sorpasso sul suo lato di {side, select, starboard {dritta} other {sinistra}}.",
+		"ahead": "Unità davanti",
+		"astern": "Unità dietro",
+		"starboardSide": {
+			"first": "la tua",
+			"second": "dritta"
+		},
+		"portSide": {
+			"first": "la tua",
+			"second": "sinistra"
+		}
+	}
+}

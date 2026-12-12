@@ -261,7 +261,7 @@ const lessons: ILesson[] = [
 					"Sailing vessel under sail: no white masthead light.",
 					"Tricolour lantern: only up to 20 m and without separate sidelights and sternlight.",
 					"Sailing vessel under engine = power-driven vessel.",
-					"Small rowing boat: a white torch kept ready.",
+					"Rowing boat: sailing-vessel lights or a white torch kept ready.",
 				],
 			},
 			{
@@ -274,7 +274,7 @@ const lessons: ILesson[] = [
 			"Sailing vessel under sail: sidelights and sternlight, no masthead light.",
 			"Under 20 m it may show a tricolour at the masthead.",
 			"Under engine: lights of a power-driven vessel and a cone apex down.",
-			"Oars and small sailing vessels: a white torch kept ready.",
+			"Oars and small sailing vessels: sailing-vessel lights or a white torch kept ready.",
 		],
 		source: "original",
 	},
@@ -425,10 +425,7 @@ const lessons: ILesson[] = [
 						"ball, diamond shape (two cones joined base to base), ball",
 					],
 					["Constrained by draught", "cylinder"],
-					[
-						"Fishing",
-						"two cones joined apex to apex; under 20 m a basket is allowed",
-					],
+					["Fishing", "two cones joined apex to apex"],
 					["Sailing vessel under engine", "cone with the apex down"],
 					[
 						"Towing, tow longer than 200 m",
@@ -626,7 +623,7 @@ const lessons: ILesson[] = [
 				type: "text",
 				level: "B",
 				markdown:
-					"A vessel of 12 m and longer must have a whistle (zviždaljka, siren), from 20 m also a bell, and from 100 m also a gong. A vessel shorter than 12 m does not have to give the prescribed signals, but it must give some other efficient sound signal, at intervals of not more than 2 minutes.\n\nA manned tow signals with 1 prolonged and 3 short, right after the signal of the tug. A pilot vessel may give 4 short blasts as an identity signal in addition to its own signal.",
+					"A vessel of 12 m and longer must have a whistle (zviždaljka, sirena), from 20 m also a bell, and from 100 m also a gong. A vessel shorter than 12 m does not have to give the prescribed signals, but it must give some other efficient sound signal, at intervals of not more than 2 minutes.\n\nA manned tow signals with 1 prolonged and 3 short, right after the signal of the tug. A pilot vessel may give 4 short blasts as an identity signal in addition to its own signal.",
 			},
 			{
 				type: "check",

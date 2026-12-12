@@ -6,7 +6,12 @@ import {
 	withLocale,
 } from "@/lib/i18n/locales";
 import type { IJsonLdScript } from "@/lib/seo/json-ld";
-import { absoluteUrl, SHARE_IMAGE, SITE_NAME } from "@/lib/seo/site";
+import {
+	absoluteUrl,
+	SHARE_IMAGE,
+	SITE_NAME,
+	shareImagePath,
+} from "@/lib/seo/site";
 
 interface IPageHeadInput {
 	t: ReturnType<typeof headTranslator<"seo">>;
@@ -43,7 +48,7 @@ export default function pageHead({
 }: IPageHeadInput) {
 	const { locale } = t;
 	const url = absoluteUrl(withLocale(path, locale));
-	const image = absoluteUrl(SHARE_IMAGE.path);
+	const image = absoluteUrl(shareImagePath(locale));
 
 	return {
 		meta: [

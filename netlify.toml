@@ -6,6 +6,55 @@
   targetPort = 3000
   port = 8888
 
+# The legal pages moved to their full names on 2026-12-12; old links keep working.
+[[redirects]]
+  from = "/privatnost"
+  to = "/pravila-privatnosti"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/en/privatnost"
+  to = "/en/pravila-privatnosti"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/de/privatnost"
+  to = "/de/pravila-privatnosti"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/it/privatnost"
+  to = "/it/pravila-privatnosti"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/uvjeti"
+  to = "/uvjeti-koristenja"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/en/uvjeti"
+  to = "/en/uvjeti-koristenja"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/de/uvjeti"
+  to = "/de/uvjeti-koristenja"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/it/uvjeti"
+  to = "/it/uvjeti-koristenja"
+  status = 301
+  force = true
+
 # A full script and style policy needs a hash for the inline theme and hydration scripts and a check on a deploy preview; framing is the part that is safe to enforce now.
 [[headers]]
   for = "/*"
@@ -42,6 +91,12 @@
 
 [[headers]]
   for = "/manifest-de.webmanifest"
+  [headers.values]
+    Content-Type = "application/manifest+json"
+    Cache-Control = "public, max-age=0, must-revalidate"
+
+[[headers]]
+  for = "/manifest-it.webmanifest"
   [headers.values]
     Content-Type = "application/manifest+json"
     Cache-Control = "public, max-age=0, must-revalidate"

@@ -1,0 +1,81 @@
+{
+	"map": {
+		"label": "Rosa dei venti dell'Adriatico",
+		"labelWithWinds": "Rosa dei venti dell'Adriatico: {winds}",
+		"croatia": "Croazia",
+		"italy": "Italia"
+	},
+	"pickerLabel": "Vento",
+	"quiz": {
+		"prompt": "Quale vento soffia da {direction}?",
+		"explanation": "{name} soffia {from}."
+	},
+	"card": {
+		"blows": "Soffia {from}.",
+		"blowsAlsoCalled": "Soffia {from}; in croato si chiama anche {alsoCalled}.",
+		"showSigns": "Mostra i segni del suo arrivo",
+		"signsTitle": "Segni del suo arrivo"
+	},
+	"names": {
+		"tramontana": "Tramontana",
+		"bura": "Bora",
+		"levanat": "Levante",
+		"jugo": "Scirocco",
+		"ostro": "Ostro",
+		"lebic": "Libeccio",
+		"ponente": "Ponente",
+		"maestral": "Maestrale"
+	},
+	"from": {
+		"tramontana": "da nord",
+		"bura": "da nord-est, da terra",
+		"levanat": "da est",
+		"jugo": "da sud-est, dal mare",
+		"ostro": "da sud",
+		"lebic": "da sud-ovest, dal mare aperto",
+		"ponente": "da ovest",
+		"maestral": "da nord-ovest, dal mare"
+	},
+	"alsoCalled": {
+		"levanat": "levanat, levant",
+		"jugo": "jugo, šilok, široko",
+		"lebic": "lebić, garbin",
+		"ponente": "pulenat"
+	},
+	"character": {
+		"tramontana": "Un vento freddo da nord, simile alla bora (bura).",
+		"bura": "In croato bura: un vento freddo e secco che scende dalle montagne verso il mare in forti raffiche (refuli). Arriva all'improvviso e può diventare presto di forza uragano. È il vento più pericoloso dell'Adriatico.",
+		"levanat": "Un vento da est. Spesso ha i tratti della bora; con un ciclone può portare pioggia, a volte è un vento caldo di bel tempo.",
+		"jugo": "Un vento caldo e umido dal mare. Aumenta gradualmente, soffia in modo uniforme lungo l'Adriatico, alza onde grandi e lunghe e porta nuvole e pioggia.",
+		"ostro": "In croato oštro: un vento caldo e umido da sud, simile allo scirocco (jugo).",
+		"lebic": "Un vento dal mare aperto, spesso breve e dopo lo scirocco (jugo). I porti e le baie aperti a sud-ovest sono agitati.",
+		"ponente": "Un vento da ovest, raro da noi. Arriva in fretta, dura poco e può essere pericoloso.",
+		"maestral": "In croato maestral: un piacevole vento estivo del giorno. Inizia prima di mezzogiorno, è più forte nel primo pomeriggio e cala verso il tramonto. Un maestrale regolare è segno di bel tempo stabile."
+	},
+	"signs": {
+		"cloudCap": "un cappello di nubi bianco sui monti della costa",
+		"dryAir": "l'aria è secca e limpida",
+		"pressureRises": "la pressione sale",
+		"seaFalls": "il livello del mare scende",
+		"pressureFalls": "la pressione scende",
+		"haze": "foschia a sud-est",
+		"moreClouds": "sempre più nuvole e umidità nell'aria",
+		"seaRises": "il livello del mare sale"
+	},
+	"advice": {
+		"bura": "Appena vedi i segni della bora (bura), vai subito nel porto o nella baia sicuri più vicini.",
+		"jugo": "Hai più tempo che con la bora (bura), ma le onde crescono per ore. Non aspettare l'ultimo momento.",
+		"maestral": "Nei canali stretti, per esempio il Hvarski kanal e il Pelješki kanal (Canale di Sabbioncello), può essere piuttosto forte."
+	},
+	"day": {
+		"title": "Il maestrale in una giornata d'estate",
+		"hour": "Ora",
+		"periods": {
+			"night": "Notte e mattino presto: un debole borino (burin) soffia da terra verso il mare.",
+			"morning": "Mattina: calma, il mare si placa. Il maestrale non soffia ancora.",
+			"rising": "Prima di mezzogiorno: il maestrale comincia e si rinforza.",
+			"peak": "Primo pomeriggio: il maestrale è al massimo.",
+			"fading": "Tardo pomeriggio: il maestrale cala e cessa prima del tramonto."
+		}
+	}
+}

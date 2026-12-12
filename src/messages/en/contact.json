@@ -1,0 +1,14 @@
+{
+	"title": "Get in touch",
+	"description": "Something bothering you or not working? Write to us by email, we read every message.",
+	"menuLabel": "Support",
+	"questionTitle": "Report a problem with this question",
+	"questionDescription": "Something wrong with this question? Write to us and mention the question's id.",
+	"questionId": "Question id",
+	"reportQuestion": "Report a problem with this question",
+	"copyEmail": "Copy email address",
+	"emailCopied": "Email address copied.",
+	"copyQuestionId": "Copy question id",
+	"questionIdCopied": "Question id copied.",
+	"copyFailed": "Copying did not work."
+}

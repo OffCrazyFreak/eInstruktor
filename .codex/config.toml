@@ -1,0 +1,21 @@
+# Project-scoped MCP servers for Kormilo, the same list as .mcp.json.
+
+[mcp_servers.context7]
+url = "https://mcp.context7.com/mcp"
+
+[mcp_servers.netlify]
+command = "npx"
+args = ["-y", "@netlify/mcp@1.23.0"]
+
+[mcp_servers.cloudflare-api]
+url = "https://mcp.cloudflare.com/mcp"
+
+[mcp_servers.sentry]
+url = "https://mcp.sentry.dev/mcp/learning-apps-ry/kormilo"
+
+[mcp_servers.posthog]
+url = "https://mcp.posthog.com/mcp"
+
+[mcp_servers.shadcn]
+command = "npx"
+args = ["shadcn@4.24.1", "mcp"]

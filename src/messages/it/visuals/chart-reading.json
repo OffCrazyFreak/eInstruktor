@@ -1,0 +1,107 @@
+{
+	"chartLabel": "Esempio di carta nautica con terra, bassofondo, profondità e un'altezza",
+	"symbolsChartLabel": "Esempio di carta con i simboli di cavo, condotta e ancoraggio",
+	"seabedSwatchLabel": "Sezione del fondale marino",
+	"pipelineLabel": "Oil",
+	"partGroup": "Parte della carta",
+	"partHint": "Tocca una parte della carta e vedi che cosa significa nel disegno.",
+	"parts": {
+		"land": {
+			"label": "Area gialla",
+			"meaning": "Terra."
+		},
+		"shallow": {
+			"label": "Mare azzurro",
+			"meaning": "Acqua più bassa. La linea punteggiata sul bordo esterno è un'isobata, una linea di uguale profondità."
+		},
+		"deep": {
+			"label": "Mare bianco",
+			"meaning": "Acqua più profonda, sicura per navigare."
+		},
+		"reef": {
+			"label": "Cerchio punteggiato con croce",
+			"meaning": "Uno scoglio sommerso di profondità sconosciuta, pericoloso per la navigazione. Giragli al largo."
+		},
+		"sounding": {
+			"label": "Numero in mare",
+			"meaning": "Profondità in metri. La lettera accanto al numero dice di che cosa è fatto il fondo (M fango = mulj, P sabbia = pijesak)."
+		},
+		"height": {
+			"label": "Numero sulla terra",
+			"meaning": "Altezza sul mare in metri."
+		}
+	},
+	"letterGroup": "Lettera del tipo di fondo",
+	"letterHint": "La lettera accanto alla profondità dice di che cosa è fatto il fondo. Tocca una lettera e vedi che cosa significa; sulla carta si evidenzia quel numero.",
+	"letterMeaning": "<b>{letter}</b> sta per {name}. {look}",
+	"seabed": {
+		"mud": {
+			"letter": "M",
+			"name": "fango (mulj)",
+			"look": "Particelle fini e molli, il fondo è liscio e scuro."
+		},
+		"sand": {
+			"letter": "P",
+			"name": "sabbia (pijesak)",
+			"look": "Granelli fini, il fondo è chiaro."
+		},
+		"gravel": {
+			"letter": "Š",
+			"name": "ghiaia (šljunak)",
+			"look": "Sassi piccoli e arrotondati."
+		},
+		"stone": {
+			"letter": "K",
+			"name": "pietre (kamen)",
+			"look": "Rocce più grandi con spigoli vivi."
+		},
+		"shells": {
+			"letter": "Šk",
+			"name": "conchiglie (školjke)",
+			"look": "Gusci di conchiglie sparsi sul fondo."
+		},
+		"coral": {
+			"letter": "Kor",
+			"name": "coralli",
+			"look": "I coralli crescono a rami dal fondo."
+		},
+		"grass": {
+			"letter": "T",
+			"name": "erba marina",
+			"look": "L'erba marina cresce dritta dal fondo."
+		},
+		"reef": {
+			"letter": "Hr",
+			"name": "scoglio (hrid)",
+			"look": "Una roccia che sporge dal fondo."
+		}
+	},
+	"symbolGroup": "Simbolo sulla carta",
+	"symbolHint": "Tocca un simbolo e vedi che cosa significa sulla carta.",
+	"symbols": {
+		"cable": {
+			"label": "Linea ondulata",
+			"meaning": "Una linea ondulata rosso-violetta (magenta) è un cavo sottomarino per la corrente o il telefono. Sopra di esso non si getta l'ancora."
+		},
+		"pipeline": {
+			"label": "Linea tratteggiata con scritta",
+			"meaning": "Una linea magenta tratteggiata con una scritta, per esempio Oil o Gas, è una condotta sottomarina. Sopra di essa non si getta l'ancora."
+		},
+		"prohibited": {
+			"label": "Ancora barrata",
+			"meaning": "Un'ancora barrata in un'area tratteggiata significa che l'ancoraggio è vietato."
+		},
+		"anchorage": {
+			"label": "Ancora nera",
+			"meaning": "Un'ancora nera verticale è un'area di ancoraggio, un posto dove puoi dare fondo."
+		},
+		"dangerous": {
+			"label": "Ancora e fiamma",
+			"meaning": "Un'ancora con il simbolo di una fiamma in un riquadro tratteggiato è un'area di ancoraggio per le navi che trasportano merci pericolose."
+		},
+		"board": {
+			"label": "Cartello sulla riva",
+			"meaning": "Un cartello bianco con un'ancora nera capovolta sta sulla riva, dove un cavo sottomarino, una condotta o uno scarico entra in mare. Significa: qui non dare fondo."
+		}
+	}
+}

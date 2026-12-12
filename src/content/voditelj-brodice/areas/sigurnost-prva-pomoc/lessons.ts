@@ -597,7 +597,7 @@ const lessons: ILesson[] = [
 				type: "text",
 				level: "B",
 				markdown:
-					"**Vrućina:** kod sunčanice i toplinskog udara osobu premjesti u hlad, rashladi je mokrim ručnicima ili morskom vodom po koži i daj joj piti ako je pri svijesti. Smetenost ili gubitak svijesti znače: hitno zovi pomoć.\n\n**Opekline:** hladi ih dugo mlakom do hladnom vodom, ne ledom, i pokrij čistom gazom. **Kiselina iz akumulatora** na koži ili u oku: ispiri s puno vode.",
+					"**Vrućina:** kod sunčanice i toplinskog udara odmah zovi 112 (na moru i 195). Osobu premjesti u hlad i hladi je mokrim ručnicima ili morskom vodom po koži dok ne stigne pomoć.\n\n**Opekline:** hladi ih dugo mlakom do hladnom vodom, ne ledom, i pokrij čistom gazom. **Kiselina iz akumulatora** na koži ili u oku: ispiri s puno vode.",
 			},
 			{
 				type: "warning",
@@ -625,7 +625,7 @@ const lessons: ILesson[] = [
 			"Utapanje: prvo 5 upuha.",
 			"Diše, a bez svijesti: bočni položaj.",
 			"Pothlađenost: skini mokro, umotaj, bez alkohola.",
-			"Toplinski udar: hlad, hlađenje, tekućina.",
+			"Toplinski udar: odmah 112, hlad, hlađenje.",
 		],
 		source: "original",
 	},

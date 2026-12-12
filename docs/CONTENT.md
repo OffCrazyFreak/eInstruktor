@@ -5,9 +5,12 @@ Course content is typed data in `src/content/`, so adding a topic needs no new U
 ## Files
 
 - `types.ts`: Biome formatting is switched off for this file in `biome.json`, because it started as a copy of the shared schema.
-- `voditelj-brodice/`: the study cards of the first course come from the owner's question and answer document. `study-cards.ts` holds pages 1 to 5: the answers come from the document, some corrected since the import, we reworded every prompt, and `correction` says where the old wording is wrong. The other `study-cards-*.ts` files hold the lists on pages 6 to 8: each prompt is the document's own question or one we wrote from its heading, the answers are ours, written from our lessons, with `correction` where the document is out of date. The closing tip of the document (advice on which script to study from) is not in the app, on the owner's decision.
+- `voditelj-brodice/`: the first course. Each of its ten areas is a folder `areas/<slug>/` with `area.ts`, `lessons.ts` and `questions.ts`. Next to them: `lecture-0.ts` (the common intro lesson, in the `propisi` area), `subjects.ts` (the exam subjects), `areas-index.ts` (area data without lessons or questions, for small pages), `recurring-topics.ts`, `exam-offices.ts`, `localize.ts` (swaps in a translation, see [I18N.md](./I18N.md)) and `index.ts` (builds the whole course).
+- `voditelj-brodice/study-cards*.ts`: the study cards come from the owner's question and answer document. `study-cards.ts` holds pages 1 to 5: the answers come from the document, some corrected since the import, we reworded every prompt, and `correction` says where the old wording is wrong. The other `study-cards-*.ts` files hold the lists on pages 6 to 8: each prompt is the document's own question or one we wrote from its heading, the answers are ours, written from our lessons, with `correction` where the document is out of date. The closing tip of the document (advice on which script to study from) is not in the app, on the owner's decision.
 
 Every lesson, block and question has a `level` (`A`, `B` or `common`), and every lesson and question also has a `source` (`original` or `qa-doc`), so imported material can be found and removed later. A study card has a `source` of `qa-doc` (the answer comes from the document) or `qa-doc-question` (the answer is ours). A card with `reworded: true` has a question we wrote from a topic heading in the document, and every prompt we write must end with a question mark. The learner never sees the source: no screen shows a badge or a note saying where a question or card came from, because the app must hold everything the learner needs.
+
+The glossary terms are described in [SEARCH.md](./SEARCH.md).
 
 ## Where the facts come from
 
@@ -29,7 +32,7 @@ The list drives the badge "Redovito na ispitu" on those questions and cards, the
 
 ## Invariants
 
-Nothing checks these automatically since the tests were removed (2026-12-07), so keep them by hand: no duplicate ids or slugs, a `check` block points at an existing question, a single or true-false question has exactly one correct option, a multi question has at least two, a true-false question has exactly the options `t` and `f`, a question's `lesson` exists, a `check` block's question is visible at the block's level (a `common` block needs a `common` question), only known visuals, no long dash (en, em, minus sign or horizontal bar), every area has questions for each level it teaches, and enough questions exist to build both mock exams.
+`tsc` rejects a visual that is not a `VisualId`, a level other than `A`, `B` or `common` and a source that is not allowed (`src/content/types.ts`), and `check-content-i18n` compares the translations with their originals. Nothing else is checked automatically since the tests were removed (2026-12-07), so keep these by hand: no duplicate ids or slugs, a `check` block points at an existing question, a single or true-false question has exactly one correct option, a multi question has at least two, a true-false question has exactly the options `t` and `f`, a question's `lesson` exists, a `check` block's question is visible at the block's level (a `common` block needs a `common` question), no long dash (en, em, minus sign or horizontal bar), every area has questions for each level it teaches, and enough questions exist to build both mock exams.
 
 ## Writing lessons
 

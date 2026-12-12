@@ -1,0 +1,82 @@
+{
+	"seaLabel": "Mare con vento a forza {force}",
+	"seaDescription": "Mare a forza {force} Bf: {sea}",
+	"forceValue": "{force} Beaufort",
+	"unit": "Beaufort",
+	"slider": "Forza del vento in Beaufort",
+	"adviceHeading": "Per una barca piccola: ",
+	"advice": {
+		"calm": "Condizioni tranquille. Controlla comunque le previsioni prima e durante la navigazione.",
+		"gentle": "Una barca piccola naviga ancora bene. Fai attenzione se il vento rinforza.",
+		"whitecaps": "Compaiono le creste bianche: una piccola barca aperta si bagna e diventa instabile. Se hai poca esperienza, non uscire.",
+		"dangerous": "Pericoloso per una barca piccola. Resta in porto o cerca riparo nel porto o nella baia più vicini.",
+		"storm": "Non uscire. Se sei già fuori, cerca subito riparo e, se serve, chiama aiuto."
+	},
+	"levels": {
+		"0": {
+			"name": "calma",
+			"speed": "meno di 1 kn",
+			"sea": "Il mare è liscio come uno specchio."
+		},
+		"1": {
+			"name": "bava di vento",
+			"speed": "da 1 a 3 kn",
+			"sea": "Piccole increspature senza schiuma."
+		},
+		"2": {
+			"name": "brezza leggera",
+			"speed": "da 4 a 6 kn",
+			"sea": "Piccole onde, le creste non si frangono."
+		},
+		"3": {
+			"name": "brezza tesa",
+			"speed": "da 7 a 10 kn",
+			"sea": "Onde più grandi, le creste cominciano a frangersi, qua e là qualche cresta bianca."
+		},
+		"4": {
+			"name": "vento moderato",
+			"speed": "da 11 a 16 kn",
+			"sea": "Piccole onde che si allungano, frequenti creste bianche."
+		},
+		"5": {
+			"name": "vento teso",
+			"speed": "da 17 a 21 kn",
+			"sea": "Onde moderate e più lunghe, molte creste bianche, qua e là qualche spruzzo."
+		},
+		"6": {
+			"name": "vento fresco",
+			"speed": "da 22 a 27 kn",
+			"sea": "Si formano onde grandi, creste bianche ovunque, sempre più spruzzi."
+		},
+		"7": {
+			"name": "vento forte",
+			"speed": "da 28 a 33 kn",
+			"sea": "Il mare si ammassa, la schiuma delle onde che si frangono si dispone in strisce nella direzione del vento."
+		},
+		"8": {
+			"name": "burrasca",
+			"speed": "da 34 a 40 kn",
+			"sea": "Onde più lunghe e più alte, le creste si sfaldano in spruzzi, la schiuma forma strisce ben distinte."
+		},
+		"9": {
+			"name": "burrasca forte",
+			"speed": "da 41 a 47 kn",
+			"sea": "Onde alte, fitte strisce di schiuma, le creste si rovesciano, gli spruzzi riducono la visibilità."
+		},
+		"10": {
+			"name": "tempesta",
+			"speed": "da 48 a 55 kn",
+			"sea": "Onde molto alte con lunghe creste rovesciate, il mare è bianco di schiuma."
+		},
+		"11": {
+			"name": "tempesta violenta",
+			"speed": "da 56 a 63 kn",
+			"sea": "Onde eccezionalmente alte, il mare è coperto di schiuma, la visibilità è scarsa."
+		},
+		"12": {
+			"name": "uragano",
+			"speed": "64 kn e più",
+			"sea": "L'aria è piena di schiuma e spruzzi, il mare è completamente bianco, la visibilità è pessima."
+		}
+	}
+}

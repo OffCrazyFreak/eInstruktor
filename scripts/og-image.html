@@ -1,0 +1,62 @@
+<!doctype html>
+<!-- Source of the share images public/og-image.png (hr) and og-image-en|de|it.png (1200 by 630). Pick the language with ?lang=hr|en|de|it. Render from the repo root after pnpm install:
+     chrome --headless --hide-scrollbars --window-size=1200,630 --screenshot=public/og-image-en.png "file://$PWD/scripts/og-image.html?lang=en" -->
+<html lang="hr">
+<head>
+<meta charset="utf-8">
+<style>
+@font-face { font-family: InterL; src: url(../node_modules/@fontsource-variable/inter/files/inter-latin-wght-normal.woff2); font-weight: 100 900; }
+@font-face { font-family: InterX; src: url(../node_modules/@fontsource-variable/inter/files/inter-latin-ext-wght-normal.woff2); font-weight: 100 900; }
+@font-face { font-family: MerriL; src: url(../node_modules/@fontsource-variable/merriweather/files/merriweather-latin-wght-normal.woff2); font-weight: 300 900; }
+@font-face { font-family: MerriX; src: url(../node_modules/@fontsource-variable/merriweather/files/merriweather-latin-ext-wght-normal.woff2); font-weight: 300 900; }
+@font-face { font-family: MerriLI; src: url(../node_modules/@fontsource-variable/merriweather/files/merriweather-latin-wght-italic.woff2); font-weight: 300 900; }
+@font-face { font-family: MerriXI; src: url(../node_modules/@fontsource-variable/merriweather/files/merriweather-latin-ext-wght-italic.woff2); font-weight: 300 900; }
+html, body { margin: 0; width: 1200px; height: 630px; overflow: hidden; }
+body { position: relative; font-family: InterL, InterX, sans-serif; color: #002c78; background: linear-gradient(180deg, #fdf6e8 0%, #eaf2fb 45%, #cfe3f6 100%); }
+.sun { position: absolute; left: -90px; top: 70px; width: 360px; height: 360px; border-radius: 50%; background: radial-gradient(circle at 35% 40%, #ffe3a3 0%, #ffc463 45%, #ffad3b 100%); box-shadow: 0 0 120px 40px rgba(255, 196, 99, 0.35); }
+.waves { position: absolute; left: 0; bottom: 0; }
+.content { position: absolute; inset: 0; padding: 66px 96px; }
+.wordmark { display: inline-flex; align-items: center; font-size: 58px; font-weight: 600; letter-spacing: -0.02em; }
+.wordmark img { width: 1em; height: 1em; margin: 0 -0.1em; }
+h1 { margin: 34px 0 0; font-family: MerriL, MerriX, serif; font-weight: 800; font-size: 86px; line-height: 1.1; letter-spacing: -0.01em; }
+h1 em { font-family: MerriLI, MerriXI, serif; font-weight: 800; color: #0a5fb4; }
+p { margin: 84px 0 0; font-size: 32px; color: #24508f; }
+.chips { display: flex; gap: 18px; margin-top: 26px; }
+.chips span { padding: 12px 26px; border: 2px solid #24508f; border-radius: 999px; font-size: 26px; font-weight: 700; color: #24508f; background: rgba(255, 255, 255, 0.55); }
+</style>
+</head>
+<body>
+<div class="sun"></div>
+<svg aria-hidden="true" class="waves" width="1200" height="140" viewBox="0 0 1200 140">
+<path d="M0 70 C200 20 400 30 600 60 C800 90 1000 40 1200 30 L1200 140 L0 140 Z" fill="#a9cdec"/>
+<path d="M0 105 C250 70 450 80 650 100 C850 120 1050 90 1200 80 L1200 140 L0 140 Z" fill="#88b4df"/>
+</svg>
+<svg aria-hidden="true" style="position:absolute;right:50px;bottom:20px" width="150" height="115" viewBox="0 0 150 115">
+<path d="M10 0 L85 115 L10 115 Z" fill="#2f5ba8"/><path d="M95 35 L140 115 L95 115 Z" fill="#4d8ed0"/>
+</svg>
+<div class="content">
+<div class="wordmark"><span style="color:#00aef3">K</span><img src="../public/brand/mark.svg" alt="">rmilo</div>
+<h1 id="title"></h1>
+<p id="subtitle"></p>
+<div class="chips" id="chips"></div>
+</div>
+<script>
+// Copy matches src/messages/<lang>: landing.json hero.title, seo.json shareImageAlt (after "Kormilo: ") and layout.json nav labels.
+const COPY = {
+	hr: { html: "Zaplovi mirno, <em>stigni<br>spremno</em> u luku.", subtitle: "Besplatna priprema za ispit za voditelja brodice", chips: ["Lekcije", "Vježba", "Ispit"] },
+	en: { html: "Set sail calmly,<br><em>arrive ready</em> in port.", subtitle: "Free preparation for the boat skipper exam", chips: ["Lessons", "Practice", "Exam"] },
+	de: { size: 76, html: "Segle ruhig los,<br><em>komm bereit</em> im Hafen an.", subtitle: "Kostenlose Vorbereitung auf die Skipper-Prüfung", chips: ["Lektionen", "Übung", "Prüfung"] },
+	it: { size: 68, html: "Salpa con calma,<br>arriva in porto<br><em>con le idee chiare</em>.", subtitle: "Preparazione gratuita all'esame da skipper", chips: ["Lezioni", "Esercizi", "Esame"] },
+};
+const requested = new URLSearchParams(location.search).get("lang") ?? "hr";
+const lang = requested in COPY ? requested : "hr";
+const copy = COPY[lang];
+document.documentElement.lang = lang;
+const title = document.getElementById("title");
+title.innerHTML = copy.html;
+if (copy.size) title.style.fontSize = `${copy.size}px`;
+document.getElementById("subtitle").textContent = copy.subtitle;
+document.getElementById("chips").innerHTML = copy.chips.map((chip) => `<span>${chip}</span>`).join("");
+</script>
+</body>
+</html>

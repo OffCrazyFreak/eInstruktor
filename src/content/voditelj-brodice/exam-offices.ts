@@ -6,8 +6,8 @@ const REDDIT_SPLIT = "https://www.reddit.com/r/Split/comments/1un8t7t/";
 const REDDIT_PULA_PLOCE = "https://www.reddit.com/r/croatia/comments/ifbd0k/";
 const REDDIT_ZAGREB = "https://www.reddit.com/r/askcroatia/comments/14xsbd1/";
 
-/** Collected 07.12.2026. from public candidate posts; unofficial, and every examiner asks differently. */
-export const EXAM_OFFICES_CHECKED_ON = "07.12.2026.";
+/** Collected on 2026-12-07 from public candidate posts; unofficial, and every examiner asks differently. */
+export const EXAM_OFFICES_CHECKED_ON = "2026-12-07";
 
 const examOffices: IExamOffice[] = [
 	{

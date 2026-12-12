@@ -1,0 +1,13 @@
+{
+	"title": "Glossary",
+	"intro": "{count, plural, one {# term} other {# terms}} from the exam material, briefly explained, with a link to the lesson. The Croatian term is next to each one, because the exam uses it.",
+	"filter": "Find a term",
+	"letters": "Letters",
+	"found": "{count, plural, one {# term} other {# terms}}",
+	"empty": "No term \"{query}\". Try a shorter or different word.",
+	"lessonLabel": "Lesson: {lesson}",
+	"card": {
+		"summary": "Every term from the course, briefly explained.",
+		"count": "{count, plural, one {# term} other {# terms}}"
+	}
+}

@@ -759,7 +759,7 @@ const questions: IQuestion[] = [
 		options: [
 			{
 				id: "a",
-				text: "Red, at least 20 cm in diameter",
+				text: "Blue, at least 20 cm in diameter",
 				correct: false,
 			},
 			{
@@ -779,7 +779,7 @@ const questions: IQuestion[] = [
 			},
 		],
 		explanation:
-			"A spearfisher or diver must tow a yellow or orange marker buoy at least 30 cm in diameter. When you see one, slow down and give it a wide berth.",
+			"A person spearfishing or doing another activity under the sea must tow a yellow or orange buoy at least 30 cm in diameter on the surface (NN 72/21, Art. 51). When you see one, slow down and give it a wide berth.",
 		difficulty: 2,
 		source: "original",
 	},
@@ -1031,7 +1031,7 @@ const questions: IQuestion[] = [
 			{ id: "f", text: "False", correct: true },
 		],
 		explanation:
-			"In the area of a designated bathing area, navigation by craft is prohibited (NN 72/21, Art. 50, para. 2). Only a pedalo and a paddleboard are allowed (NN 52/25, Art. 49, para. 5).",
+			"Navigation by vessels is prohibited in the area of a designated bathing area (NN 72/21, Art. 50, para. 2). Only a pedalo and a paddleboard are allowed (NN 52/25, Art. 49, para. 5).",
 		ruleRef:
 			"Pravilnik o uvjetima i načinu održavanja reda u lukama (Ordinance on the Conditions and Manner of Maintaining Order in Ports), Art. 50, para. 2 (NN 72/21)",
 		difficulty: 2,

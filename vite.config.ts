@@ -1,5 +1,6 @@
 import netlify from "@netlify/vite-plugin-tanstack-start";
 import babel from "@rolldown/plugin-babel";
+import { sentryTanstackStart } from "@sentry/tanstackstart-react/vite";
 import tailwindcss from "@tailwindcss/vite";
 import { devtools } from "@tanstack/devtools-vite";
 import { tanstackStart } from "@tanstack/react-start/plugin/vite";
@@ -9,6 +10,7 @@ import { type ManifestOptions, VitePWA } from "vite-plugin-pwa";
 import {
 	DEFAULT_LOCALE,
 	ENABLED_LOCALES,
+	LOCALES,
 	type Locale,
 	withLocale,
 } from "./src/lib/i18n/locales";
@@ -169,6 +171,17 @@ const MANIFEST_TEXTS: Record<
 			["Prüfung", "Probeprüfung"],
 		],
 	},
+	it: {
+		name: "Kormilo: preparazione all'esame da skipper",
+		description:
+			"Preparazione gratuita all'esame da skipper (voditelj brodice), categorie A e B: lezioni, esercizi, simulazione d'esame ed esame orale.",
+		screenshots: ["Lezioni sul telefono", "Lezioni sul computer"],
+		shortcuts: [
+			["Impara", "Lezioni per argomento"],
+			["Esercitati", "Domande ed esame orale"],
+			["Esame", "Simulazione d'esame"],
+		],
+	},
 };
 
 function localizedManifest(locale: Exclude<Locale, typeof DEFAULT_LOCALE>) {
@@ -228,15 +241,14 @@ const pwaPlugins = VitePWA({
 	// The app is rendered on the server, so there is no index.html to precache; the offline page is fetched when the worker installs.
 	injectManifest: {
 		globPatterns: ["assets/**/*.{js,css,woff2}", "favicon.*"],
-		// Croatian is precached; English and German chunks (messages, area names, course) are kept by the worker the first time a visitor loads them.
-		globIgnores: [
-			"assets/messages-en-*",
-			"assets/messages-de-*",
-			"assets/content-en-*",
-			"assets/content-de-*",
-			"assets/areas-en-*",
-			"assets/areas-de-*",
-		],
+		// Croatian is precached; the chunks of every other language (messages, area names, course) are kept by the worker the first time a visitor loads them.
+		globIgnores: LOCALES.filter((locale) => locale !== DEFAULT_LOCALE).flatMap(
+			(locale) => [
+				`assets/messages-${locale}-*`,
+				`assets/content-${locale}-*`,
+				`assets/areas-${locale}-*`,
+			],
+		),
 		additionalManifestEntries: [
 			// The offline page of every language, so each visitor gets theirs.
 			...ENABLED_LOCALES.map((locale) => ({
@@ -314,6 +326,15 @@ const config = defineConfig({
 		...pwaPlugins,
 		localizedManifests(),
 		buildServiceWorker(),
+		// Uploads source maps so production errors show real file names and lines; it skips the upload without a token. It must be the last plugin.
+		sentryTanstackStart({
+			org: "learning-apps-ry",
+			project: "kormilo",
+			authToken: process.env.SENTRY_AUTH_TOKEN,
+			telemetry: false,
+			// A failed upload only warns; Sentry must never stop a deploy.
+			errorHandler: (error) => console.warn(error),
+		}),
 	],
 });
 

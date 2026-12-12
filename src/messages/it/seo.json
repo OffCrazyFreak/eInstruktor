@@ -1,0 +1,99 @@
+{
+	"shareImageAlt": "Kormilo: preparazione gratuita all'esame da skipper",
+	"landing": {
+		"title": "Preparazione gratuita all'esame da skipper",
+		"description": "Brevi lezioni visive, domande per area e simulazione d'esame per l'esame da skipper delle categorie A e B. Gratis e senza registrazione."
+	},
+	"home": {
+		"title": "Home",
+		"description": "La tua preparazione all'esame da skipper: prossima lezione, obiettivo di oggi e preparazione per materia."
+	},
+	"account": {
+		"title": "Account",
+		"description": "Il tuo account, la categoria, la data dell'esame, la disconnessione e l'eliminazione."
+	},
+	"progress": {
+		"title": "Progressi",
+		"description": "Preparazione per materia, percentuale di risposte corrette e giorni di studio."
+	},
+	"learn": {
+		"title": "Lezioni per l'esame da skipper",
+		"description": "Brevi lezioni visive per l'esame da skipper A e B: segnalamento marittimo, fanali, prevenzione degli abbordi, meteorologia, radio VHF e altro."
+	},
+	"glossary": {
+		"title": "Glossario per l'esame croato di skipper",
+		"description": "Termini nautici per l'esame croato di voditelj brodice, spiegati in breve con il nome croato: parti della barca, segnali, luci, venti, nodi, motore, norme e radio VHF."
+	},
+	"breadcrumb": {
+		"learn": "Studio",
+		"glossary": "Glossario"
+	},
+	"area": {
+		"title": "{area}: lezioni per l'esame da skipper",
+		"fallbackTitle": "Lezioni",
+		"fallbackDescription": "Lezioni per l'esame da skipper."
+	},
+	"lesson": {
+		"title": "{lesson}: esame da skipper",
+		"fallbackTitle": "Lezione",
+		"fallbackDescription": "Una lezione per l'esame da skipper."
+	},
+	"exam": {
+		"title": "Simulazione d'esame",
+		"description": "Simulazione d'esame da skipper delle categorie A e B, con o senza limite di tempo, con risultato per materia."
+	},
+	"examRunner": {
+		"title": "Simulazione d'esame in corso",
+		"description": "Una simulazione d'esame da skipper."
+	},
+	"examResult": {
+		"title": "Risultato della simulazione d'esame",
+		"description": "Il risultato della simulazione d'esame per materia e la revisione dei tuoi errori."
+	},
+	"examHistory": {
+		"title": "Cronologia delle simulazioni d'esame",
+		"description": "Tutte le tue simulazioni d'esame con il risultato per materia."
+	},
+	"practice": {
+		"title": "Esercizi",
+		"description": "Domande per area, risposte sbagliate, aree deboli ed esame orale."
+	},
+	"practiceSet": {
+		"title": "Serie di domande",
+		"description": "Una serie di domande per l'esame da skipper."
+	},
+	"oral": {
+		"title": "Esame orale",
+		"description": "Schede con le domande dell'esame orale da skipper, per materia."
+	},
+	"oralDeck": {
+		"fallbackTitle": "Esame orale",
+		"description": "Schede per l'esame orale da skipper."
+	},
+	"offline": {
+		"title": "Nessuna connessione a internet",
+		"description": "La pagina che l'app mostra senza internet."
+	},
+	"privacy": {
+		"title": "Informativa sulla privacy",
+		"description": "Chi è il titolare dei tuoi dati, cosa salva Kormilo nel tuo browser e in un account, come conta le visite e segnala gli errori, e quali sono i tuoi diritti."
+	},
+	"terms": {
+		"title": "Condizioni d'uso",
+		"description": "Kormilo è un aiuto allo studio gratuito e non ufficiale: la stima della preparazione non è una garanzia, le fonti ufficiali hanno la precedenza e in mare decidi tu."
+	},
+	"visuals": {
+		"title": "Illustrazioni"
+	},
+	"samples": {
+		"title": "Domande d'esempio per l'esame da skipper",
+		"description": "Domande d'esempio da tutte le aree dell'esame da skipper, con risposta corretta e spiegazione.",
+		"breadcrumb": "Domande d'esempio"
+	},
+	"sampleArea": {
+		"title": "{area}: domande d'esempio per l'esame da skipper",
+		"description": "Domande d'esempio dell'area «{area}» con risposta corretta e spiegazione. Preparazione gratuita all'esame da skipper.",
+		"fallbackTitle": "Domande d'esempio",
+		"fallbackDescription": "Domande d'esempio per l'esame da skipper."
+	}
+}

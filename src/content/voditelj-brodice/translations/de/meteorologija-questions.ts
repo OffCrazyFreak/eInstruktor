@@ -226,7 +226,7 @@ const questions: IQuestion[] = [
 			},
 		],
 		explanation:
-			"Die Bora (bura) ist ein kalter, trockener Wind vom Land. Sie weht stoßweise, mit starken Böen, zwischen denen sie fast einschlafen kann, und wirbelt Gischt auf.",
+			"Die Bora (bura) ist ein kalter, trockener Wind vom Land. Sie weht stoßweise, mit starken Böen, zwischen denen sie fast zum Stillstand kommen kann, und wirbelt Gischt auf.",
 		difficulty: 1,
 		source: "original",
 	},

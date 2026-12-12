@@ -2,11 +2,7 @@ import type {
 	AnalyticsEventName,
 	IAnalyticsEvents,
 } from "@/lib/analytics/events";
-import { canTrack, type ViewerStatus } from "@/lib/analytics/gate";
-import { isProductionRuntime } from "@/lib/is-production-runtime";
-import { SITE_ORIGIN } from "@/lib/seo/site";
-
-const ANALYTICS_OPT_OUT_KEY = "kormilo:analytics-off";
+import { canTrackHere } from "@/lib/analytics/gate";
 
 type Sender = (name: string, props: object) => void;
 
@@ -15,90 +11,38 @@ interface IQueued {
 	props: object;
 }
 
-/** Events that fire while the session is still loading wait here, so a signed-in visitor is never measured. */
+/** PostHog loads after the page starts, so the few events fired before that wait here. */
 const MAX_QUEUED = 20;
 
-function createTracker(isAllowed: (viewer: ViewerStatus) => boolean) {
-	let sender: Sender | null = null;
-	let viewerStatus: ViewerStatus = "loading";
-	let queue: IQueued[] = [];
+let sender: Sender | null = null;
+let queue: IQueued[] = [];
 
-	function flush() {
-		const waiting = queue;
+/** Called once by the PostHog adapter when it is ready to send. */
+export function registerSender(next: Sender) {
+	sender = next;
 
-		queue = [];
-
-		if (!sender || !isAllowed(viewerStatus)) {
-			return;
-		}
-
-		for (const event of waiting) {
-			sender(event.name, event.props);
-		}
+	for (const event of queue) {
+		next(event.name, event.props);
 	}
 
-	return {
-		/** Called once by the vendor adapter when it is ready to send. */
-		registerSender(next: Sender | null) {
-			sender = next;
-			flush();
-		},
-
-		/** Called by the auth bridge; a signed-in viewer clears everything that waited. */
-		setViewerStatus(next: ViewerStatus) {
-			viewerStatus = next;
-
-			if (next === "signed-in") {
-				queue = [];
-			}
-
-			flush();
-		},
-
-		track<Name extends AnalyticsEventName>(
-			name: Name,
-			props: IAnalyticsEvents[Name],
-		) {
-			if (!sender) {
-				return;
-			}
-
-			if (viewerStatus === "loading") {
-				if (queue.length < MAX_QUEUED) {
-					queue.push({ name, props });
-				}
-
-				return;
-			}
-
-			if (isAllowed(viewerStatus)) {
-				sender(name, props);
-			}
-		},
-	};
+	queue = [];
 }
 
-function optedOut(): boolean {
-	try {
-		return window.localStorage.getItem(ANALYTICS_OPT_OUT_KEY) === "1";
-	} catch {
-		return false;
+export function track<Name extends AnalyticsEventName>(
+	name: Name,
+	props: IAnalyticsEvents[Name],
+) {
+	// An event from a visit that may not be counted must not wait in the queue for the switch to turn on.
+	if (!canTrackHere()) {
+		return;
+	}
+
+	if (sender) {
+		sender(name, props);
+		return;
+	}
+
+	if (queue.length < MAX_QUEUED) {
+		queue.push({ name, props });
 	}
 }
-
-const tracker = createTracker((viewerStatus) =>
-	canTrack({
-		isBrowser: typeof window !== "undefined",
-		isProduction: isProductionRuntime(),
-		host: typeof window === "undefined" ? "" : window.location.host,
-		siteHost: new URL(SITE_ORIGIN).host,
-		viewerStatus,
-		optedOut: typeof window === "undefined" ? false : optedOut(),
-		globalPrivacyControl:
-			typeof navigator !== "undefined" &&
-			(navigator as { globalPrivacyControl?: boolean }).globalPrivacyControl ===
-				true,
-	}),
-);
-
-export const { setViewerStatus, track } = tracker;

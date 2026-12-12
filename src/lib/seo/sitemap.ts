@@ -7,7 +7,14 @@ import {
 } from "@/lib/i18n/locales";
 import { absoluteUrl } from "@/lib/seo/site";
 
-const STATIC_PATHS = ["/", "/ucenje", "/pitanja", "/privatnost", "/uvjeti"];
+const STATIC_PATHS = [
+	"/",
+	"/ucenje",
+	"/ucenje/pojmovnik",
+	"/pitanja",
+	"/pravila-privatnosti",
+	"/uvjeti-koristenja",
+];
 
 interface ISitemapContent {
 	areas: Pick<IArea, "slug">[];

@@ -1,5 +1,6 @@
 {
 	"change": "Promijeni jezik",
+	"changeCurrent": "Promijeni jezik, trenutno {language}",
 	"hint": "Stranica se ponovno učita na odabranom jeziku.",
 	"title": "Jezik"
 }

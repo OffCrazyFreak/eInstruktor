@@ -20,8 +20,13 @@
 		"title": "Lessons for the boat skipper exam",
 		"description": "Short visual lessons for the boat skipper exam, A and B: navigation marks, lights, collision avoidance, weather, VHF radio and more."
 	},
+	"glossary": {
+		"title": "Glossary for the Croatian boat licence exam",
+		"description": "Nautical terms for the Croatian boat licence exam, briefly explained with their Croatian names: boat parts, marks, lights, winds, knots, engine, rules and VHF radio."
+	},
 	"breadcrumb": {
-		"learn": "Learn"
+		"learn": "Learn",
+		"glossary": "Glossary"
 	},
 	"area": {
 		"title": "{area}: lessons for the boat skipper exam",
@@ -70,12 +75,12 @@
 		"description": "The page the app shows when you are offline."
 	},
 	"privacy": {
-		"title": "Privacy",
-		"description": "What Kormilo saves in your browser, what it saves in the database with Google sign-in, and how to delete your account."
+		"title": "Privacy Policy",
+		"description": "Who is responsible for your data, what Kormilo saves in your browser and in an account, how it counts visits and reports errors, and what your rights are."
 	},
 	"terms": {
-		"title": "Terms of use",
-		"description": "Kormilo is a free study aid: the readiness estimate is no guarantee, and official sources always take precedence."
+		"title": "Terms of Use",
+		"description": "Kormilo is a free, unofficial study aid: the readiness estimate is no guarantee, official sources take precedence, and at sea you make the decisions."
 	},
 	"visuals": {
 		"title": "Visuals"

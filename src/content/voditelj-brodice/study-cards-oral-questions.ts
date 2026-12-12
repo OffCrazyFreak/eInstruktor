@@ -53,7 +53,7 @@ const studyCards: IStudyCard[] = [
 		level: "B",
 		prompt: "Što signalizira narančasta ili žuta plutača u moru?",
 		answer:
-			"Ispod nje je ronilac, a na površini vuče žuti ili narančasti balon od najmanje 30 cm. Pravila o ronjenju traže da ronilac rekreativac mjesto ronjenja označi plutačom narančaste ili crvene boje, najmanje 30 cm, ili ronilačkom zastavicom (narančasti pravokutnik s bijelom dijagonalom ili zastava A). Noću plutača ima bljeskalicu vidljivu najmanje 300 m.\nUspori i drži najmanje 50 m od oznake: ronilac je negdje ispod, a ne nužno točno ispod balona.",
+			"Ispod nje je ronilac, a na površini vuče žutu ili narančastu plutaču od najmanje 30 cm (NN 72/21, čl. 51.). Mjesto ronjenja ronilac rekreativac označava plutačom narančaste ili crvene boje, najmanje 30 cm, ili ronilačkom zastavicom (narančasti pravokutnik s bijelom dijagonalom ili zastava A; NN 47/99, čl. 4.). Noću plutača ima bljeskalicu vidljivu najmanje 300 m.\nUspori i drži najmanje 50 m od oznake: ronilac je negdje ispod, a ne nužno točno ispod plutače.",
 		ref: "Usmeni 5",
 		source: "qa-doc-question",
 	},

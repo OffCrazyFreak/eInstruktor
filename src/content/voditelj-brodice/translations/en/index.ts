@@ -4,6 +4,7 @@ import cardsPractical from "@/content/voditelj-brodice/translations/en/cards-pra
 import cardsQa from "@/content/voditelj-brodice/translations/en/cards-qa";
 import cardsRadio from "@/content/voditelj-brodice/translations/en/cards-radio";
 import cardsTopics from "@/content/voditelj-brodice/translations/en/cards-topics";
+import glossary from "@/content/voditelj-brodice/translations/en/glossary";
 import introLesson from "@/content/voditelj-brodice/translations/en/intro-lesson";
 import izbjegavanjeSudaraLessons from "@/content/voditelj-brodice/translations/en/izbjegavanje-sudara-lessons";
 import izbjegavanjeSudaraQuestions from "@/content/voditelj-brodice/translations/en/izbjegavanje-sudara-questions";
@@ -31,6 +32,7 @@ import type { ICourseTranslation } from "@/content/voditelj-brodice/translations
 const translation: ICourseTranslation = {
 	...areas,
 	...meta,
+	glossary,
 	lessons: [
 		introLesson,
 		...karteNavigacijaLessons,

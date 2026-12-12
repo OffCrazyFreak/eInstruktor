@@ -9,6 +9,7 @@ import {
 } from "@/components/ui/dropdown-menu";
 import { SidebarMenuButton, SidebarMenuItem } from "@/components/ui/sidebar";
 import { Skeleton } from "@/components/ui/skeleton";
+import { NO_CAPTURE_CLASS } from "@/lib/analytics/posthog-config";
 import signInWithGoogle from "@/lib/auth/sign-in-with-google";
 import useAuthStatus from "@/lib/auth/use-auth-status";
 
@@ -27,7 +28,7 @@ export default function SidebarAccount() {
 			<SidebarMenuItem>
 				{viewer.hint ? (
 					<div
-						className="flex h-12 items-center gap-2 px-2 group-data-[collapsible=icon]:justify-center group-data-[collapsible=icon]:p-0"
+						className={`flex h-12 items-center gap-2 px-2 group-data-[collapsible=icon]:justify-center group-data-[collapsible=icon]:p-0 ${NO_CAPTURE_CLASS}`}
 						aria-hidden="true"
 					>
 						<span className={AVATAR}>
@@ -80,7 +81,12 @@ export default function SidebarAccount() {
 				<DropdownMenuTrigger asChild>
 					<SidebarMenuButton
 						size="lg"
-						tooltip={t("accountMenu.triggerLabel", { name: user.name })}
+						className={NO_CAPTURE_CLASS}
+						// The tooltip is drawn outside the button, so it needs the no-capture class of its own.
+						tooltip={{
+							children: t("accountMenu.triggerLabel", { name: user.name }),
+							className: NO_CAPTURE_CLASS,
+						}}
 						aria-label={t("accountMenu.triggerLabel", { name: user.name })}
 					>
 						<span className={AVATAR}>
@@ -96,7 +102,7 @@ export default function SidebarAccount() {
 					</SidebarMenuButton>
 				</DropdownMenuTrigger>
 
-				<AccountMenuContent user={user} side="right" />
+				<AccountMenuContent user={user} side="right" withLanguages />
 			</DropdownMenu>
 		</SidebarMenuItem>
 	);

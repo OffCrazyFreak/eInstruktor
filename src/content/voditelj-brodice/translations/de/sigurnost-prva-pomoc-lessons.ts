@@ -602,7 +602,7 @@ const lessons: ILesson[] = [
 				type: "text",
 				level: "B",
 				markdown:
-					"**Hitze:** Bei Sonnenstich und Hitzschlag bring die Person in den Schatten, kühle sie mit nassen Handtüchern oder Meerwasser auf der Haut und gib ihr zu trinken, wenn sie bei Bewusstsein ist. Verwirrtheit oder Bewusstlosigkeit bedeuten: sofort Hilfe rufen.\n\n**Verbrennungen:** Kühle sie lange mit lauwarmem bis kaltem Wasser, nicht mit Eis, und decke sie mit sauberer Gaze ab. **Batteriesäure** auf der Haut oder im Auge: mit viel Wasser spülen.",
+					"**Hitze:** Bei Sonnenstich und Hitzschlag ruf sofort 112 (auf See auch 195). Bring die Person in den Schatten und kühle sie mit nassen Handtüchern oder Meerwasser auf der Haut, bis Hilfe kommt.\n\n**Verbrennungen:** Kühle sie lange mit lauwarmem bis kaltem Wasser, nicht mit Eis, und decke sie mit sauberer Gaze ab. **Batteriesäure** auf der Haut oder im Auge: mit viel Wasser spülen.",
 			},
 			{
 				type: "warning",
@@ -630,7 +630,7 @@ const lessons: ILesson[] = [
 			"Ertrinken: zuerst 5 Beatmungen.",
 			"Atmet, aber bewusstlos: stabile Seitenlage.",
 			"Unterkühlung: Nasses ausziehen, einwickeln, kein Alkohol.",
-			"Hitzschlag: Schatten, Kühlen, Flüssigkeit.",
+			"Hitzschlag: sofort 112, Schatten, Kühlen.",
 		],
 		source: "original",
 	},

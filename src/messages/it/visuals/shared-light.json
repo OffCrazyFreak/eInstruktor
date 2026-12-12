@@ -1,0 +1,41 @@
+{
+	"rhythmLabel": "Caratteristica della luce {code}",
+	"rhythms": {
+		"fixed": "luce fissa (F): sempre accesa, senza interruzioni",
+		"flash": "luce lampeggiante (Fl, HHI Bl): luce più breve del buio",
+		"long-flash": "lampo lungo (LFl, HHI DBl): lampo di almeno 2 s",
+		"occulting": "luce intermittente (Oc, HHI Pk): luce più lunga del buio",
+		"isophase": "luce isofase (Iso, HHI Izo): luce e buio durano uguale",
+		"quick": "luce scintillante (Q, HHI K): da 50 a 79 al minuto",
+		"very-quick": "luce scintillante rapida (VQ, HHI VK): da 80 a 159 al minuto",
+		"ultra-quick": "luce scintillante ultrarapida (UQ, HHI UK): 160 e più al minuto",
+		"morse": "lettera Morse (Mo)",
+		"alternating": "alternata in più colori (Al)"
+	},
+	"colors": {
+		"white": "bianco",
+		"red": "rosso",
+		"green": "verde",
+		"yellow": "giallo",
+		"blue": "blu"
+	},
+	"parts": {
+		"colorPair": "{first} e {second}",
+		"color": "colore: {colors}",
+		"alternatingColor": "colori alternati: {colors}",
+		"groupPair": "{first}, poi {second}",
+		"groups": "gruppi di {groups} lampi",
+		"singleGroup": "{count} in un gruppo",
+		"morseLetter": "lettera {letter}",
+		"plusLongFlash": "poi un lampo lungo",
+		"invalidMorse": "Un segno Morse si scrive con una o due lettere o cifre, per esempio Mo(A).",
+		"invalidGroups": "Un gruppo ha al massimo {flashes, plural, one {# lampo} other {# lampi}} e una luce al massimo {groups, plural, one {# gruppo} other {# gruppi}}, per esempio Fl(2+1).",
+		"period": "periodo: l'intero ciclo dura {value} s, poi si ripete",
+		"height": "altezza: la luce è a {value} m sul mare",
+		"rangePair": "da {first} a {second}",
+		"range": "portata: {miles} M (M è il miglio nautico)",
+		"rangeForColor": "{miles} M per il {color}",
+		"rangeByColor": "portata: {ranges} (M è il miglio nautico)",
+		"unknown": "questa parte non la riconosciamo, controlla come l'hai scritta"
+	}
+}

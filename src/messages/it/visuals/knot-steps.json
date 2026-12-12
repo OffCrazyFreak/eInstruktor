@@ -1,0 +1,48 @@
+{
+	"back": "Indietro",
+	"next": "Passo successivo",
+	"stepCount": "Passo {step} di {total}",
+	"hiddenDrawingLabel": "Nodo, passo {step} di {total}",
+	"drawingLabel": "{name}, passo {step} di {total}: {caption}",
+	"names": {
+		"pasnjak": "Gassa d'amante (pašnjak)",
+		"muski": "Nodo piano (muški uzao)",
+		"zastavni": "Nodo bandiera (zastavni uzao)",
+		"vrzni": "Nodo parlato (vrzni uzao)",
+		"sidreni": "Nodo di ancorotto (sidreni uzao)",
+		"osmica": "Nodo Savoia (osmica)"
+	},
+	"uses": {
+		"pasnjak": "Un occhio fisso all'estremità di una cima, che non stringe; per ormeggiare a una bitta o per soccorrere una persona.",
+		"muski": "Unisce due cime dello stesso spessore.",
+		"zastavni": "Unisce due cime di spessore diverso, o una cima con l'occhio di una bandiera.",
+		"vrzni": "Ormeggio rapido a un palo, a una ringhiera o a una bitta; per appendere i parabordi.",
+		"sidreni": "Fissa una cima all'anello dell'ancora.",
+		"osmica": "Un ingrossamento all'estremità, perché la cima non scivoli via da un bozzello o da un foro."
+	},
+	"mnemonics": {
+		"pasnjak": "Il coniglio esce dalla tana, gira intorno all'albero e rientra nella tana.",
+		"muski": "Sinistro sopra destro, poi destro sopra sinistro."
+	},
+	"captions": {
+		"pasnjakLoop": "Sul dormiente fai un piccolo occhio (la buca), con la parte verso il corrente sopra il dormiente.",
+		"pasnjakThrough": "Passa il corrente nella buca, dal basso verso l'alto.",
+		"pasnjakBehind": "Passa il corrente dietro al dormiente.",
+		"pasnjakBack": "Fai rientrare il corrente nella stessa buca, verso il basso, accanto alla parte da cui è uscito, e stringi.",
+		"muskiFirstHitch": "Metti il capo sinistro sopra il destro, avvolgilo intorno e tiralo fuori verso l'alto. È il primo mezzo collo.",
+		"muskiSecondHitch": "Ora metti il capo destro sopra il sinistro e avvolgilo di nuovo. Ottieni due asole che si tengono l'una all'altra.",
+		"muskiTighten": "Stringi. Il corrente e il dormiente di ogni cima escono insieme, dallo stesso lato. Se non è così, è venuto fuori un nodo dell'asino, che cede.",
+		"zastavniBight": "Sulla cima più grossa fai un seno a forma di U.",
+		"zastavniAround": "Passa la cima più sottile nel seno e poi dietro a entrambi i rami del seno.",
+		"zastavniTighten": "Passa il corrente sopra entrambi i rami e sotto se stesso, e stringi. I due capi corti restano dallo stesso lato.",
+		"vrzniFirstTurn": "Getta la cima sopra il palo e fai un giro.",
+		"vrzniSecondTurn": "Porta il corrente in diagonale sopra il primo giro e fai un altro giro intorno al palo, un po' più in là.",
+		"vrzniTighten": "Passa il corrente sotto il giro diagonale e stringi. I capi escono da lati opposti. Per un ormeggio più lungo aggiungi un altro mezzo collo.",
+		"sidreniTurns": "Passa il corrente due volte nell'anello dell'ancora, così da avere due giri intorno all'anello. Lascia il secondo giro un po' lento.",
+		"sidreniFirstHitch": "Porta il corrente sopra il dormiente e passalo sotto entrambi i giri. È il primo mezzo collo.",
+		"sidreniSecondHitch": "Fai fare al corrente un altro giro intorno al dormiente e passalo nell'asola: secondo mezzo collo. Stringi e fissa il corrente al dormiente.",
+		"osmicaLoop": "All'estremità della cima fai un'asola: porta il corrente sopra il dormiente.",
+		"osmicaUnder": "Passa il corrente sotto il dormiente e riportalo in alto.",
+		"osmicaThrough": "Passa il corrente nell'asola dall'alto e stringi. Il nodo ha la forma del numero 8."
+	}
+}

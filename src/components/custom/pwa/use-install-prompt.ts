@@ -1,4 +1,5 @@
 import { useSyncExternalStore } from "react";
+import { track } from "@/lib/analytics/track";
 
 interface IBeforeInstallPromptEvent extends Event {
 	prompt: () => Promise<void>;
@@ -141,6 +142,7 @@ function init() {
 	});
 
 	window.addEventListener("appinstalled", () => {
+		track("app_installed", {});
 		clearPrompt();
 		setState({ isStandalone: true });
 	});
@@ -185,7 +187,9 @@ async function promptInstall() {
 		await deferredPrompt.prompt();
 
 		// prompt() works once, so a dismissal spends it too; clearing here avoids a dead click.
-		await deferredPrompt.userChoice;
+		const { outcome } = await deferredPrompt.userChoice;
+
+		track("install_prompt_answered", { outcome });
 	} catch {
 		// An already-spent or invalid event rejects; same outcome either way.
 	} finally {

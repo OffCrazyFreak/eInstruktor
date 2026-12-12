@@ -4,6 +4,7 @@ import { tanstackStartCookies } from "better-auth/tanstack-start";
 import { getDb } from "@/db";
 import * as schema from "@/db/schema";
 import type { AppDatabase } from "@/db/types";
+import { trackServerEvent } from "@/lib/analytics/server-events.server";
 import { getSignInSettings } from "@/lib/auth/sign-in-settings";
 import type { ServerEnv } from "@/lib/server-env";
 
@@ -25,8 +26,18 @@ function createAuth(env: ServerEnv, db: AppDatabase) {
 						},
 					}
 				: {},
+		// The server sits far from the database, so each query costs a long round trip: the sign-in state rides in an encrypted cookie, and Google's tokens, which the app never uses, are not rewritten on every sign-in.
+		account: { storeStateStrategy: "cookie", updateAccountOnSignIn: false },
 		// A signed copy of the session in a cookie, so the page's "who is signed in" call skips the database; a session revoked elsewhere stays valid here for at most five minutes.
 		session: { cookieCache: { enabled: true, maxAge: 5 * 60 } },
+		databaseHooks: {
+			user: {
+				create: { after: () => trackServerEvent("account_created", {}) },
+			},
+			session: {
+				create: { after: () => trackServerEvent("signed_in", {}) },
+			},
+		},
 		// These routes trust the cached cookie and renew it, so a revoked session could keep writing through them; the app only signs in, signs out and reads the session.
 		disabledPaths: [
 			"/update-user",

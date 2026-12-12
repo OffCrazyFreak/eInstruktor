@@ -1,0 +1,28 @@
+{
+	"hiddenDrawingLabel": "Barca di lato e dall'alto con frecce per le misure",
+	"drawingLabel": "Barca di lato e dall'alto: lunghezza, larghezza, altezza e pescaggio",
+	"dimensionGroup": "Misura della barca",
+	"dimensions": {
+		"duljina": {
+			"name": "Lunghezza",
+			"meaning": "Dal punto più a prua al punto più a poppa dello scafo, esclusi timone, bompresso e piattaforme di poppa."
+		},
+		"sirina": {
+			"name": "Larghezza",
+			"meaning": "La distanza massima tra i fianchi."
+		},
+		"visina": {
+			"name": "Altezza",
+			"meaning": "Dalla chiglia al ponte o al bordo del fianco."
+		},
+		"gaz": {
+			"name": "Pescaggio",
+			"meaning": "Dalla chiglia alla linea d'acqua (gaz), cioè quanto la barca è immersa."
+		}
+	},
+	"overviewTitle": "Le quattro misure della barca",
+	"overviewHint": "Tocca una misura per vedere cosa misura esattamente.",
+	"drawingNote": "Il disegno è schematico, per vedere dove si prende ogni misura.",
+	"waterline": "linea d'acqua",
+	"keel": "chiglia"
+}

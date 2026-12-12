@@ -27,7 +27,7 @@ const PLAIN_WORDS = /^[\p{L}.,;:!?()'"„“”–-]+$/u;
 // Names, symbols and HTML tokens that are the same in every language.
 const NAMES = new Set([
 	"Kormilo",
-	"ormilo",
+	"rmilo",
 	"Jakov",
 	"Jakovac",
 	"LinkedIn",

@@ -1,6 +1,7 @@
 import { Cloud } from "lucide-react";
 import { useTranslations } from "use-intl";
 import GoogleSignInButton from "@/components/custom/auth/google-sign-in-button";
+import SignInConsent from "@/components/custom/auth/sign-in-consent";
 import SheetScrollBody from "@/components/custom/scroll-fade/sheet-scroll-body";
 import { Button } from "@/components/ui/button";
 import {
@@ -45,6 +46,7 @@ export default function LoginSheet({
 					</SheetDescription>
 
 					<GoogleSignInButton className="mt-4 w-full" />
+					<SignInConsent className="mt-2 text-center" />
 
 					<SheetClose asChild>
 						<Button

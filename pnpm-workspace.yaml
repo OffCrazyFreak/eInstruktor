@@ -13,3 +13,5 @@ allowBuilds:
   # ne koristimo (Turso/libSQL umjesto njih) - eksplicitno bez build skripti:
   better-sqlite3: false
   '@prisma/client': false
+  # posthog-js ga povlači; njegova skripta samo ispisuje poruku o donacijama:
+  core-js: false

@@ -1,0 +1,29 @@
+{
+	"stepCount": "PASSO {step} DI {total}",
+	"back": "Indietro",
+	"next": "Avanti",
+	"repeat": "Ripeti",
+	"scaleNote": "La distanza la misuri sempre sulla scala delle latitudini, sul bordo sinistro o destro, mai su quella delle longitudini: un primo di longitudine è più corto di un miglio nautico.",
+	"steps": {
+		"0": {
+			"title": "Due punti sulla carta",
+			"text": "Vuoi sapere quanto dista il punto A dal punto B. La distanza si misura con il compasso, non con il righello."
+		},
+		"1": {
+			"title": "Apri il compasso",
+			"text": "Metti una punta su A e l'altra su B. Da ora non cambiare più l'apertura."
+		},
+		"2": {
+			"title": "Riportalo sulla scala delle latitudini",
+			"text": "Solleva il compasso senza cambiare l'apertura e riportalo sulla scala delle latitudini al bordo sinistro della carta, più o meno all'altezza della rotta."
+		},
+		"3": {
+			"title": "Leggi le miglia",
+			"text": "L'apertura delle punte sulla scala delle latitudini è di 10 primi. Un primo di latitudine è un miglio nautico, quindi da A a B ci sono 10 NM."
+		}
+	},
+	"figure": {
+		"label": "Carta con scala delle latitudini e delle longitudini e compasso che riporta la distanza dalla rotta sulla scala delle latitudini",
+		"reading": "10 primi = 10 NM"
+	}
+}

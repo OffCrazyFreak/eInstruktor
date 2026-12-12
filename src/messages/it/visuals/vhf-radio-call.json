@@ -1,0 +1,242 @@
+{
+	"restart": "Da capo",
+	"order": {
+		"shuffledTitle": "{name}: parti della chiamata, mescolate",
+		"prompt": "Mettile nell'ordine giusto: {name}.",
+		"wrong": "{count, plural, =0 {Questo viene dopo. Cosa si dice subito dopo il passaggio iniziale?} other {Questo viene dopo. Cosa si dice subito dopo il passaggio #?}}",
+		"done": "Esatto. Così suona la chiamata completa:",
+		"repeat": "Ripeti"
+	},
+	"script": {
+		"yourDetails": "I tuoi dati",
+		"nextStep": "Passaggio successivo",
+		"finished": "La chiamata è finita."
+	},
+	"fields": {
+		"vessel": "Nome della barca",
+		"callSign": "Indicativo",
+		"position": "Posizione",
+		"problem": "Cosa succede",
+		"help": "Aiuto di cui hai bisogno",
+		"people": "Numero di persone"
+	},
+	"routineFields": {
+		"position": "Marina",
+		"problem": "Quando arrivi e che barca è",
+		"help": "Di cosa hai bisogno"
+	},
+	"defaultVessel": "Galeb",
+	"calls": {
+		"mayday": {
+			"name": "MAYDAY",
+			"when": "Soccorso: persone o unità in pericolo grave e imminente di vita. Canale 16, piena potenza.",
+			"defaults": {
+				"position": "43 gradi 20 minuti nord, 016 gradi 18 minuti est, a sud di Šolta (Solta)",
+				"problem": "Incendio nel vano motore, non riusciamo a spegnerlo",
+				"help": "Serve aiuto urgente, ci prepariamo ad abbandonare la barca",
+				"people": "quattro persone, tutte con il giubbotto di salvataggio"
+			}
+		},
+		"pan-pan": {
+			"name": "PAN PAN",
+			"when": "Urgenza: problema serio, ma nessun pericolo immediato per la vita. Canale 16, poi canale di lavoro.",
+			"defaults": {
+				"position": "mezzo miglio a est di rt Ploča",
+				"problem": "Guasto al motore, siamo all'ancora, nessun pericolo immediato",
+				"help": "Ci serve un rimorchio fino a Rogoznica",
+				"people": "tre persone"
+			}
+		},
+		"securite": {
+			"name": "SECURITE",
+			"when": "Sicurezza: avviso agli altri. Annuncio sul canale 16, messaggio sul canale di lavoro.",
+			"defaults": {
+				"position": "43 gradi 25 minuti nord, 016 gradi 20 minuti est, al centro dello Splitski kanal (Canale di Spalato)",
+				"problem": "Alle 10:15 avvistato un tronco galleggiante lungo circa 5 metri"
+			}
+		},
+		"routine": {
+			"name": "Chiamata di routine",
+			"when": "Chiamata alla marina sul canale 17, a bassa potenza. OVER passa la parola, OUT chiude la conversazione.",
+			"defaults": {
+				"position": "Marina Kaštela",
+				"problem": "Arriviamo tra circa 20 minuti, la barca è lunga 8 metri",
+				"help": "ci serve un posto barca per una notte"
+			}
+		}
+	},
+	"steps": {
+		"maydaySignal": {
+			"title": "Segnale di soccorso tre volte",
+			"line": "MAYDAY, MAYDAY, MAYDAY."
+		},
+		"maydayCaller": {
+			"title": "Chi chiama",
+			"line": "THIS IS barca {vessel}, {vessel}, {vessel}, indicativo di chiamata {spelledCallSign}."
+		},
+		"maydayRepeat": {
+			"title": "MAYDAY e il nome ancora una volta",
+			"line": "MAYDAY, barca {vessel}, indicativo di chiamata {callSign}."
+		},
+		"maydayPosition": {
+			"title": "Posizione",
+			"line": "Posizione: {position}."
+		},
+		"maydayDanger": {
+			"title": "Tipo di pericolo",
+			"line": "{problem}."
+		},
+		"maydayHelp": {
+			"title": "Aiuto di cui hai bisogno",
+			"line": "{help}."
+		},
+		"maydayPeople": {
+			"title": "Numero di persone e altro",
+			"line": "A bordo ci sono {people}."
+		},
+		"maydayEnd": {
+			"title": "Fine",
+			"line": "OVER."
+		},
+		"panSignal": {
+			"title": "Segnale di urgenza tre volte",
+			"line": "PAN PAN, PAN PAN, PAN PAN."
+		},
+		"panAddressee": {
+			"title": "A chi",
+			"line": "ALL STATIONS, ALL STATIONS, ALL STATIONS."
+		},
+		"panCaller": {
+			"title": "Chi chiama",
+			"line": "THIS IS barca {vessel}, {vessel}, {vessel}, indicativo di chiamata {callSign}."
+		},
+		"panPosition": {
+			"title": "Posizione",
+			"line": "Posizione: {position}."
+		},
+		"panProblem": {
+			"title": "Problema",
+			"line": "{problem}."
+		},
+		"panHelp": {
+			"title": "Aiuto di cui hai bisogno",
+			"line": "{help}."
+		},
+		"panPeople": {
+			"title": "Numero di persone",
+			"line": "A bordo ci sono {people}."
+		},
+		"panEnd": {
+			"title": "Fine",
+			"line": "OVER."
+		},
+		"securiteSignal": {
+			"title": "Segnale di sicurezza tre volte",
+			"line": "SECURITE, SECURITE, SECURITE."
+		},
+		"securiteAddressee": {
+			"title": "A chi",
+			"line": "ALL STATIONS, ALL STATIONS, ALL STATIONS."
+		},
+		"securiteCaller": {
+			"title": "Chi chiama",
+			"line": "THIS IS barca {vessel}, {vessel}, {vessel}."
+		},
+		"securiteListen": {
+			"title": "Dove ascoltare",
+			"line": "Ascoltare l'avviso di navigazione sul canale 72. OUT."
+		},
+		"securiteWorking": {
+			"title": "Sul canale di lavoro",
+			"line": "SECURITE, SECURITE, SECURITE. ALL STATIONS, THIS IS barca {vessel}."
+		},
+		"securiteWarning": {
+			"title": "Avviso",
+			"line": "{problem}, in posizione {position}. Pericolo per la navigazione."
+		},
+		"securiteEnd": {
+			"title": "Fine",
+			"line": "OUT."
+		},
+		"routineCall": {
+			"title": "Chiama la marina",
+			"line": "{position}, {position}, THIS IS barca {vessel}, {vessel}. OVER."
+		},
+		"routineAnswer": {
+			"title": "La marina si fa sentire",
+			"line": "{vessel}, THIS IS {position}. OVER."
+		},
+		"routineRequest": {
+			"title": "Di' cosa ti serve",
+			"line": "{problem}, {help}. OVER."
+		},
+		"routineReply": {
+			"title": "La marina risponde",
+			"line": "{vessel}, ricevuto. Ormeggio al molo B, una persona del porto ti aspetta all'ingresso. OVER."
+		},
+		"routineConfirm": {
+			"title": "Conferma e chiudi",
+			"line": "Ricevuto, molo B. Grazie, OUT."
+		}
+	},
+	"tour": {
+		"position": "Comando {current} di {total}",
+		"squelchWarning": "Lo squelch è quasi al massimo: le chiamate di soccorso deboli non si sentono più.",
+		"previous": "Precedente",
+		"next": "Comando successivo"
+	},
+	"radio": {
+		"channelPrefix": "Canale ",
+		"off": "Apparato spento",
+		"volumeKey": "VOL",
+		"channelUp": "Canale su",
+		"channelDown": "Canale giù",
+		"dualWatch": "Dual watch",
+		"dimmer": "Dimmer",
+		"distressLabel": "DISTRESS, chiamata di soccorso digitale",
+		"distressKey": "DISTRESS",
+		"dualWatchKey": "DW",
+		"transmitIndicator": "TX",
+		"squelchShort": "SQL",
+		"squelch": "Squelch",
+		"talkKey": "Tasto di trasmissione, tienilo premuto mentre parli"
+	},
+	"controls": {
+		"volume": {
+			"name": "Volume",
+			"what": "Accende e spegne l'apparato e regola il volume. Dopo l'accensione l'apparato è sul canale 16."
+		},
+		"squelch": {
+			"name": "Squelch",
+			"what": "Elimina il fruscio. Giralo solo finché il fruscio sparisce, mai a fondo, perché altrimenti non senti le chiamate di soccorso deboli."
+		},
+		"channel": {
+			"name": "Canale",
+			"what": "Scegli il canale. Sul 16 chiami soltanto, la conversazione prosegue su un canale di lavoro."
+		},
+		"sixteen": {
+			"name": "Tasto 16",
+			"what": "Passaggio rapido al canale 16, il canale di soccorso, sicurezza e chiamata."
+		},
+		"power": {
+			"name": "1/25 W",
+			"what": "Bassa potenza per le distanze brevi (marina, barca vicina), alta per le distanze maggiori e per soccorso, urgenza e sicurezza."
+		},
+		"dual-watch": {
+			"name": "Dual watch",
+			"what": "Ascolti il canale 16 e un altro canale nello stesso tempo."
+		},
+		"dimmer": {
+			"name": "Dimmer",
+			"what": "Luminosità del display, per non abbagliarti di notte."
+		},
+		"ptt": {
+			"name": "Tasto sul microfono (PTT)",
+			"what": "Premuto: parli e sul display si accende TX. Rilasciato: ascolti. Su un canale non parlano due persone nello stesso momento."
+		},
+		"distress": {
+			"name": "DISTRESS",
+			"what": "Il tasto rosso sotto lo sportellino invia una chiamata di soccorso digitale (DSC) sul canale 70 con il tuo numero MMSI. Tienilo premuto per qualche secondo, solo in caso di vero pericolo."
+		}
+	}
+}

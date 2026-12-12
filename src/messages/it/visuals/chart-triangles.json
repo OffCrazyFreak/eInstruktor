@@ -1,0 +1,39 @@
+{
+	"roseTrue": "vero",
+	"figure": {
+		"hiddenLabel": "Carta con rosa e linea di rotta da {from} a {to}",
+		"label": "Carta con rosa, linea di rotta da {from} a {to} e due squadrette. Passaggio {number}: {title}"
+	},
+	"stepper": {
+		"progress": "PASSAGGIO {number} DI {total}",
+		"slider": "Fai scorrere la prima squadretta verso la rosa",
+		"throughCentre": "per il centro",
+		"back": "Indietro",
+		"next": "Avanti",
+		"repeat": "Ripeti",
+		"note": "La rosa sulla carta ha due cerchi: quello esterno è vero, quello interno magnetico. La prora vera (Pv; pravi kurs, Kp) si legge sul cerchio esterno."
+	},
+	"steps": {
+		"join": {
+			"title": "Unisci i due punti",
+			"text": "Traccia la linea di rotta dal punto di partenza {from} al punto di arrivo {to}. La freccia indica dove navighi."
+		},
+		"first": {
+			"title": "La prima squadretta sulla linea",
+			"text": "Con una squadretta copri la linea di rotta: il suo lato più lungo sta esattamente sulla linea."
+		},
+		"second": {
+			"title": "La seconda squadretta accanto alla prima",
+			"text": "Appoggia la seconda squadretta a un cateto della prima e tienila ferma. Ci farai scorrere sopra la prima."
+		},
+		"slide": {
+			"title": "Scorri senza ruotare",
+			"text": "Fai scorrere la prima squadretta lungo la seconda, senza ruotarla e senza staccarla, finché il lato più lungo passa per il centro della rosa più vicina. Resta parallelo alla linea di rotta."
+		},
+		"read": {
+			"title": "Leggi l'angolo sul bordo della rosa",
+			"forward": "Immagina la prua al centro della rosa, rivolta dove navighi, cioè verso {to}. Da quella parte il lato più lungo taglia il cerchio esterno a {reading}. Il lato opposto, {opposite}, sarebbe un errore di 180°.",
+			"reverse": "Tornando da B ad A navighi sulla rotta inversa: {sum}. La prua al centro della rosa guarda verso A, quindi leggi {reading} e non {opposite}."
+		}
+	}
+}

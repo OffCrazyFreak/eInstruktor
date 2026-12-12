@@ -1,0 +1,22 @@
+{
+	"chipLabel": "Canale {channel}",
+	"info": {
+		"distress": "Canale 16 (156,8 MHz): soccorso, sicurezza e chiamata. È simplex, quindi si parla a turno.",
+		"dsc": "Canale 70: solo per la chiamata digitale (DSC). Non è per la voce.",
+		"duplex": "Canale {channel}: duplex. Due frequenze, quindi parli come al telefono. Serve per il collegamento con una stazione radio costiera.",
+		"simplex": "Canale {channel}: simplex. Trasmissione e ricezione sono sulla stessa frequenza, si parla a turno. Il collegamento tra unità è sempre simplex.",
+		"withVariant": "{info} Dal 2019 c'è anche la variante simplex {variant} per la voce."
+	},
+	"legend": {
+		"duplex": "Duplex",
+		"simplex": "Simplex",
+		"distress": "16: soccorso, sicurezza, chiamata",
+		"dsc": "70: solo DSC"
+	},
+	"strip": {
+		"lower": "Canali da 1 a 28",
+		"gap": "Mancano i canali da 29 a 59",
+		"upper": "Canali da 60 a 88"
+	},
+	"footnote": "I canali 27 e 28 hanno dal 2019 anche le varianti simplex 1027 e 1028 per la voce."
+}

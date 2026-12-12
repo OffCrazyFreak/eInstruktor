@@ -1,0 +1,12 @@
+{
+	"title": "Suchen",
+	"shortcut": "Strg K",
+	"description": "Durchsuche die Lektionen und Begriffe.",
+	"placeholder": "Lektion oder Begriff",
+	"hint": "Gib ein Wort ein, zum Beispiel Anker, Bora oder Kardinalzeichen.",
+	"empty": "Keine Ergebnisse für „{query}“. Versuch es mit einem kürzeren oder anderen Wort.",
+	"count": "{count, plural, one {# Ergebnis} other {# Ergebnisse}}",
+	"terms": "Begriffe",
+	"lessons": "Lektionen",
+	"allTerms": "Alle Begriffe im Glossar"
+}

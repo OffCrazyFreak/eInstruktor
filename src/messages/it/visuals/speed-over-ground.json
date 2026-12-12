@@ -1,0 +1,25 @@
+{
+	"knots": "{value} kn",
+	"currentFrom": "La corrente arriva",
+	"sides": {
+		"pramac": "Da prua",
+		"krma": "Da poppa",
+		"bok": "Da dritta"
+	},
+	"logSlider": "Log (solcometro), nell'acqua",
+	"currentSlider": "Corrente",
+	"logNote": "Il log non vede la corrente, il GPS sì. Per l'ora di arrivo conta con la velocità sul fondo.",
+	"summary": {
+		"pramac": "La corrente da prua toglie: {log} - {current} = {ground} sul fondo.",
+		"krma": "La corrente da poppa aggiunge: {log} + {current} = {ground} sul fondo.",
+		"bok": "La corrente laterale ti sposta di lato: la prua guarda avanti, ma la barca va in diagonale."
+	},
+	"figure": {
+		"hiddenLabel": "Barca vista dall'alto, prua in alto. Log nell'acqua {log}, corrente {side, select, pramac {da prua} krma {da poppa} other {da dritta}} {current}.",
+		"driftLabel": "Barca vista dall'alto, prua in alto. Log nell'acqua {log}, corrente {side, select, pramac {da prua} krma {da poppa} other {da dritta}} {current}, la corrente sposta la barca di lato.",
+		"groundLabel": "Barca vista dall'alto, prua in alto. Log nell'acqua {log}, corrente {side, select, pramac {da prua} krma {da poppa} other {da dritta}} {current}, GPS sul fondo {ground}.",
+		"log": "Log, nell'acqua",
+		"current": "Corrente",
+		"ground": "GPS, sul fondo"
+	}
+}

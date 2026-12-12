@@ -54,7 +54,7 @@ const studyCards: IStudyCard[] = [
 		level: "B",
 		prompt: "What does an orange or yellow buoy in the sea signal?",
 		answer:
-			"There is a diver below it, towing a yellow or orange marker buoy of at least 30 cm on the surface. The diving rules require a recreational diver to mark the dive site with an orange or red buoy of at least 30 cm, or with a diver's flag (an orange rectangle with a white diagonal, or flag A). At night the buoy has a flashing light visible from at least 300 m.\nSlow down and keep at least 50 m from the marker: the diver is somewhere below, not necessarily right under the buoy.",
+			"There is a diver below it, towing a yellow or orange buoy of at least 30 cm on the surface (NN 72/21, Art. 51). A recreational diver marks the dive site with an orange or red buoy of at least 30 cm, or with a diver's flag (an orange rectangle with a white diagonal, or flag A; NN 47/99, Art. 4). At night the buoy has a flashing light visible from at least 300 m.\nSlow down and keep at least 50 m from the marker: the diver is somewhere below, not necessarily right under the buoy.",
 		ref: "Oral 5",
 		source: "qa-doc-question",
 	},
@@ -87,7 +87,7 @@ const studyCards: IStudyCard[] = [
 		prompt:
 			"Which type of seabed is the best for anchoring, and which anchor do you use?",
 		answer:
-			"Mud and sand are the best seabed, because the anchor digs in well (sand holds well only in calm weather). Gravel holds less well, good only in calm weather. Rock is the worst: the anchor does not hold or it gets stuck. You see the type of seabed on the chart from the letters M, P, Š, K (mud, sand, gravel, stones).\nA Danforth is a flat anchor with two wide flukes, good in sand and mud. A Hall has movable flukes and goes on bigger ships. A grapnel (mačak) has four flukes and goes on small boats.\nPay out 3 to 4 times the depth in chain or rope in fair weather, more when it blows.",
+			"Mud and sand are the best seabed, because the anchor digs in well (sand holds well only in calm weather). Gravel holds less well, good only in calm weather. Rock is the worst: the anchor does not hold or it gets stuck. You see the type of seabed on the chart from the letters M, P, Š, K (mud, sand, gravel, rock).\nA Danforth is a flat anchor with two wide flukes, good in sand and mud. A Hall has movable flukes and goes on bigger ships. A grapnel (mačak) has four flukes and goes on small boats.\nPay out 3 to 4 times the depth in chain or rope in fair weather, more when it blows.",
 		ref: "Oral 8",
 		source: "qa-doc-question",
 	},

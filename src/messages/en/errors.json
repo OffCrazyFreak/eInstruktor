@@ -1,5 +1,6 @@
 {
 	"signInFailed": "Sign-in failed. Try again.",
 	"signOutFailed": "Sign-out failed. Try again.",
-	"progressNotSaved": "Progress cannot be saved in this browser"
+	"progressNotSaved": "Progress cannot be saved in this browser",
+	"searchUnavailable": "The search did not load. Refresh the page and try again."
 }

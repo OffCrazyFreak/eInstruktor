@@ -8,7 +8,7 @@ A sync run lasts as long as the `_app` layout is mounted. Leaving it (for the la
 
 ## What is sent
 
-The profile (level, exam date, passed time, driving licence, exam office) goes up with all values and mode `fill` on the first sync, and later with only the changed fields and mode `set`. With `fill` the account keeps its values and local ones fill its blanks; with `set` the learner's new choice wins, clearing included. Only the fields that change are written, so two devices editing different fields keep both edits.
+The profile (level, exam date, passed time, driving licence, exam office) goes up with all values and mode `fill` whenever this browser has no saved baseline for the user (the first sync, a damaged baseline, a second account on the same browser), and later with only the changed fields and mode `set`. With `fill` the account keeps its values and local ones fill its blanks; with `set` the learner's new choice wins, clearing included. Only the fields that change are written, so two devices editing different fields keep both edits.
 
 An exam answer links to `exam_session_id` only when that exam belongs to the same user, so a client cannot attach rows to someone else's exam. Every insert is idempotent, so a retry, a double fire or two tabs sending the same rows change nothing and need no lock.
 
@@ -23,11 +23,18 @@ When `applySyncResponse()` adopts the account's answer:
 
 ## Baseline
 
-The baseline (`sync-baseline.ts`) is this browser's record of what the account held after the last sync. Attempts are tracked by id, so an answer given in the same millisecond as a sent one, or after one stamped by a clock that ran ahead, still goes up, and the answers a new device pulls are not uploaded again. Study days and badges also count as synced once sent, even when the server ignored them, because neither is ever taken back and resending them would never stop. A baseline saved before `attemptIds` existed fails to parse and counts as empty; one saved before the driving licence and exam office fields reads them as null. A removed flag or lesson is one in the baseline but no longer in the store, which is how an unflag on one device reaches the account, and the other device on its next sync. A baseline for another user id, or a damaged one, counts as empty: the next sync sends everything again, which the server ignores.
+The baseline (`sync-baseline.ts`) is this browser's record of what the account held after the last sync. Attempts are tracked by id, so an answer given in the same millisecond as a sent one, or after one stamped by a clock that ran ahead, still goes up, and the answers a new device pulls are not uploaded again. Study days and badges also count as synced once sent, even when the server ignored them, because neither is ever taken back and resending them would never stop. A baseline saved before `attemptIds` existed fails to parse and counts as empty; one saved before the driving licence and exam office fields reads them as null. A removed flag or lesson is one in the baseline but no longer in the store, which is how an unflag on one device reaches the account, and the other device on its next sync. A baseline for another user id, or a damaged one, counts as empty: the next sync sends everything again, which the server ignores, and the profile goes up in `fill` mode.
 
 ## Known limits
 
-- Another device's changes do not arrive live. A sync happens when a run starts and after a local change to synced data. Lessons, flags, study days, badges and the profile come back with every sync; attempts and finished exams only with a full one.
-- A full sync pulls up to 4000 attempts (about 600 KB of JSON) each time a signed-in learner's sync run starts.
+- Another device's changes do not arrive live. A sync is checked when a run starts, when the browser comes back online and 3 seconds after any change in the progress store (a debounce); a request goes out only when synced data changed, or on a full sync. Lessons, flags, study days, badges and the profile come back with every sync; attempts and finished exams only with a full one.
+- A full sync pulls up to 4000 attempts (roughly 800 KB of JSON, estimated) and up to 100 finished exams each time a signed-in learner's sync run starts, newest first.
 - A different Google account signing in on the same browser receives the progress left in it (UX research accepted this; sign-out keeps local progress).
 - Running exams, oral card boxes, the last opened lesson and exam flags stay on the device.
+
+## Limits
+
+- Request size, checked by `sync-schema.ts` per request: 5000 attempts, 150 exam sessions, 500 lessons, 2000 flags, 1000 study days, 50 badges. The client sends the newest study days first, so a longer history goes up over several syncs.
+- Per account, the server silently ignores new rows past 20000 attempts, 500 exam sessions, 3660 study days and 50 badges.
+- The server also drops answers to questions that are not in the course, lesson slugs and flags the course does not know, and study days that are not a real calendar day between 2025-01-01 and tomorrow.
+- Retries after a failed request wait 5 s, 30 s and 120 s; then one warning toast shows per run. Nothing is sent while the browser is offline, and a sync starts again when it comes back.

@@ -1,0 +1,31 @@
+{
+	"modeLabel": "Tipo di raffreddamento",
+	"play": "Avvia il flusso dell'acqua",
+	"pause": "Ferma il flusso dell'acqua",
+	"hiddenLabel": "Schema del raffreddamento del motore nello scafo della barca con tubi e frecce di flusso",
+	"sceneLabel": "{title}: {description}",
+	"modes": {
+		"direct": {
+			"label": "Diretto",
+			"title": "Raffreddamento diretto ad acqua di mare",
+			"description": "L'acqua di mare passa attraverso il motore ed esce. Più economico e più diffuso."
+		},
+		"indirect": {
+			"label": "Indiretto",
+			"title": "Raffreddamento indiretto ad acqua dolce",
+			"description": "L'acqua dolce circola nel motore e viene raffreddata nello scambiatore dall'acqua di mare. Il motore è protetto dal sale."
+		}
+	},
+	"valveNote": "L'acqua di mare entra dalla valvola della presa a mare sullo scafo. Aprila prima dell'accensione e, dopo lo spegnimento, è consigliabile chiuderla.",
+	"scene": {
+		"engine": "Motore",
+		"exchanger": "Scambiatore",
+		"valveFirstLine": "Valvola",
+		"valveSecondLine": "presa a mare",
+		"outlet": "Scarico"
+	},
+	"legend": {
+		"sea": "Acqua di mare",
+		"fresh": "Acqua dolce"
+	}
+}

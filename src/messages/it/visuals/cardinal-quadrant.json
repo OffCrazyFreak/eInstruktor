@@ -1,0 +1,26 @@
+{
+	"intro": "Trascina la barca intorno al pericolo o scegli un quadrante. Il segnale cardinale (kardinalna oznaka) sta nel quadrante di acque sicure e lo passi dal lato da cui prende il nome.",
+	"quadrantGroup": "Quadrante",
+	"markSummary": "{color}; {topmark}.",
+	"flashNote": "I lampi sono come i numeri dell'orologio: est 3, sud 6 e un lampo lungo, ovest 9, mentre nord è sempre acceso.",
+	"chartLabel": "Quadranti intorno a un pericolo. La barca è nel quadrante {quadrant}.",
+	"hazard": "pericolo",
+	"quiz": {
+		"identifyPrompt": "Che segnale cardinale è questo?",
+		"passPrompt": "Davanti alla prua c'è il segnale cardinale {quadrant, select, N {nord (N)} E {est (E)} S {sud (S)} other {ovest (W)}}. Da che lato lo passi?",
+		"names": {
+			"N": "nord (N)",
+			"E": "est (E)",
+			"S": "sud (S)",
+			"W": "ovest (W)"
+		},
+		"passChoice": "{quadrant, select, N {Passo a nord} E {Passo a est} S {Passo a sud} other {Passo a ovest}}",
+		"explanation": "{color}, miraglio: {topmark}. Le punte dei coni indicano dove c'è il nero. {pass}"
+	},
+	"compass": {
+		"northWest": "NW",
+		"northEast": "NE",
+		"southWest": "SW",
+		"southEast": "SE"
+	}
+}

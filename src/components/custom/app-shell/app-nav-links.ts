@@ -5,10 +5,11 @@ import areasIndex from "@/content/voditelj-brodice/areas-index";
 import lectureZero from "@/content/voditelj-brodice/lecture-0";
 import type { PracticeMode } from "@/lib/practice/practice-search";
 
-/** A lesson or an area of the course (its title is read in the language of the page), or the name of a practice mode in `appShell.practiceLinks`. */
+/** A lesson or an area of the course (its title is read in the language of the page), a page of the learn section, or the name of a practice mode in `appShell.practiceLinks`. */
 type NavLinkLabel =
 	| { lesson: string }
 	| { area: AreaSlug }
+	| { page: "glossary" }
 	| {
 			key:
 				| "byArea"
@@ -71,6 +72,11 @@ const LEARN_LINKS: IAppNavLink[] = [
 		matchKey: `/ucenje/${area.slug}`,
 		badge: { kind: "area-progress", area: area.slug } as NavBadgeKey,
 	})),
+	{
+		label: { page: "glossary" },
+		link: { to: "/ucenje/pojmovnik" },
+		matchKey: "/ucenje/pojmovnik",
+	},
 ];
 
 const PRACTICE_LINKS: IAppNavLink[] = [

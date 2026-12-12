@@ -10,7 +10,7 @@ const searchSchema = z.object({
 });
 
 export const Route = createFileRoute("/_app/ispit/$sessionId")({
-	staticData: { immersive: true },
+	staticData: { immersive: true, hidesSearch: true },
 	validateSearch: searchSchema,
 	head: ({ matches, params }) => {
 		const t = headTranslator(matches, "seo");

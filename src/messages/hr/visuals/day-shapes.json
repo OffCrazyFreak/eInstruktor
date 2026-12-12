@@ -30,7 +30,7 @@
 		},
 		"fishing": {
 			"name": "Ribarsko plovilo u ribolovu",
-			"note": "Dva stošca spojena vrhovima. Plovilo kraće od 20 m smije umjesto toga pokazati košaru."
+			"note": "Dva stošca spojena vrhovima."
 		},
 		"motor-sailing": {
 			"name": "Jedrilica na jedra i motor",

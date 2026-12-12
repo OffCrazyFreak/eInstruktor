@@ -1,0 +1,113 @@
+{
+	"vesselLabel": "Unità",
+	"towLengthLabel": "Lunghezza del rimorchio",
+	"viewpointLabel": "Punto di vista",
+	"orbitSlider": "Gira intorno all'unità",
+	"viewLabel": "{name}{tow, select, short {, rimorchio fino a 200 m} long {, rimorchio oltre 200 m} other {}}, visto a {degrees}° dalla prua",
+	"views": {
+		"bow": "Da prua",
+		"starboard": "Da dritta",
+		"port": "Da sinistra",
+		"stern": "Da poppa"
+	},
+	"groups": {
+		"power-driven": "Unità a motore",
+		"sailing": "Barche a vela e a remi",
+		"special": "Pesca, rimorchiatori e casi speciali"
+	},
+	"tow": {
+		"options": {
+			"short": "Rimorchio fino a 200 m",
+			"long": "Rimorchio oltre 200 m"
+		},
+		"descriptions": {
+			"short": "Rimorchio fino a 200 m (anche esattamente 200 m): due fanali di testa d'albero in verticale.",
+			"long": "Rimorchio oltre 200 m: tre fanali di testa d'albero in verticale."
+		},
+		"otherLights": "Inoltre il rimorchiatore ha i fanali laterali, il fanale di poppa e un fanale di rimorchio giallo (žuto svjetlo za tegljenje) sopra quello di poppa (stesso arco di 135° verso poppa). L'oggetto rimorchiato di solito porta solo i fanali laterali e quello di poppa.",
+		"mastheadsHidden": "Da questo lato non vedi i fanali di testa d'albero, quindi non puoi leggere la lunghezza del rimorchio.",
+		"howMeasured": "Il rimorchio si misura dalla poppa del rimorchiatore alla poppa dell'ultimo oggetto rimorchiato."
+	},
+	"sectorsNote": "Il fanale di testa d'albero (jarbolno svjetlo) illumina 225° verso prua, ogni fanale laterale (bočno svjetlo) 112,5° e il fanale di poppa (krmeno svjetlo) 135° verso poppa. Insieme coprono tutto il cerchio.",
+	"nightView": {
+		"hiddenLabel": "Fanali dell'unità di notte",
+		"noLights": "Da questo lato non vedi nessun fanale."
+	},
+	"quiz": {
+		"viewLabel": "Fanali di un'unità da riconoscere",
+		"prompt": "Di notte vedi questi fanali. Di che unità si tratta?"
+	},
+	"sectorDiagram": {
+		"label": "Settori dei fanali visti dall'alto. Tu sei a {degrees}° dalla prua.",
+		"masthead": "di testa 225°",
+		"stern": "di poppa 135°",
+		"sidelight": "112,5°"
+	},
+	"towDiagram": {
+		"label": "Rimorchiatore e {tow, select, long {rimorchio oltre 200 m} other {rimorchio fino a 200 m}}, misurato dalla poppa del rimorchiatore alla poppa dell'ultimo oggetto rimorchiato.",
+		"tug": "Rimorchiatore",
+		"span": "{tow, select, long {rimorchio oltre 200 m} other {rimorchio fino a 200 m}}"
+	},
+	"vessels": {
+		"power-under-7m": {
+			"name": "Barca a motore fino a 7 m, sotto i 7 kn",
+			"note": "Basta un fanale bianco visibile da ogni lato; i fanali laterali, se possibile."
+		},
+		"power-under-12m": {
+			"name": "Unità a motore fino a 12 m",
+			"note": "Fanali laterali (spesso in un unico fanale a prua) e un fanale bianco visibile su tutto l'orizzonte."
+		},
+		"power-12-50m": {
+			"name": "Unità a motore da 12 a 50 m",
+			"note": "Fanale di testa d'albero, fanali laterali e fanale di poppa."
+		},
+		"power-over-50m": {
+			"name": "Unità a motore da 50 m in su",
+			"note": "Due fanali di testa d'albero: quello a prua più basso, quello a poppa più alto. In più i fanali laterali e il fanale di poppa."
+		},
+		"sailing-under-20m": {
+			"name": "Barca a vela con le vele",
+			"note": "Fanali laterali e fanale di poppa. Fino a 20 m possono stare in un unico fanale tricolore in cima all'albero."
+		},
+		"motor-sailing": {
+			"name": "Barca a vela con vele e motore",
+			"note": "Appena il motore è acceso, è un'unità a motore: porta anche il fanale di testa d'albero."
+		},
+		"rowing": {
+			"name": "Barca a remi",
+			"note": "Non deve avere fanali fissi, ma deve tenere pronta una lampada con luce bianca."
+		},
+		"trawler": {
+			"name": "Unità che pesca a strascico",
+			"note": "Verde sopra bianco a giro d'orizzonte. Se si muove nell'acqua, anche fanali laterali e fanale di poppa."
+		},
+		"fishing": {
+			"name": "Unità che pesca (non a strascico)",
+			"note": "Rosso sopra bianco a giro d'orizzonte. Se si muove nell'acqua, anche fanali laterali e fanale di poppa."
+		},
+		"towing": {
+			"name": "Rimorchiatore",
+			"note": "Due fanali di testa d'albero in verticale (tre se il rimorchio supera i 200 m), fanali laterali, fanale di poppa e fanale di rimorchio giallo sopra quello di poppa."
+		},
+		"pilot": {
+			"name": "Unità pilota in servizio",
+			"note": "Bianco sopra rosso a giro d'orizzonte. In navigazione anche fanali laterali e fanale di poppa."
+		},
+		"not-under-command": {
+			"name": "Unità che non può governare",
+			"note": "Due fanali rossi a giro d'orizzonte in verticale. Se si muove nell'acqua, aggiunge i fanali laterali e il fanale di poppa."
+		},
+		"restricted": {
+			"name": "Unità con manovrabilità limitata",
+			"note": "Rosso, bianco, rosso a giro d'orizzonte in verticale. In navigazione anche fanale di testa d'albero, fanali laterali e fanale di poppa."
+		},
+		"anchored": {
+			"name": "Unità all'ancora (fino a 50 m)",
+			"note": "Un fanale bianco a giro d'orizzonte a prua. Oltre i 50 m ce n'è un altro più basso a poppa."
+		},
+		"aground": {
+			"name": "Unità incagliata",
+			"note": "I fanali di un'unità all'ancora e due fanali rossi a giro d'orizzonte in verticale."
+		}
+	}
+}

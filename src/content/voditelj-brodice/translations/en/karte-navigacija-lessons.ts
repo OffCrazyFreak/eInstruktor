@@ -195,7 +195,7 @@ const lessons: ILesson[] = [
 			"Wavy magenta line: cable. Dashed magenta line with a label: pipeline.",
 			"Above installations: no anchoring and no trawling.",
 			"White board with an upside-down black anchor on the shore: do not anchor.",
-			"Black anchor anchorage, crossed-out prohibition, anchor in a frame dangerous cargo.",
+			"Black anchor anchorage, crossed-out prohibition, anchor with a flame in a frame dangerous cargo.",
 			"Marina: sailing boat in a circle. Pilot station: circle with a vertical line.",
 		],
 		source: "original",

@@ -12,11 +12,13 @@ type TranslatedLocale = Exclude<Locale, "hr">;
 const TRANSLATIONS = {
 	en: () => import("@/content/voditelj-brodice/translations/en"),
 	de: () => import("@/content/voditelj-brodice/translations/de"),
+	it: () => import("@/content/voditelj-brodice/translations/it"),
 } satisfies Record<TranslatedLocale, unknown>;
 
 const AREA_TRANSLATIONS = {
 	en: () => import("@/content/voditelj-brodice/translations/en/areas"),
 	de: () => import("@/content/voditelj-brodice/translations/de/areas"),
+	it: () => import("@/content/voditelj-brodice/translations/it/areas"),
 } satisfies Record<TranslatedLocale, unknown>;
 
 const courses = new Map<Locale, ICourse>();

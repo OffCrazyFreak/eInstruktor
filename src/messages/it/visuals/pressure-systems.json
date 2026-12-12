@@ -1,0 +1,46 @@
+{
+	"systemGroup": "Sistema di pressione",
+	"systems": {
+		"anticiklona": {
+			"letter": "H",
+			"option": "Anticiclone (H)",
+			"title": "Anticiclone: alta pressione",
+			"summary": "Gira in senso orario (emisfero nord). Tempo: in genere bello.",
+			"flow": "L'aria va dall'alta pressione verso l'esterno, per questo le frecce escono dal centro."
+		},
+		"ciklona": {
+			"letter": "L",
+			"option": "Ciclone (L)",
+			"title": "Ciclone: bassa pressione",
+			"summary": "Gira in senso antiorario (emisfero nord). Tempo: nuvole, pioggia, vento.",
+			"flow": "L'aria va verso la bassa pressione, per questo le frecce si avvolgono verso il centro."
+		}
+	},
+	"map": {
+		"hiddenLabel": "Carta della pressione dell'emisfero nord: centro {letter} con isobare circolari",
+		"label": "Carta della pressione dell'emisfero nord: {system, select, anticiklona {anticiclone (H), le frecce del vento girano in senso orario e vanno dal centro verso l'esterno} other {ciclone (L), le frecce del vento girano in senso antiorario e vanno verso il centro}}",
+		"north": "N",
+		"hemisphere": "emisfero nord"
+	},
+	"trendGroup": "Andamento della pressione",
+	"trends": {
+		"raste": {
+			"label": "Pressione in aumento",
+			"text": "Si avvicina un anticiclone: in genere tempo bello."
+		},
+		"pada": {
+			"label": "Pressione in calo",
+			"text": "Si avvicina un ciclone: nuvole, pioggia, vento."
+		},
+		"nagli": {
+			"label": "Calo rapido",
+			"text": "Il tempo peggiora e il vento è forte. Più rapido è il calo, più il peggioramento è vicino e forte."
+		}
+	},
+	"trendNote": "Il disegno è indicativo, senza valori esatti. Guarda come cambia la pressione, non quanto vale: leggi il barometro ogni poche ore e annotalo.",
+	"chart": {
+		"label": "Curva della pressione atmosferica nell'arco di alcune ore, letture del barometro: {trend, select, raste {la pressione sale gradualmente} pada {la pressione scende gradualmente} other {la pressione è prima quasi costante, poi scende all'improvviso}}",
+		"pressure": "hPa",
+		"hours": "ore"
+	}
+}

@@ -791,7 +791,7 @@ const questions: IQuestion[] = [
 			{ id: "d", text: "Daš joj alkohol za opuštanje", correct: false },
 		],
 		explanation:
-			"To su znakovi toplinskog udara. Treba je što prije rashladiti, dati tekućinu ako je pri svijesti, a zbunjenost znači da treba liječnička pomoć.",
+			"To su znakovi toplinskog udara. Odmah zovi 112 (na moru i 195), premjesti je u hlad i hladi dok ne stigne pomoć.",
 		difficulty: 2,
 		source: "original",
 	},

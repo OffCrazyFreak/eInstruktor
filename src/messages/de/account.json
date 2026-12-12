@@ -13,6 +13,30 @@
 		"title": "Vorbereitung",
 		"description": "Kategorie, Prüfungstermin, Führerschein und Amt werden in deinem Konto gespeichert."
 	},
+	"reminders": {
+		"title": "Lernerinnerung",
+		"description": "Jeden Tag schicken wir dir eine Benachrichtigung, damit du weiterlernst, bis du die Prüfung bestanden hast. Du kannst die Uhrzeit ändern oder sie jederzeit ausschalten.",
+		"switchLabel": "Tägliche Erinnerung",
+		"timeLabel": "Uhrzeit der Erinnerung",
+		"timeZone": "Die Uhrzeit gilt in deiner Zeitzone: {zone}.",
+		"on": "Die Erinnerung kommt jeden Tag um {time}.",
+		"unsupported": "Dieser Browser unterstützt keine Benachrichtigungen.",
+		"needsInstall": "Auf iPhone und iPad kommen Benachrichtigungen nur in einer App an, die zum Home-Bildschirm hinzugefügt wurde.",
+		"denied": "Benachrichtigungen sind für diese Seite blockiert. Schalte sie in den Browsereinstellungen ein und versuche es erneut.",
+		"unavailable": "Erinnerungen sind gerade nicht verfügbar.",
+		"passed": "Die Prüfung ist als bestanden markiert, deshalb kommen keine Erinnerungen mehr. Glückwunsch!",
+		"enabled": "Erinnerung ist eingeschaltet.",
+		"disabled": "Erinnerung ist ausgeschaltet.",
+		"timeSaved": "Uhrzeit der Erinnerung gespeichert.",
+		"failed": "Speichern hat nicht geklappt. Prüfe deine Verbindung und versuche es erneut.",
+		"loadFailed": "Die Erinnerung konnte nicht geladen werden. Prüfe deine Verbindung und lade die Seite neu.",
+		"notHere": "Die Erinnerung ist für dein Konto eingeschaltet, aber nicht in diesem Browser, deshalb kommt hier nichts an.",
+		"enableHere": "Auch hier einschalten",
+		"push": {
+			"title": "Zeit zum Lernen",
+			"body": "Ein paar Fragen heute bringen dich der Prüfung näher. Öffne Kormilo."
+		}
+	},
 	"deletion": {
 		"title": "Konto löschen",
 		"description": "Beim Löschen werden die Verbindung zu Google und deine persönlichen Daten entfernt. Was genau wir löschen, steht in der <link>Datenschutzerklärung</link>."

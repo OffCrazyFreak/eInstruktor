@@ -5,9 +5,10 @@ import type { Locale } from "@/lib/i18n/locales";
 const NUMERIC_DAY_LOCALES: Record<Exclude<Locale, "hr">, string> = {
 	en: "en-GB",
 	de: "de-DE",
+	it: "it-IT",
 };
 
-/** "2026-11-23" as "23.11.2026." in Croatian, "23/11/2026" in English and "23.11.2026" in German. */
+/** "2026-11-23" as "23.11.2026." in Croatian, "23/11/2026" in English and Italian and "23.11.2026" in German. */
 export function formatStudyDay(day: string, locale: Locale): string {
 	if (locale === "hr") {
 		const [year, month, dayOfMonth] = day.split("-");
@@ -33,4 +34,9 @@ export function formatStudyDay(day: string, locale: Locale): string {
 /** The day of a time on the Zagreb calendar, written for the language. */
 export function formatDay(time: number, locale: Locale): string {
 	return formatStudyDay(toStudyDay(new Date(time)), locale);
+}
+
+/** A date written into a page or a document: ISO in English ("2026-11-23"), otherwise as `formatStudyDay`. */
+export function formatWrittenDay(day: string, locale: Locale): string {
+	return locale === "en" ? day : formatStudyDay(day, locale);
 }

@@ -32,6 +32,8 @@ Checked 2026-12-09 against the ITU Radio Regulations Edition 2024, Vol. 2, Appen
 
 ## Style rules (proposal)
 
+General rule: A translation adds no explanation that the Croatian text lacks: a term the Croatian leaves bare (nevera, pulenat, lebić) stays bare in every language (owner's decision, 2026-12-12). Where the Croatian itself explains a term, the translation explains it too.
+
 Address: English uses "you" and "your" for the learner, never "the candidate" or "one". German uses the informal singular "du", "dir", "dein" in lower case, never "Sie". The company voice "mi" becomes "we" and "wir".
 
 Ungendered wording: English "skipper", "crew", "person overboard", "fishing vessel". German avoids the generic masculine: use "Skipper" (loan word), "Person am Steuer", "Besatzung", "Person über Bord", "Tauchende" for "ronilac", "Lotsendienst" for "peljar" as a service. Avoid gender stars and colons in UI strings. Official wording that is gendered by law (for example "Lotse" in a quoted rule) may stay inside a quotation.
@@ -149,7 +151,7 @@ Counts are approximate word-form counts across lessons, questions and study card
 | brodica | boat (Croatian legal class: 2.5 to 15 m, or more than 5 kW) | Boot (Sportboot) | yes | medium | M "boats and yachts"; Pravilnik definition from APP lesson |
 | jahta | yacht (over 15 m, sport and leisure, max 12 passengers) | Yacht | yes | high | M "yacht" |
 | brod | ship (over 15 m or more than 12 passengers) | Schiff | yes | medium | APP lesson "Brod, jahta, brodica" |
-| čamac | small craft (shorter than 2.5 m) | kleines Boot (Beiboot) | yes | low | APP; Pravilnik title "brodicama, čamcima i jahtama"; no official English or German found |
+| čamac | small inland craft (over 2.5 m and up to 20 m, or over 5 kW) | Binnenboot | yes | low | Pravilnik NN 13/20, čl. 4(1) t. 9: only for inland waters; no official English or German found |
 | brodica za osobne potrebe | boat for personal use (pleasure boat) | Boot für den persönlichen Gebrauch (Sportboot) | yes | medium | APP; Pravilnik class |
 | brodica za gospodarske namjene | commercial boat | Boot für gewerbliche Zwecke | yes | medium | APP; Pravilnik class |
 | brodica za javne namjene | public-service boat | Boot für öffentliche Zwecke | yes | low | APP; Pravilnik class, no outside check |
@@ -296,13 +298,13 @@ Counts are approximate word-form counts across lessons, questions and study card
 | ronioci (plovilo s roniocima) | vessel engaged in diving operations | Fahrzeug bei Taucherarbeiten | no | high | K Regel 27e; German text uses the noun "Taucherarbeiten", which is neutral |
 | zastava A | flag A ("Alfa") | Flagge A | yes | high | K Regel 27e "Flagge A des Internationalen Signalbuchs" |
 | zastava H (peljarski brod) | flag H ("Hotel") | Flagge H | yes | medium | APP lesson quoting the Croatian pilotage rule (NN 52/25); not in COLREG |
-| ronilačka oznaka, balon (žuti ili narančasti, najmanje 30 cm) | diver's marker buoy (yellow or orange, at least 30 cm) | Tauchboje (gelb oder orange, mindestens 30 cm) | yes | low | APP Pravilnik rule; no outside check |
+| ronilačka oznaka, balon (žuti ili narančasti, najmanje 30 cm) | diver's towed buoy (yellow or orange, at least 30 cm) | Tauchboje (gelb oder orange, mindestens 30 cm) | yes | high | NN 72/21, čl. 51 |
+| plutača mjesta ronjenja (narančasta ili crvena, najmanje 30 cm) | dive-site marker buoy (orange or red, at least 30 cm) | Tauchstellenboje (orange oder rot, mindestens 30 cm) | yes | high | NN 47/99, čl. 4 |
 | kugla | ball | Ball | yes | high | K Regel 27a; C Rule 27 |
 | stožac vrhom dolje, vrhom gore | cone, apex down, apex up | Kegel, Spitze unten, Spitze oben | yes | high | K Regel 25e, 26c; C Rule 25 |
 | valjak | cylinder | Zylinder | yes | high | K Regel 28; C Rule 28 |
 | dvostruki stožac spojen bazama | diamond shape (two cones base to base) | Rhombus | yes | high | K Regel 27b "Rhombus"; C Rule 24 "diamond shape" |
 | dva stošca spojena vrhovima (ribolov) | two cones apex to apex (fishing) | zwei Kegel Spitze an Spitze (Stundenglas) | yes | high | C Rule 26; K Regel 26b "Stundenglas" |
-| košara (ribar do 20 m) | basket (fishing vessel under 20 m) | Korb | no | medium | C Rule 26 "basket"; the German word was not read in K |
 
 ## 6. Sound and distress signals
 
@@ -412,7 +414,7 @@ Counts are approximate word-form counts across lessons, questions and study card
 
 ## 9. Weather, wind, sea and tides
 
-Beaufort names are translated by force number, not word for word: the Croatian label for force 10 is "orkanski vjetar" but the English and German names are "storm" and "schwerer Sturm". Adriatic wind names stay in Croatian and get an English and German explanation on first mention. Sources differ on small details (for example the character of the levanat and the nevera); the descriptions below follow the app's lessons and agree with WIND.
+Beaufort names are translated by force number, not word for word: the Croatian label for force 10 is "orkanski vjetar" but the English and German names are "storm" and "schwerer Sturm". Adriatic wind names stay in Croatian; the explanation comes from the Croatian text and is never added by the translator. Sources differ on small details (for example the character of the levanat and the nevera); the descriptions below follow the app's lessons and agree with WIND.
 
 | Croatian | English | German | Keep HR in brackets | Conf. | Source and note |
 | --- | --- | --- | --- | --- | --- |
@@ -426,7 +428,7 @@ Beaufort names are translated by force number, not word for word: the Croatian l
 | maestral (NW) | maestral: summer afternoon sea breeze from the NW, steady fair weather | Maestral: sommerlicher Nachmittagswind aus NW, beständiges Schönwetter | yes | high | WIND; APP lesson |
 | burin | burin: weak night wind from the land | Burin: schwacher nächtlicher Landwind | yes | low | APP lesson only |
 | široko, šilok | široko (= jugo) | Široko (= Jugo) | yes | medium | WIND "Jugo / široko" |
-| nevera | nevera: short, violent summer thunderstorm squall, usually from the west | Nevera: kurzer, heftiger Sommergewittersturm, meist aus West | yes | medium | APP lesson; WIND does not mention it |
+| nevera | nevera (no gloss; the meteorology lesson explains it) | Nevera (no gloss; the meteorology lesson explains it) | yes | medium | APP lesson; WIND does not mention it |
 | kapa oblaka (znak bure) | cap cloud over the coastal mountains (bora sign) | Wolkenkappe über dem Küstengebirge (Bora-Zeichen) | no | low | APP lesson |
 | Beaufortova ljestvica (UI: Bofori) | Beaufort scale | Beaufortskala | yes | high | E:Beaufort_scale; W:Beaufortskala |
 | 0 tišina | 0 calm | 0 Windstille (Flaute) | no | high | E:Beaufort_scale; W:Beaufortskala |

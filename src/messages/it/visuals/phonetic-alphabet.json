@@ -1,0 +1,46 @@
+{
+	"spellTitle": "Compita",
+	"symbolHeading": "{kind, select, digit {Cifra} other {Lettera}} {symbol}",
+	"examShort": "All'esame spesso solo: {value}",
+	"pronunciation": "Pronuncia: {value}",
+	"symbolLabel": "{symbol}: {word}",
+	"drill": {
+		"spelledLabel": "Già compitato",
+		"question": "Come pronunci {kind, select, digit {la cifra} other {la lettera}} <b>{symbol}</b>{mark, select, yes { (senza segno diacritico)} other {}}?",
+		"done": "Giusto: {words}.",
+		"nextIsland": "Isola successiva",
+		"repeat": "Ripeti"
+	},
+	"input": {
+		"label": "Scrivi il nome di una barca, di un'isola o il tuo nome",
+		"hasMark": " (con segno diacritico)"
+	},
+	"spoken": {
+		"A": "AL-FA",
+		"B": "BRA-VO",
+		"C": "CIAR-LI",
+		"D": "DEL-TA",
+		"E": "EK-O",
+		"F": "FOKS-TROT",
+		"G": "GOLF",
+		"H": "HO-TEL",
+		"I": "IN-DI-A",
+		"J": "GIU-LI-ET",
+		"K": "KI-LO",
+		"L": "LI-MA",
+		"M": "MAIK",
+		"N": "NO-VEM-BER",
+		"O": "OS-KA",
+		"P": "PA-PA",
+		"Q": "KE-BEK",
+		"R": "RO-MI-O",
+		"S": "SI-ER-RA",
+		"T": "TAN-GO",
+		"U": "IU-NI-FORM",
+		"V": "VIK-TOR",
+		"W": "UIS-KI",
+		"X": "EKS-REI",
+		"Y": "IAN-KI",
+		"Z": "ZU-LU"
+	}
+}

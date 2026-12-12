@@ -7,7 +7,7 @@ import {
 } from "@/lib/i18n/locales";
 
 /**
- * The router's URL rewrite for `/en` and `/de`: the prefix is removed before routing and put back on every link, so the route files stay as they are.
+ * The router's URL rewrite for `/en`, `/de` and `/it`: the prefix is removed before routing and put back on every link, so the route files stay as they are.
  * One instance per router. The server builds a router per request, and the language switcher is a plain link that reloads the page, so a router serves one language: the first address it parses decides, and a link built from a bare `href` cannot change it.
  */
 export function createLocaleRewrite() {

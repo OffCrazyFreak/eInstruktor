@@ -1,0 +1,37 @@
+{
+	"patterns": {
+		"short": "Sto accostando a dritta.",
+		"short-short": "Sto accostando a sinistra.",
+		"short-short-short": "Vado indietro con le macchine.",
+		"five-short": "Non capisco le tue intenzioni o dubito che tu stia facendo abbastanza per lasciare libera la rotta. Attenzione!",
+		"long": "Mi avvicino a una curva o a un promontorio dietro cui non vedo. Un'unità sull'altro lato risponde con un suono prolungato.",
+		"long-long-short": "In un canale stretto: voglio sorpassarti dalla tua dritta.",
+		"long-long-short-short": "In un canale stretto: voglio sorpassarti dalla tua sinistra.",
+		"long-short-long-short": "Sono d'accordo, puoi sorpassarmi.",
+		"fog-power-making-way": "Unità a motore che ha abbrivo. Si ripete a intervalli non superiori a 2 minuti.",
+		"fog-power-stopped": "Unità a motore in navigazione che è ferma e non ha abbrivo.",
+		"fog-long-short-short": "Barca a vela, unità intenta alla pesca, rimorchiatore, unità che non può governare, con manovrabilità limitata o condizionata dalla sua immersione.",
+		"fog-towed": "Unità rimorchiata con equipaggio, subito dopo il segnale del rimorchiatore.",
+		"fog-anchored": "Unità all'ancora: campana suonata rapidamente per circa 5 secondi, almeno una volta al minuto.",
+		"fog-aground": "Unità incagliata: tre colpi distinti di campana, suono rapido, poi di nuovo tre colpi.",
+		"sos": "SOS: tre suoni brevi, tre lunghi, tre brevi. Segnale di soccorso, con luce o suono."
+	},
+	"sets": {
+		"manoeuvre": "Segnali di manovra",
+		"fog": "Segnali con visibilità ridotta",
+		"distress": "Segnale di soccorso"
+	},
+	"elements": {
+		"short": "breve",
+		"long": "lungo",
+		"bell": "campana",
+		"stroke": "colpo di campana"
+	},
+	"buttonLabel": "{action, select, stop {Ferma il segnale} other {Ascolta il segnale}}{named, select, yes {: {label}} other {}}",
+	"quizHint": "Premi l'altoparlante e ascolta. I trattini sono suoni lunghi, i punti suoni brevi.",
+	"quizPrompt": "Cosa significa questo segnale?",
+	"singleTitle": "Ascolta il segnale",
+	"timing": "breve 1 s, lungo da 4 a 6 s",
+	"reveal": "Mostra cosa significa",
+	"footnote": "Il suono parte solo quando premi l'altoparlante. Senza suono, segui punti e trattini."
+}

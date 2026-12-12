@@ -18,7 +18,6 @@ Add a rule here only for a mistake agents repeat, cannot learn from the code, an
 ## Boundaries
 
 - Ask before adding anything that can bill; services, plans and CI should stay free, hard-capped, or as cheap as possible, up to 100k users.
-- Every third-party library must be free for commercial use (MIT, Apache-2.0, ISC, BSD); no GPL, AGPL or non-commercial licences.
 - Use Netlify, Turso and `gh` on dev and production without asking, verifying each step against official docs.
 
 ## Tech stack
@@ -51,7 +50,7 @@ Add a rule here only for a mistake agents repeat, cannot learn from the code, an
 
 ### Copy
 
-- The app is in Croatian, English and German (`docs/I18N.md`); add every text to all three languages. Write copy friendly, ungendered and in the informal singular ("ti" in Croatian, "du" in German, "you" in English, never "vi" or "Sie"), including `alt`, `title` and accessible names; the company voice is "mi", "we" and "wir".
+- The app is in Croatian, English, German and Italian (`docs/I18N.md`); add every text to all four languages. Write copy friendly, ungendered and in the informal singular ("ti" in Croatian, "du" in German, "tu" in Italian, "you" in English, never "vi", "Sie", "voi" or "Lei"), including `alt`, `title` and accessible names; the company voice is "mi", "we", "wir" and "noi".
 - Exam facts (ages, fees, documents, places) come from official sources, carry a "zadnje provjereno" date, and say that rules can change.
 - Use the official ITU spelling for the radio alphabet (Charlie, not Čarli) wherever a letter is named; a pronunciation guide may sit beside it.
 

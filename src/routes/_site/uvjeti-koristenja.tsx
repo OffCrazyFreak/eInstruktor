@@ -1,18 +1,18 @@
 import { createFileRoute } from "@tanstack/react-router";
-import PrivacyPage from "@/features/legal/components/privacy-page";
+import TermsPage from "@/features/legal/components/terms-page";
 import headTranslator from "@/lib/i18n/head-translator";
 import pageHead from "@/lib/seo/page-head";
 
-export const Route = createFileRoute("/_site/privatnost")({
+export const Route = createFileRoute("/_site/uvjeti-koristenja")({
 	head: ({ matches }) => {
 		const t = headTranslator(matches, "seo");
 
 		return pageHead({
 			t,
-			path: "/privatnost",
-			title: t("privacy.title"),
-			description: t("privacy.description"),
+			path: "/uvjeti-koristenja",
+			title: t("terms.title"),
+			description: t("terms.description"),
 		});
 	},
-	component: PrivacyPage,
+	component: TermsPage,
 });

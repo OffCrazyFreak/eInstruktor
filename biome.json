@@ -16,7 +16,8 @@
 			"**/scripts/**/*",
 			"!**/src/routeTree.gen.ts",
 			"!**/src/messages/*/index.ts",
-			"!**/src/styles.css"
+			"!**/src/styles.css",
+			"!**/.agents"
 		]
 	},
 	"formatter": {

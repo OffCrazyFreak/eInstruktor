@@ -769,18 +769,18 @@ const questions: IQuestion[] = [
 		options: [
 			{
 				id: "a",
-				text: "Ihr vereinbart einen Arbeitskanal und setzt das Gespräch dort fort",
+				text: "Du vereinbarst einen Arbeitskanal und setzt das Gespräch dort fort",
 				correct: true,
 			},
 			{
 				id: "b",
-				text: "Ihr sprecht so lange wie nötig auf Kanal 16",
+				text: "Du sprichst so lange wie nötig auf Kanal 16",
 				correct: false,
 			},
-			{ id: "c", text: "Ihr wechselt auf Kanal 70", correct: false },
+			{ id: "c", text: "Du wechselst auf Kanal 70", correct: false },
 			{
 				id: "d",
-				text: "Ihr brecht die Verbindung ab und schickt eine SMS",
+				text: "Du brichst die Verbindung ab und schickst eine SMS",
 				correct: false,
 			},
 		],

@@ -18,6 +18,7 @@ import {
 	timerMinutes,
 } from "@/features/exam/utils/exam-timer";
 import { isExpired, submitIfExpired } from "@/features/exam/utils/submit-exam";
+import { trackExamSubmitted } from "@/features/exam/utils/track-exam-submitted";
 import { track } from "@/lib/analytics/track";
 import useCourse from "@/lib/content/course-context";
 import { questionsForExam } from "@/lib/content/exam-questions";
@@ -107,6 +108,11 @@ export default function ExamStartPage() {
 		const id = randomId();
 		const seed = randomSeed();
 		const startedAt = Date.now();
+
+		// The reducer below may run twice in development, so the expired exam is reported here, once.
+		if (running && isExpired(running, startedAt)) {
+			trackExamSubmitted(course, running, running.endsAt ?? startedAt);
+		}
 
 		update((current) => {
 			const previous = activeExamSession(current);

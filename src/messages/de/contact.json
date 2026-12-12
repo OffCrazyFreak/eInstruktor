@@ -1,0 +1,14 @@
+{
+	"title": "Melde dich bei uns",
+	"description": "Etwas stört dich oder funktioniert nicht? Schreib uns eine E-Mail, wir lesen jede Nachricht.",
+	"menuLabel": "Support",
+	"questionTitle": "Ein Problem mit dieser Frage melden",
+	"questionDescription": "Stimmt etwas mit dieser Frage nicht? Schreib uns und nenne die Kennung der Frage.",
+	"questionId": "Kennung der Frage",
+	"reportQuestion": "Ein Problem mit dieser Frage melden",
+	"copyEmail": "E-Mail-Adresse kopieren",
+	"emailCopied": "E-Mail-Adresse kopiert.",
+	"copyQuestionId": "Kennung der Frage kopieren",
+	"questionIdCopied": "Kennung der Frage kopiert.",
+	"copyFailed": "Kopieren hat nicht geklappt."
+}

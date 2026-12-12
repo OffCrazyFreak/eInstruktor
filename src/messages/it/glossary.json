@@ -1,0 +1,13 @@
+{
+	"title": "Glossario",
+	"intro": "{count, plural, one {# termine} other {# termini}} della materia d'esame, in breve, con il link alla lezione. Accanto trovi il termine croato, perché è quello usato all'esame.",
+	"filter": "Trova un termine",
+	"letters": "Lettere",
+	"found": "{count, plural, one {# termine} other {# termini}}",
+	"empty": "Nessun termine \"{query}\". Prova con una parola più corta o diversa.",
+	"lessonLabel": "Lezione: {lesson}",
+	"card": {
+		"summary": "Tutti i termini del corso, spiegati in breve.",
+		"count": "{count, plural, one {# termine} other {# termini}}"
+	}
+}

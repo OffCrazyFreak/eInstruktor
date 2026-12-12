@@ -7,6 +7,8 @@ import {
 } from "@/features/landing/constants/landing-content";
 import { MUTE, NAVY, OCEAN } from "@/features/landing/constants/palette";
 import { reveal } from "@/features/landing/utils/reveal";
+import { formatWrittenDay } from "@/lib/dates/format-day";
+import useAppLocale from "@/lib/i18n/use-app-locale";
 
 interface ICategoriesSectionProps {
 	reduce: boolean;
@@ -14,6 +16,7 @@ interface ICategoriesSectionProps {
 
 export default function CategoriesSection({ reduce }: ICategoriesSectionProps) {
 	const t = useTranslations("landing.categories");
+	const locale = useAppLocale();
 
 	return (
 		<section className="relative px-5 py-12 md:px-12">
@@ -67,7 +70,7 @@ export default function CategoriesSection({ reduce }: ICategoriesSectionProps) {
 					))}
 				</div>
 				<p className="mt-4 text-[0.8rem]" style={{ color: MUTE }}>
-					{t("footnote", { date: factsCheckedOn })}
+					{t("footnote", { date: formatWrittenDay(factsCheckedOn, locale) })}
 				</p>
 			</div>
 		</section>

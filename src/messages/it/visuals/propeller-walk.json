@@ -1,0 +1,51 @@
+{
+	"drawingLabel": {
+		"rudder": "Barca vista dall'alto, prua in alto, marcia {gear, select, naprijed {avanti} other {indietro}}, timone a {rudder, select, lijevo {sinistra} other {dritta}}",
+		"propeller": "Barca vista dall'alto, prua in alto, elica {propeller, select, desnokretni {destrorsa} other {sinistrorsa}}, marcia {gear, select, naprijed {avanti} other {indietro}}"
+	},
+	"scene": {
+		"gears": {
+			"naprijed": "avanti",
+			"krmom": "indietro"
+		},
+		"stern": "poppa",
+		"bow": "prua",
+		"port": "sin.",
+		"starboard": "dr."
+	},
+	"inset": {
+		"title": "vista da poppa",
+		"portShort": "S",
+		"starboardShort": "D",
+		"turnsRight": "gira a destra",
+		"turnsLeft": "gira a sinistra"
+	},
+	"swing": {
+		"astern": "In marcia indietro l'elica gira al contrario e la poppa deriva {stern, select, lijevo {a sinistra} other {a dritta}}. Per questo accosti più facilmente con il lato {stern, select, lijevo {sinistro} other {di dritta}}.",
+		"ahead": "In marcia avanti l'effetto evolutivo (izboj krme) è debole: la poppa deriva solo un poco {stern, select, lijevo {a sinistra} other {a dritta}} e il timone lo corregge facilmente.",
+		"rudderAstern": "In marcia indietro il getto dell'elica non scorre sul timone, quindi il timone quasi non agisce.",
+		"rudderAhead": "Il getto dell'elica colpisce la pala del timone e viene deviato {rudder, select, lijevo {a sinistra} other {a dritta}}. Spinge la poppa {stern, select, lijevo {a sinistra} other {a dritta}}, quindi la prua gira {rudder, select, lijevo {a sinistra} other {a dritta}}."
+	},
+	"controls": {
+		"viewLabel": "Cosa guardi",
+		"propellerLabel": "Elica",
+		"gearLabel": "Marcia",
+		"rudderLabel": "Timone",
+		"modes": {
+			"izboj": "Effetto evolutivo",
+			"kormilo": "Timone"
+		},
+		"propellers": {
+			"desnokretni": "Destrorsa",
+			"lijevokretni": "Sinistrorsa"
+		},
+		"gears": {
+			"naprijed": "Avanti",
+			"krmom": "Indietro"
+		},
+		"rudders": {
+			"lijevo": "Sinistra",
+			"desno": "Dritta"
+		}
+	}
+}

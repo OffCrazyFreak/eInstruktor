@@ -1,7 +1,13 @@
 import { LOCALES, stripLocale } from "@/lib/i18n/locales";
 
 // Pages outside the app screens. They never read the course, so the browser does not download it for them.
-const SITE_PATHS = ["/", "/privatnost", "/uvjeti", "/vizuali", "/offline"];
+const SITE_PATHS = [
+	"/",
+	"/pravila-privatnosti",
+	"/uvjeti-koristenja",
+	"/vizuali",
+	"/offline",
+];
 
 // The sample question pages get their few questions from the server, so they skip the course as well.
 const SITE_PATH_PREFIXES = ["/pitanja"];

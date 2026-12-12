@@ -9,6 +9,7 @@ import { authClient } from "@/lib/auth/auth-client";
 import { clearViewerHint } from "@/lib/auth/viewer-hint";
 import { EMPTY_PROGRESS } from "@/lib/progress/progress-schema";
 import useProgress from "@/lib/progress/use-progress";
+import { unsubscribeFromPush } from "@/lib/pwa/push-support";
 
 export default function useDeleteAccount() {
 	const t = useTranslations("account.deleteDialog");
@@ -42,6 +43,8 @@ export default function useDeleteAccount() {
 
 		// The server already ended every session; this only tells the client, so it may fail without harm.
 		await authClient.signOut().catch(() => undefined);
+
+		await unsubscribeFromPush().catch(() => undefined);
 
 		toast.success(t("deleted"));
 		await navigate({ to: "/napredak" });

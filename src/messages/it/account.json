@@ -1,0 +1,61 @@
+{
+	"title": "Account",
+	"identity": {
+		"label": "Account collegato",
+		"description": "L'accesso avviene tramite Google. I tuoi progressi vengono salvati nel tuo account e li vedi su ogni dispositivo da cui accedi."
+	},
+	"signOut": {
+		"title": "Disconnessione",
+		"description": "I tuoi progressi restano nell'account e in questo browser.",
+		"button": "Esci"
+	},
+	"preparation": {
+		"title": "Preparazione",
+		"description": "Categoria, data dell'esame, patente di guida e ufficio vengono salvati nel tuo account."
+	},
+	"reminders": {
+		"title": "Promemoria di studio",
+		"description": "Ogni giorno ti mandiamo una notifica per tornare a studiare, finché non superi l'esame. Puoi cambiare l'ora o spegnerla quando vuoi.",
+		"switchLabel": "Promemoria giornaliero",
+		"timeLabel": "Ora del promemoria",
+		"timeZone": "L'ora vale nel tuo fuso orario: {zone}.",
+		"on": "Il promemoria arriva ogni giorno alle {time}.",
+		"unsupported": "Questo browser non supporta le notifiche.",
+		"needsInstall": "Su iPhone e iPad le notifiche arrivano solo in un'app aggiunta alla schermata Home.",
+		"denied": "Le notifiche sono bloccate per questo sito. Attivale nelle impostazioni del browser e riprova.",
+		"unavailable": "I promemoria al momento non sono disponibili.",
+		"passed": "L'esame è segnato come superato, quindi i promemoria non arrivano più. Complimenti!",
+		"enabled": "Promemoria attivato.",
+		"disabled": "Promemoria disattivato.",
+		"timeSaved": "Ora del promemoria salvata.",
+		"failed": "Salvataggio non riuscito. Controlla la connessione e riprova.",
+		"loadFailed": "Non è stato possibile caricare il promemoria. Controlla la connessione e ricarica la pagina.",
+		"notHere": "Il promemoria è attivo per il tuo account, ma non in questo browser, quindi qui non arriva nulla.",
+		"enableHere": "Attiva anche qui",
+		"push": {
+			"title": "È ora di studiare",
+			"body": "Qualche domanda oggi ti avvicina all'esame. Apri Kormilo."
+		}
+	},
+	"deletion": {
+		"title": "Eliminazione dell'account",
+		"description": "L'eliminazione rimuove il collegamento con Google e i tuoi dati personali. Cosa cancelliamo esattamente è scritto nella <link>informativa sulla privacy</link>."
+	},
+	"deleteDialog": {
+		"trigger": "Elimina account",
+		"title": "Eliminare l'account?",
+		"whatGoes": "Eliminiamo il collegamento con Google (ID dell'account e chiavi di accesso), tutte le tue sessioni sugli altri dispositivi, la categoria e la data dell'esame. Nome, e-mail e immagine li sostituiamo con dati anonimi. Non si può annullare.",
+		"whatStays": "Risposte, lezioni ed esami restano nel database senza alcun legame con te, come statistica su quali domande sono difficili.",
+		"clearBrowser": "Elimina anche i progressi in questo browser",
+		"failed": "Eliminazione non riuscita. Controlla la connessione e riprova.",
+		"cancel": "Annulla",
+		"confirm": "Elimina account",
+		"pending": "Stiamo eliminando l'account",
+		"deleted": "L'account è stato eliminato."
+	},
+	"sync": {
+		"firstMerge": "Abbiamo trasferito {count, plural, one {{count} risposta} other {{count} risposte}} nel tuo account.",
+		"failing": "Al momento i progressi non arrivano all'account",
+		"failingDescription": "Restano salvati in questo browser e li inviamo appena la connessione torna."
+	}
+}

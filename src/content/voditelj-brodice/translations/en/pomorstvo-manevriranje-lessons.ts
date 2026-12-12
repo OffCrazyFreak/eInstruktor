@@ -598,7 +598,7 @@ const lessons: ILesson[] = [
 				type: "text",
 				level: "B",
 				markdown:
-					"The best bad weather is the one you wait out in harbour. Before setting out, check the forecast, and when you see signs of the bora (bura, a cold, gusty north-easterly wind from the land) or a nevera (a short, violent summer squall), look for shelter at once.\n\nIf bad weather catches you anyway:\n\n- everyone puts on **lifejackets**;\n- stow and secure everything that can move;\n- close the openings and hatches;\n- **reduce speed**.",
+					"The best storm is the one you wait out in harbour. Before setting out, check the forecast, and when you see signs of the bora (bura, a cold, gusty north-easterly wind from the land) or a nevera, look for shelter at once.\n\nIf bad weather catches you anyway:\n\n- everyone puts on **lifejackets**;\n- stow and secure everything that can move;\n- close the openings and hatches;\n- **reduce speed**.",
 			},
 			{
 				type: "text",

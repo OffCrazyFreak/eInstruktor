@@ -1,0 +1,13 @@
+{
+	"hiddenLabel": "Ritaglio di carta con griglia in centimetri, un quadrato rosso sulla stessa porzione di mare e un righello da 1 cm",
+	"scaleLabel": "Scala della carta",
+	"sheetLabel": "Ritaglio di carta di {size} x {size} cm in scala {scale}: 1 cm è {perCm}, e il quadrato rosso è {area} x {area} di mare",
+	"perCm": "1 cm = {perCm}",
+	"meaning": "{scale} significa: 1 cm sulla carta è {real} cm in natura, cioè {perCm}.",
+	"coverage": "Il ritaglio di {size} x {size} cm copre {coverage} x {coverage}. Il quadrato rosso è lo stesso pezzo di mare ({area} x {area}) a ogni scala; quando è piccolo come un puntino, è segnato con un cerchio.",
+	"rule": "Più il numero dopo i due punti è piccolo, più la scala è grande: la carta copre un'area minore ma ha più dettagli.",
+	"sheet": {
+		"sameArea": "stessa zona",
+		"ruler": "1 cm sulla carta (la griglia è di 1 cm)"
+	}
+}

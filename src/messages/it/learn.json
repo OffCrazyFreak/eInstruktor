@@ -1,0 +1,59 @@
+{
+	"title": "Studio",
+	"done": "Fatto",
+	"minutes": "{minutes} min",
+	"overview": {
+		"intro": "{areaCount} aree e {lessonCount, plural, one {# lezione breve} other {# lezioni brevi}} per la categoria {level}. Vai in ordine oppure apri l'argomento che ti interessa.",
+		"chapters": "CAPITOLI"
+	},
+	"areaPage": {
+		"lessons": "Lezioni",
+		"bOnlyLessons": "Ancora {count, plural, one {# lezione} other {# lezioni}} solo per la categoria B"
+	},
+	"progressMeter": "{done} su {total, plural, one {# lezione} other {# lezioni}}",
+	"lessonRow": {
+		"inProgress": "In corso"
+	},
+	"cheatSheet": {
+		"title": "Ripasso veloce",
+		"description": "Il più importante di ogni lezione, per ripassare prima dell'esame."
+	},
+	"exemptNote": "Hai la patente di guida, quindi il primo soccorso non fa parte del tuo esame. Puoi saltare questa lezione; resta aperta se vuoi leggerla.",
+	"recurring": {
+		"short": "Frequente",
+		"long": "Esce spesso all'esame",
+		"areaCount": "{count, plural, one {# frequente} other {# frequenti}}",
+		"areaCountLabel": "{count, plural, one {# lezione esce} other {# lezioni escono}} spesso all'esame"
+	},
+	"blocks": {
+		"forCategoryB": "PER LA CATEGORIA B",
+		"remember": "Ricorda",
+		"warning": "Attenzione",
+		"example": "Esempio",
+		"sourceNote": "Nota",
+		"table": "Tabella",
+		"visual": "Visualizzazione interattiva",
+		"check": "Domanda di verifica"
+	},
+	"check": {
+		"heading": "METTITI ALLA PROVA",
+		"again": "Rispondi di nuovo",
+		"submit": "Verifica"
+	},
+	"reader": {
+		"categoryB": "Categoria B",
+		"bLessonNote": "Questa lezione è per la categoria B. Per l'esame A non ti serve, ma puoi leggerla liberamente.",
+		"readingProgress": "Letto"
+	},
+	"endCard": {
+		"label": "Fine della lezione",
+		"heading": "FINE DELLA LEZIONE",
+		"nextLesson": "Lezione successiva, {minutes} min",
+		"areaDone": "Area completata",
+		"areaDoneNamed": "Area completata: {area}",
+		"backToLearn": "Torna allo studio",
+		"practiceTopic": "Esercitati su questo argomento",
+		"areaCheatSheet": "Ripasso veloce dell'area",
+		"markUnread": "Segna come non letta"
+	}
+}

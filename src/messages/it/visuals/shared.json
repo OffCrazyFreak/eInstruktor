@@ -1,0 +1,15 @@
+{
+	"hazardRock": "scoglio",
+	"play": "Avvia",
+	"pause": "Ferma",
+	"reset": "Ricomincia",
+	"quiz": {
+		"correct": "Giusto.",
+		"incorrect": "Sbagliato. La risposta giusta è: {answer}.",
+		"next": "Nuova domanda"
+	},
+	"frame": {
+		"error": "Questa vista non si è caricata. Aggiorna la pagina o continua con la lezione.",
+		"loading": "Caricamento della vista"
+	}
+}

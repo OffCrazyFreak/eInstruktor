@@ -1,0 +1,90 @@
+{
+	"title": "Progressi",
+	"subtitle": "Categoria {level}. Preparazione, risposte corrette, giorni di studio e badge.",
+	"empty": "Qui si raccoglie tutto quello che risolvi. Parti dalla <link>lezione Come ottenere il certificato di competenza</link> o rispondi ad alcune domande negli esercizi.",
+	"loading": "Carico i tuoi progressi",
+	"readiness": {
+		"title": "Preparazione all'esame",
+		"weakest": "La più debole: <accent>{subject}</accent>",
+		"practiseWeakest": "Esercitati sulla più debole"
+	},
+	"stats": {
+		"title": "Copertura e precisione",
+		"seenQuestions": "Domande viste",
+		"recentAccuracy": "Corrette, ultime 20",
+		"noAccuracy": "Ancora niente",
+		"answers": "Risposte",
+		"lessonsDone": "Lezioni completate",
+		"percent": "{value}%",
+		"lessonsValue": "{done} su {total}"
+	},
+	"studyDays": {
+		"title": "Giorni di studio",
+		"passedTitle": "Esame superato",
+		"thisWeek": "{count} degli ultimi 7 giorni",
+		"run": "Di fila: {count, plural, one {{count} giorno} other {{count} giorni}}.",
+		"total": "In tutto: {count, plural, one {{count} giorno} other {{count} giorni}}. Un giorno conta con 5 domande o una lezione.",
+		"congratulations": "Complimenti! L'esame è segnato come superato il {date}. Non contiamo più i giorni di studio, e lezioni ed esercizi restano per il ripasso.",
+		"passedSwitch": "Esame superato",
+		"passedSwitchHint": "Chiude il conteggio dei giorni di studio."
+	},
+	"exams": {
+		"title": "Simulazioni d'esame",
+		"passedCount": "Superate {passed} su {total}",
+		"latest": "Ultima, {date}: {result, select, passed {superata} other {non superata}}, {score} su {total}",
+		"empty": "Non c'è ancora nessuna simulazione consegnata. Quando ne consegni una, qui vedi come ti va.",
+		"history": "Cronologia degli esami",
+		"start": "Fai una simulazione"
+	},
+	"localOnly": {
+		"title": "I progressi sono solo in questo browser",
+		"description": "Se cancelli i dati del browser, spariscono. Accedere con Google li salva nel tuo account e li porta su un altro dispositivo, e quello che hai già risolto resta. È gratis e lo resta."
+	},
+	"badgeSection": {
+		"title": "Badge",
+		"count": "{count} su {total}",
+		"description": "Ogni badge indica qualcosa che sai o che ti è riuscito."
+	},
+	"badgeMedal": {
+		"earnedOn": "Ottenuto il {date}",
+		"notEarned": "Non ancora ottenuto"
+	},
+	"celebration": {
+		"heading": "{count, plural, =1 {Nuovo badge} one {# nuovo badge} other {# nuovi badge}}",
+		"dismiss": "Chiudi la notifica del badge"
+	},
+	"badges": {
+		"uvod-gotov": {
+			"title": "Introduzione completata",
+			"description": "Hai letto la lezione Come ottenere il certificato di competenza."
+		},
+		"prvo-podrucje": {
+			"title": "Prima area",
+			"description": "Tutte le lezioni di un'area sono completate."
+		},
+		"sto-pitanja": {
+			"title": "Cento risposte",
+			"description": "Hai alle spalle 100 domande con risposta."
+		},
+		"serija-20": {
+			"title": "Serie da 20",
+			"description": "Hai 20 prime risposte corrette di fila."
+		},
+		"tjedan-ucenja": {
+			"title": "Studi con regolarità",
+			"description": "Hai 7 giorni di studio nell'arco di due settimane."
+		},
+		"svi-predmeti-80": {
+			"title": "80% in ogni materia",
+			"description": "In ogni materia d'esame hai almeno l'80% di risposte corrette."
+		},
+		"prvi-polozen-ispit": {
+			"title": "Prima simulazione superata",
+			"description": "La simulazione d'esame è superata."
+		},
+		"sve-lekcije": {
+			"title": "Tutte le lezioni",
+			"description": "Tutte le lezioni per la tua categoria sono completate."
+		}
+	}
+}

@@ -1,0 +1,28 @@
+{
+	"hiddenJetLabel": "Fiamme sul ponte e un estintore",
+	"hiddenPlanLabel": "Barca vista dall'alto con un incendio a poppa, persone e direzione del vento",
+	"viewGroup": "Vista",
+	"views": {
+		"wind": "Gira la barca",
+		"jet": "Dove puntare"
+	},
+	"planLabel": "Barca vista dall'alto, prua con un angolo di {turn, plural, one {# grado} other {# gradi}}. {smoky, select, yes {Il fumo va verso le persone.} other {Il vento porta il fumo lontano dalle persone.}}",
+	"turnLabel": "Gira la barca",
+	"smoky": "Il vento porta fumo e fiamme verso le persone.",
+	"clear": "Il vento porta fumo e fiamme lontano dalle persone.",
+	"sternNote": "L'incendio è a poppa. Se brucia a prua, metti la poppa al vento.",
+	"jetLabels": {
+		"base": "Il getto dell'estintore va alla base delle fiamme",
+		"top": "Il getto dell'estintore va alla cima delle fiamme"
+	},
+	"aimGroup": "Dove punti il getto",
+	"aims": {
+		"base": "Alla base",
+		"top": "In cima"
+	},
+	"verdicts": {
+		"base": "Dirigi il getto alla base delle fiamme.",
+		"top": "Non in cima alle fiamme."
+	},
+	"wind": "vento verso il basso"
+}

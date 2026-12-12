@@ -13,5 +13,10 @@
 		"text": "Kormilo gibt es auch auf Deutsch.",
 		"action": "Auf Deutsch wechseln",
 		"dismiss": "Nein, danke"
+	},
+	"it": {
+		"text": "Kormilo è disponibile anche in italiano.",
+		"action": "Passa all'italiano",
+		"dismiss": "No, grazie"
 	}
 }

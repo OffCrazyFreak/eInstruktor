@@ -1,0 +1,51 @@
+{
+	"modePickerLabel": "Vista",
+	"modes": {
+		"position": "Posizione",
+		"pass": "Sorpasso completo"
+	},
+	"kindPickerLabel": "Tipo della tua barca",
+	"kinds": {
+		"power": "Sei una barca a motore",
+		"sail": "Sei una barca a vela"
+	},
+	"scene": {
+		"otherVessel": "altra unità",
+		"you": "tu",
+		"beam": "traverso",
+		"angle": "22,5°",
+		"zone": "zona di sorpasso",
+		"hiddenLabel": "Vista dall'alto: l'altra unità al centro e la tua barca intorno a essa."
+	},
+	"fromBow": "{angle}° dalla prua",
+	"pass": {
+		"label": "La tua barca supera l'altra unità su rotta parallela, dalla zona di sorpasso fino a molto davanti alla sua prua.",
+		"slider": "Passaggio"
+	},
+	"position": {
+		"label": "La tua barca è a {angle}° dalla prua dell'altra unità, in senso orario. La zona di sorpasso è ombreggiata: più di 22,5° a poppavia del suo traverso (poprečnica).",
+		"slider": "La tua posizione intorno all'altra unità"
+	},
+	"verdicts": {
+		"overtaking": {
+			"title": "Stai sorpassando",
+			"body": "Arrivi da più di 22,5° a poppavia del suo traverso. {kind, select, sail {Devi lasciare libera la rotta, anche se sei una barca a vela.} other {Devi lasciare libera la rotta.}} Di notte da qui vedi solo il suo fanale di poppa, ma anche un'unità all'ancora mostra un solo fanale bianco, quindi tieni d'occhio la distanza."
+		},
+		"edge": {
+			"title": "Al limite",
+			"body": "Dalla barca l'angolo non si vede con precisione, quindi nel dubbio considera di stare sorpassando. {kind, select, sail {Devi lasciare libera la rotta, anche se sei una barca a vela.} other {Devi lasciare libera la rotta.}}"
+		},
+		"ahead": {
+			"title": "Fuori dalla zona di sorpasso",
+			"body": "Se ti avvicini direttamente da qui, è una situazione di rotte opposte o incrociate. Di notte da qui vedi almeno uno dei suoi fanali laterali, non quello di poppa. Se arrivi qui sorpassando, stai ancora sorpassando (vedi Sorpasso completo)."
+		},
+		"still-overtaking": {
+			"title": "Stai ancora sorpassando",
+			"body": "L'angolo ora è prima del limite, ma il tuo ruolo non cambia. {kind, select, sail {Devi lasciare libera la rotta, anche se sei una barca a vela.} other {Devi lasciare libera la rotta.}} Non tagliare la sua rotta davanti alla prua finché non l'hai superata del tutto e hai preso distanza."
+		},
+		"clear": {
+			"title": "Sorpasso concluso",
+			"body": "Ora sei completamente davanti e le unità sono ben distanziate."
+		}
+	}
+}

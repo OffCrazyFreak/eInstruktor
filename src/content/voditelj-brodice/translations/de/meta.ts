@@ -205,7 +205,7 @@ const meta: Pick<
 				},
 				{
 					when: "2024, Poreč",
-					text: "Gefragt wurde nach den Winden Pulenat (ein plötzlicher Westwind) und Lebić (ein stürmischer Südwestwind). Konstruktionen auf der Karte gab es nicht.",
+					text: "Gefragt wurde nach den Winden Pulenat und Lebić. Konstruktionen auf der Karte gab es nicht.",
 					source: "https://womoguide.de/",
 				},
 			],

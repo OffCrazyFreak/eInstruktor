@@ -6,6 +6,9 @@
 		"exam": "Prüfung",
 		"progress": "Fortschritt"
 	},
+	"learnLinks": {
+		"glossary": "Glossar"
+	},
 	"practiceLinks": {
 		"byArea": "Nach Bereichen",
 		"mixed": "Alles gemischt",

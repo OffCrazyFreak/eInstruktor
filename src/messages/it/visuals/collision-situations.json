@@ -1,0 +1,65 @@
+{
+	"rule": "Regola COLREG {number}",
+	"pickerLabel": "Situazione",
+	"options": {
+		"head-on": "Rotte opposte",
+		"crossing": "Incrocio",
+		"overtaking": "Sorpasso",
+		"sail-opposite-tacks": "Vele, lati diversi",
+		"sail-same-tack": "Vele, stesso lato",
+		"power-vs-sail": "Motore e vela",
+		"narrow-channel": "Canale stretto"
+	},
+	"titles": {
+		"head-on": "Incontro su rotte opposte",
+		"crossing": "Rotte incrociate",
+		"overtaking": "Sorpasso",
+		"sail-opposite-tacks": "Barche a vela, vento da lati diversi",
+		"sail-same-tack": "Barche a vela, vento dallo stesso lato",
+		"power-vs-sail": "Unità a motore e barca a vela"
+	},
+	"explanations": {
+		"head-on": "Due unità a motore vanno una verso l'altra. Entrambe accostano a dritta, per tempo e in modo deciso, e si incrociano lato sinistro (lijevi bok) contro lato sinistro.",
+		"crossing": "L'altra unità è alla tua dritta (desna strana), quindi devi lasciare libera la rotta tu. Accosta a dritta e passa a poppa dell'altra unità, mai a prua.",
+		"crossing-stand-on": "L'altra unità è alla tua sinistra, quindi è lei a dover lasciare libera la rotta. Tu mantieni rotta e velocità e la tieni d'occhio. Se non reagisce, emetti cinque suoni brevi e, se serve, evita l'abbordaggio con una manovra tua.",
+		"overtaking": "Chi sorpassa (pretječe) deve lasciare libera la rotta, anche quando l'altra unità è una barca a vela. Sorpassi quando ti avvicini dal settore del suo fanale di poppa, a più di 22,5° a poppavia del traverso (poprečnica).",
+		"sail-opposite-tacks": "Le barche a vela ricevono il vento da lati diversi. Lascia libera la rotta quella che riceve il vento da sinistra.",
+		"sail-same-tack": "Entrambe ricevono il vento dallo stesso lato. Lascia libera la rotta quella sopravvento (privjetrina), più vicina al vento. Quella sottovento (zavjetrina) mantiene rotta e velocità.",
+		"power-vs-sail": "L'unità a motore lascia libera la rotta a una barca a vela che naviga a vela. La barca a vela però la lascia libera alle unità intente alla pesca, a quelle che non possono governare e a quelle con manovrabilità limitata."
+	},
+	"scene": {
+		"hiddenLabel": "Due unità su rotte che si incrociano",
+		"label": "{title}. {explanation}",
+		"wind": "vento",
+		"otherVessel": "altra unità",
+		"you": "Tu",
+		"legend": "La linea tratteggiata è il percorso.",
+		"legendRoles": " Cerchio arancione: l'unità che lascia libera la rotta. Regola: {rule}."
+	},
+	"roles": {
+		"giveWay": "dà precedenza",
+		"standOn": "mantiene rotta"
+	},
+	"bearing": {
+		"pickerLabel": "Cosa succede",
+		"hiddenLabel": "Due unità e il rilevamento dell'altra unità",
+		"reading": "rilevamento: {value}°",
+		"options": {
+			"risk": "Resta costante",
+			"ahead": "Passa a prua",
+			"astern": "Passa a poppa"
+		},
+		"verdicts": {
+			"risk": "Il rilevamento dell'altra unità non cambia: c'è rischio di abbordaggio. Agisci per tempo.",
+			"ahead": "Il rilevamento si sposta verso prua: l'altra unità passerà davanti alla tua prua.",
+			"astern": "Il rilevamento si sposta verso poppa: l'altra unità passerà dietro la tua poppa."
+		}
+	},
+	"channel": {
+		"hiddenLabel": "Canale stretto con una nave grande al centro del canale.",
+		"label": "Canale stretto: la barca naviga lungo il bordo destro, la nave grande al centro del canale.",
+		"largeShip": "nave grande",
+		"you": "Tu",
+		"explanation": "In un canale stretto (uski kanal) tieniti sul bordo destro. Una barca non deve intralciare una nave grande che può navigare solo al centro del canale. Il sorpasso si annuncia con segnali sonori e si aspetta l'assenso."
+	}
+}

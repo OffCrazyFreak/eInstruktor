@@ -194,9 +194,9 @@ const lessons: ILesson[] = [
 				caption: "Die vier Kardinalzeichen",
 				columns: ["Zeichen", "Kegel oben", "Farben von oben"],
 				rows: [
-					["Norden (N)", "beide Spitze oben", "Schwarz über Gelb"],
+					["Norden (N)", "beide Spitzen oben", "Schwarz über Gelb"],
 					["Osten (E)", "Basis an Basis", "Schwarz, gelbes Band, Schwarz"],
-					["Süden (S)", "beide Spitze unten", "Gelb über Schwarz"],
+					["Süden (S)", "beide Spitzen unten", "Gelb über Schwarz"],
 					["Westen (W)", "Spitze an Spitze", "Gelb, schwarzes Band, Gelb"],
 				],
 			},
@@ -372,7 +372,7 @@ const lessons: ILesson[] = [
 						"Blitz: Licht kürzer als Dunkelheit, weniger als 50 pro Minute",
 					],
 					["Fl(4)", "eine Gruppe von vier Blitzen"],
-					["LFl (HHI: DBl)", "langer Blitz (Blink), mindestens 2 s"],
+					["LFl (HHI: DBl)", "langer Blitz, mindestens 2 s"],
 					["Oc (HHI: Pk)", "unterbrochen: Licht länger als Dunkelheit"],
 					["Iso (HHI: Izo)", "Gleichtakt: Licht und Dunkelheit gleich lang"],
 					[

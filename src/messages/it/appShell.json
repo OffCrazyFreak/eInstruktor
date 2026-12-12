@@ -1,0 +1,68 @@
+{
+	"nav": {
+		"home": "Home",
+		"learn": "Studio",
+		"practice": "Esercizi",
+		"exam": "Esame",
+		"progress": "Progressi"
+	},
+	"learnLinks": {
+		"glossary": "Glossario"
+	},
+	"practiceLinks": {
+		"byArea": "Per area",
+		"mixed": "Tutto mescolato",
+		"dueToday": "Da ripassare oggi",
+		"wrongAnswers": "Risposte sbagliate",
+		"weakAreas": "Aree deboli",
+		"bookmarked": "Domande segnate",
+		"oralExam": "Esame orale"
+	},
+	"accountMenu": {
+		"account": "Account",
+		"signOut": "Esci",
+		"triggerLabel": "Account: {name}"
+	},
+	"notFound": {
+		"title": "Questa pagina non esiste",
+		"description": "Forse la lezione è stata spostata o l'indirizzo è sbagliato. Tutte le lezioni sono in un unico posto.",
+		"lessonsLink": "Vai alle lezioni"
+	},
+	"categoryName": "Categoria {level}",
+	"levelChip": {
+		"change": "Livello {level}, cambia",
+		"level": "Livello {level}",
+		"choose": "Scegli il livello"
+	},
+	"levelForm": {
+		"category": "Categoria",
+		"recommended": "CONSIGLIATA",
+		"detail": {
+			"A": "Da 15 anni. Barca fino a 7 m e 15 kW, fino a 6 NM dalla costa.",
+			"B": "Da 16 anni. Barche fino a 15 m e yacht fino a 18 m, fino a 12 NM. Comprende anche tutto ciò che è in A."
+		},
+		"examDate": "Data dell'esame",
+		"examDateHint": "Se la conosci già, contiamo quanti giorni mancano.",
+		"passed": "Esame superato",
+		"passedHint": "Ferma il conto alla rovescia verso l'esame e il conteggio dei giorni di studio."
+	},
+	"levelSheet": {
+		"title": "Per quale categoria studi?",
+		"description": "Lezioni, domande e valutazione della preparazione seguono la categoria che scegli. Puoi cambiarla quando vuoi."
+	},
+	"sidebar": {
+		"saveProgress": "Salva i progressi nell'account",
+		"chooseCategory": "Scegli la categoria",
+		"changeCategory": "Cambia categoria",
+		"whichCategory": "Per quale studi?",
+		"openSection": "Apri: {label}",
+		"closeSection": "Chiudi: {label}"
+	},
+	"theme": {
+		"title": "Aspetto",
+		"hint": "«Sistema» segue l'impostazione del tuo dispositivo.",
+		"light": "Chiaro",
+		"auto": "Sistema",
+		"dark": "Scuro"
+	}
+}

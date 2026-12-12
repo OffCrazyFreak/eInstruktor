@@ -15,7 +15,7 @@ const lessons: ILesson[] = [
 				type: "text",
 				level: "B",
 				markdown:
-					"The rules for sailing come from the **Maritime Code (Pomorski zakonik)** and the ordinances that elaborate on it.\n\nTwo ordinances matter for boats today:\n\n- **Pravilnik o brodicama, čamcima i jahtama** (Ordinance on Boats, Small Craft and Yachts; NN 13/20, amended by NN 52/20): since 1 February 2020 it has applied to technical rules, areas of navigation (područja plovidbe), registration, surveys and equipment.\n- **The old Pravilnik o brodicama i jahtama** (Ordinance on Boats and Yachts; NN 27/05 and amendments): the part on crew still applies, that is categories A, B and C and the conditions and programmes of the exams. That part applies until a new regulation on qualifications is adopted.",
+					"The rules for sailing come from the **Maritime Code (Pomorski zakonik)** and the ordinances that elaborate on it.\n\nTwo ordinances matter for boats today:\n\n- **Pravilnik o brodicama, čamcima i jahtama** (Ordinance on Boats, Small Craft and Yachts; NN 13/20, amended by NN 52/20): since 1 February 2020 it has applied to technical rules, areas of navigation (područja plovidbe), registration, surveys and equipment.\n- **The old Pravilnik o brodicama i jahtama** (Ordinance on Boats and Yachts; NN 27/05 and amendments): the part on crew still applies, that is categories A, B and C and the conditions and programmes of the exams. That part applies until a new regulation on qualifications is adopted.\n\nIn that ordinance a **čamac** (small craft) is a registered vessel for inland waters, for example rivers and lakes (Art. 4), and at sea boat (brodica) and yacht (jahta) apply. In everyday speech and in the lights rules, čamac also means a rowing boat or a ship's boat.",
 			},
 			{
 				type: "text",
@@ -365,17 +365,14 @@ const lessons: ILesson[] = [
 				caption: "Three kinds of survey",
 				columns: ["Survey", "When"],
 				rows: [
-					[
-						"Initial survey (osnovni pregled)",
-						"before the first registration, after a rebuild and after a change of purpose",
-					],
+					["Initial survey (osnovni pregled)", "before registration"],
 					[
 						"Regular survey (redovni pregled)",
 						"at prescribed intervals, depending on the purpose, length and age of the boat",
 					],
 					[
 						"Extraordinary survey (izvanredni pregled)",
-						"after an accident, a major repair or modification, a change of purpose or area, when a regular survey has been postponed or there is doubt about safety",
+						"after an accident, a major repair or modification, a change from personal to commercial use or of area, when a regular survey has been postponed or there is doubt about safety",
 					],
 				],
 			},
@@ -398,10 +395,10 @@ const lessons: ILesson[] = [
 			{ type: "check", level: "B", questionId: "propisi-026" },
 		],
 		cheatSheet: [
-			"Initial: before registration, after a rebuild or a change of purpose.",
+			"Initial: before registration.",
 			"Regular: commercial and public boats every 2 years, personal boats (larger than 7 m or 15 kW, with at least one of: toilet, enclosed galley with gas, design for several days, engine below deck, built-in petrol tank) every 5.",
 			"Boats older than 20 years: every regular survey out of the water.",
-			"Extraordinary: after an accident, modification or change of purpose.",
+			"Extraordinary: after an accident, modification or a change to commercial use.",
 			"Yachts are surveyed by the HRB.",
 		],
 		source: "original",
@@ -531,13 +528,13 @@ const lessons: ILesson[] = [
 				type: "warning",
 				level: "B",
 				markdown:
-					"A **diver** on the surface tows a **yellow or orange marker balloon (balon)** with a diameter of at least 30 cm. When you see it, slow down and go around it in a wide arc: the diver is somewhere below, not necessarily right under the balloon.",
+					"A **diver** on the surface tows a **yellow or orange marker balloon (balon)** with a diameter of at least 30 cm (NN 72/21, Art. 51). When you see it, slow down and go around it in a wide arc: the diver is somewhere below, not necessarily right under the balloon.",
 			},
 			{
 				type: "text",
 				level: "B",
 				markdown:
-					"**Divers and flags:** a recreational diver marks the diving spot with a buoy of **orange or red** colour, with a diameter of at least 30 cm, or with a diving flag (an orange rectangle with a white diagonal, or flag **A** (zastava A) of the signal code). At night the buoy has a flashing light visible for at least 300 m.\n\nKeep at least **50 m** away from a diving mark (NN 52/25, Art. 49(12)). A vessel engaged in diving operations shows a rigid flag **A** at least 1 m high (Art. 30(5)).",
+					"**Divers and flags:** a recreational diver marks the diving spot with a buoy of **orange or red** colour, with a diameter of at least 30 cm, or with a diving flag (an orange rectangle with a white diagonal, or flag **A** (zastava A) of the signal code; NN 47/99, Art. 4). At night the buoy has a flashing light visible for at least 300 m.\n\nKeep at least **50 m** away from a diving mark (NN 52/25, Art. 49(12)). A vessel engaged in diving operations shows a rigid flag **A** at least 1 m high (Art. 30(5)).",
 			},
 			{
 				type: "source-note",

@@ -1,54 +1,44 @@
-import { useRouter } from "@tanstack/react-router";
-import { useEffect } from "react";
-import { setViewerStatus, track } from "@/lib/analytics/track";
+import { useEffect, useState } from "react";
+import { ANALYTICS_CHOICE_EVENT, canTrackHere } from "@/lib/analytics/gate";
+import { setSignedIn, startPostHog } from "@/lib/analytics/start-posthog";
 import useAuthStatus from "@/lib/auth/use-auth-status";
-import { stripLocale } from "@/lib/i18n/locales";
-import useAppLocale from "@/lib/i18n/use-app-locale";
 
-function referrerHost(): string | undefined {
-	try {
-		const host = document.referrer ? new URL(document.referrer).host : "";
-
-		return host && host !== window.location.host ? host : undefined;
-	} catch {
-		return undefined;
-	}
-}
-
-function device(): "mobile" | "desktop" {
-	return window.matchMedia("(max-width: 767px)").matches ? "mobile" : "desktop";
-}
-
-/** Tells the analytics layer who is looking and reports page views. It renders nothing. */
+/** Starts PostHog on the real site and tells it whether the visitor has an account. It renders nothing. */
 export default function AnalyticsBridge() {
-	const router = useRouter();
 	const { viewer } = useAuthStatus();
-	const locale = useAppLocale();
+	// Read after mount, because the browser's choice and Global Privacy Control are unknown on the server.
+	const [allowed, setAllowed] = useState(false);
 
+	// Turning counting on, here or in another tab, must start PostHog through the same session-aware path.
 	useEffect(() => {
-		setViewerStatus(viewer.status);
-	}, [viewer.status]);
+		function handleChoice() {
+			setAllowed(canTrackHere());
+		}
 
+		handleChoice();
+
+		window.addEventListener(ANALYTICS_CHOICE_EVENT, handleChoice);
+		window.addEventListener("storage", handleChoice);
+
+		return () => {
+			window.removeEventListener(ANALYTICS_CHOICE_EVENT, handleChoice);
+			window.removeEventListener("storage", handleChoice);
+		};
+	}, []);
+
+	// PostHog starts once the session is known, so a signed-in learner's first page view is not counted as anonymous.
 	useEffect(() => {
-		// A hydrated first load does not emit onResolved, so the first page view is sent here.
-		track("page_view", {
-			path: stripLocale(window.location.pathname),
-			locale,
-			referrer_host: referrerHost(),
-			device: device(),
-		});
+		if (viewer.status === "loading") {
+			return;
+		}
 
-		return router.subscribe("onResolved", ({ toLocation, pathChanged }) => {
-			// The route path only: search strings (the exam moves between questions with one) never leave the browser.
-			if (pathChanged) {
-				track("page_view", {
-					path: toLocation.pathname,
-					locale,
-					device: device(),
-				});
-			}
-		});
-	}, [router, locale]);
+		setSignedIn(viewer.status === "signed-in");
+
+		if (allowed) {
+			// A failed SDK download (an ad blocker, a dropped connection) must never reach the page.
+			startPostHog().catch(() => undefined);
+		}
+	}, [viewer.status, allowed]);
 
 	return null;
 }

@@ -1,18 +1,22 @@
-import type { Locale } from "@/lib/i18n/locales";
-
-/** Every event the app can measure, with the only properties it may carry: no ids, answers, names or dates that point to a person. */
+/**
+ * Every event the app sends by name, with the only properties it may carry: nothing that points to a person (no ids, names, emails or dates).
+ * PostHog adds page views, clicks, page leaves and web vitals on its own, and every event gets path, locale and signed_in.
+ */
 export interface IAnalyticsEvents {
-	page_view: {
-		/** The path without the language prefix, so a page counts once whichever language it was read in. */
-		path: string;
-		locale: Locale;
-		referrer_host?: string;
-		device: "mobile" | "desktop";
-	};
 	lesson_completed: { lesson_slug: string; is_intro: boolean };
 	practice_finished: { total: number; correct: number };
 	exam_started: { level: "A" | "B" };
-	exam_submitted: { ended_by_clock: boolean };
+	exam_submitted: {
+		level: "A" | "B";
+		passed: boolean;
+		correct: number;
+		total: number;
+		answered: number;
+		ended_by_clock: boolean;
+	};
+	sign_in_started: { provider: "google" };
+	install_prompt_answered: { outcome: "accepted" | "dismissed" };
+	app_installed: Record<string, never>;
 }
 
 export type AnalyticsEventName = keyof IAnalyticsEvents;

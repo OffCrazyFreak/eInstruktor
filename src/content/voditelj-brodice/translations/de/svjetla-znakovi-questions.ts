@@ -484,7 +484,7 @@ const questions: IQuestion[] = [
 		level: "common",
 		type: "single",
 		prompt:
-			"Was muss ein 4 m langes Ruderboot haben, wenn es nachts auf dem Wasser ist?",
+			"Was muss ein 4 m langes Ruderboot haben, wenn es nachts auf dem Wasser ist und keine Lichter eines Segelfahrzeugs zeigt?",
 		options: [
 			{
 				id: "a",
@@ -500,7 +500,7 @@ const questions: IQuestion[] = [
 			},
 		],
 		explanation:
-			"Ein kleines Ruderboot braucht keine festen Lichter, muss aber eine weiße Laterne bereithalten. Mach sie rechtzeitig an, damit es nicht zu einem Zusammenstoß kommt.",
+			"Ein Ruderboot darf die Lichter eines Segelfahrzeugs führen. Tut es das nicht, muss es eine weiße Laterne bereithalten. Mach sie rechtzeitig an, damit es nicht zu einem Zusammenstoß kommt.",
 		ruleRef: "KVR (COLREG), Regel 25",
 		difficulty: 1,
 		source: "original",
@@ -639,7 +639,7 @@ const questions: IQuestion[] = [
 		],
 		explanation:
 			"Ein fischender Trawler (koćar) zeigt grün über weiß. Wenn er Fahrt durchs Wasser macht, führt er zusätzlich Seitenlichter (bočna svjetla) und ein Hecklicht (krmeno svjetlo).",
-		ruleRef: "KVR (COLREG), Regel 26",
+		ruleRef: "NN 52/25, Art. 29 Abs. 2 (KVR/COLREG, Regel 26)",
 		difficulty: 2,
 		source: "original",
 	},
@@ -663,7 +663,7 @@ const questions: IQuestion[] = [
 		],
 		explanation:
 			"Rot über weiß führt ein Fahrzeug, das fischt, aber nicht trawlt, zum Beispiel mit Stellnetzen oder Langleinen. Die umgekehrte Reihenfolge, weiß über rot, hat das Lotsenfahrzeug.",
-		ruleRef: "KVR (COLREG), Regel 26",
+		ruleRef: "NN 52/25, Art. 29 Abs. 3 (KVR/COLREG, Regel 26)",
 		difficulty: 2,
 		source: "original",
 	},
@@ -889,8 +889,8 @@ const questions: IQuestion[] = [
 			{ id: "d", text: "Das Fahrzeug liegt vor Anker", correct: false },
 		],
 		explanation:
-			"Zwei Kegel (stošci), Spitze an Spitze (die Form eines Stundenglases, pješčani sat), sind das Zeichen für Fischerei. Ein Fahrzeug unter 20 m darf stattdessen einen Korb zeigen.",
-		ruleRef: "KVR (COLREG), Regel 26",
+			"Zwei Kegel (stošci), Spitze an Spitze (die Form eines Stundenglases, pješčani sat), sind das Zeichen für Fischerei.",
+		ruleRef: "NN 52/25, Art. 29 Abs. 2 und 3 (KVR/COLREG, Regel 26)",
 		difficulty: 2,
 		source: "original",
 	},

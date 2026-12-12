@@ -54,6 +54,12 @@ const lesson: ILesson = {
 				"**Predmet:** Prijava ispita za voditelja brodice kategorije B\n\nPoštovani,\n\nželim prijaviti ispit za voditelja brodice kategorije B.\n\nMolim Vas informaciju o prvim slobodnim terminima, potrebnoj dokumentaciji i podacima za uplatu pristojbe.\n\nLijep pozdrav,\nIme i prezime\nBroj mobitela",
 		},
 		{
+			type: "text",
+			level: "common",
+			markdown:
+				"Ako ne znaš hrvatski, piši na engleskom i u poruci pitaj na kojem jeziku možeš polagati.",
+		},
+		{
 			type: "remember",
 			level: "common",
 			title: "Dokumenti koje obično traže",

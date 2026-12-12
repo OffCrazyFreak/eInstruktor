@@ -14,7 +14,7 @@ const lessons: ILesson[] = [
 				type: "text",
 				level: "common",
 				markdown:
-					"Die Regeln zur Verhütung von Zusammenstößen auf See (KVR, international COLREG) gelten für alle Fahrzeuge auf See, vom Tretboot bis zum Tanker. Bevor sich die Frage stellt, wer Vorrang hat, gelten drei Grundpflichten: **halte Ausguck** (osmatranje), **fahre mit sicherer Geschwindigkeit** (sigurna brzina) und **beurteile, ob Kollisionsgefahr besteht** (rizik sudara).",
+					"Die Regeln zur Verhütung von Zusammenstößen auf See (KVR, COLREG) gelten für alle Fahrzeuge auf See, vom Tretboot bis zum Tanker. Bevor sich die Frage stellt, wer Vorrang hat, gelten drei Grundpflichten: **halte Ausguck** (osmatranje), **fahre mit sicherer Geschwindigkeit** (sigurna brzina) und **beurteile, ob Kollisionsgefahr besteht** (rizik sudara).",
 			},
 			{
 				type: "text",

@@ -1,3 +1,4 @@
+import * as Sentry from "@sentry/tanstackstart-react";
 import { Component, type ErrorInfo, type ReactNode } from "react";
 
 interface IVisualErrorBoundaryProps {
@@ -22,6 +23,10 @@ export default class VisualErrorBoundary extends Component<
 
 	componentDidCatch(error: Error, info: ErrorInfo) {
 		console.error("Visual failed to render", error, info.componentStack);
+		// The fallback hides the failure from the visitor, so this is the only place it can be seen.
+		Sentry.captureException(error, {
+			contexts: { react: { componentStack: info.componentStack } },
+		});
 	}
 
 	render() {

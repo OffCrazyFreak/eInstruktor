@@ -1,0 +1,12 @@
+{
+	"title": "Pretraži",
+	"shortcut": "Ctrl K",
+	"description": "Traži po lekcijama i pojmovima.",
+	"placeholder": "Lekcija ili pojam",
+	"hint": "Upiši riječ, na primjer sidro, bura ili kardinalna oznaka.",
+	"empty": "Nema rezultata za „{query}“. Pokušaj s kraćom ili drugom riječi.",
+	"count": "{count, plural, one {# rezultat} few {# rezultata} other {# rezultata}}",
+	"terms": "Pojmovi",
+	"lessons": "Lekcije",
+	"allTerms": "Svi pojmovi u pojmovniku"
+}

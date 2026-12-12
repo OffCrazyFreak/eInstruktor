@@ -17,19 +17,21 @@ import { Route as AppAuthedRouteImport } from './routes/_app/_authed'
 import { Route as AppNapredakRouteImport } from './routes/_app/napredak'
 import { Route as AppPocetnaRouteImport } from './routes/_app/pocetna'
 import { Route as SiteIndexRouteImport } from './routes/_site/index'
-import { Route as SitePrivatnostRouteImport } from './routes/_site/privatnost'
-import { Route as SiteUvjetiRouteImport } from './routes/_site/uvjeti'
+import { Route as SitePravilaPrivatnostiRouteImport } from './routes/_site/pravila-privatnosti'
+import { Route as SiteUvjetiKoristenjaRouteImport } from './routes/_site/uvjeti-koristenja'
 import { Route as SiteVizualiRouteImport } from './routes/_site/vizuali'
 import { Route as AppAuthedRacunRouteImport } from './routes/_app/_authed/racun'
 import { Route as AppIspitIndexRouteImport } from './routes/_app/ispit/index'
 import { Route as AppIspitSessionIdRouteImport } from './routes/_app/ispit/$sessionId'
 import { Route as AppIspitPovijestRouteImport } from './routes/_app/ispit/povijest'
 import { Route as AppUcenjeIndexRouteImport } from './routes/_app/ucenje/index'
+import { Route as AppUcenjePojmovnikRouteImport } from './routes/_app/ucenje/pojmovnik'
 import { Route as AppVjezbaIndexRouteImport } from './routes/_app/vjezba/index'
 import { Route as AppVjezbaSerijaRouteImport } from './routes/_app/vjezba/serija'
 import { Route as SitePitanjaIndexRouteImport } from './routes/_site/pitanja/index'
 import { Route as SitePitanjaAreaRouteImport } from './routes/_site/pitanja/$area'
 import { Route as ApiAuthSplatRouteImport } from './routes/api/auth/$'
+import { Route as ApiRemindersRunRouteImport } from './routes/api/reminders/run'
 import { Route as AppIspitRezultatSessionIdRouteImport } from './routes/_app/ispit/rezultat/$sessionId'
 import { Route as AppUcenjeAreaIndexRouteImport } from './routes/_app/ucenje/$area/index'
 import { Route as AppUcenjeAreaLessonRouteImport } from './routes/_app/ucenje/$area/$lesson'
@@ -73,14 +75,14 @@ const SiteIndexRoute = SiteIndexRouteImport.update({
   path: '/',
   getParentRoute: () => SiteRoute,
 } as any)
-const SitePrivatnostRoute = SitePrivatnostRouteImport.update({
-  id: '/privatnost',
-  path: '/privatnost',
+const SitePravilaPrivatnostiRoute = SitePravilaPrivatnostiRouteImport.update({
+  id: '/pravila-privatnosti',
+  path: '/pravila-privatnosti',
   getParentRoute: () => SiteRoute,
 } as any)
-const SiteUvjetiRoute = SiteUvjetiRouteImport.update({
-  id: '/uvjeti',
-  path: '/uvjeti',
+const SiteUvjetiKoristenjaRoute = SiteUvjetiKoristenjaRouteImport.update({
+  id: '/uvjeti-koristenja',
+  path: '/uvjeti-koristenja',
   getParentRoute: () => SiteRoute,
 } as any)
 const SiteVizualiRoute = SiteVizualiRouteImport.update({
@@ -113,6 +115,11 @@ const AppUcenjeIndexRoute = AppUcenjeIndexRouteImport.update({
   path: '/ucenje/',
   getParentRoute: () => AppRoute,
 } as any)
+const AppUcenjePojmovnikRoute = AppUcenjePojmovnikRouteImport.update({
+  id: '/ucenje/pojmovnik',
+  path: '/ucenje/pojmovnik',
+  getParentRoute: () => AppRoute,
+} as any)
 const AppVjezbaIndexRoute = AppVjezbaIndexRouteImport.update({
   id: '/vjezba/',
   path: '/vjezba/',
@@ -136,6 +143,11 @@ const SitePitanjaAreaRoute = SitePitanjaAreaRouteImport.update({
 const ApiAuthSplatRoute = ApiAuthSplatRouteImport.update({
   id: '/api/auth/$',
   path: '/api/auth/$',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ApiRemindersRunRoute = ApiRemindersRunRouteImport.update({
+  id: '/api/reminders/run',
+  path: '/api/reminders/run',
   getParentRoute: () => rootRouteImport,
 } as any)
 const AppIspitRezultatSessionIdRoute =
@@ -171,15 +183,17 @@ export interface FileRoutesByFullPath {
   '/sitemap.xml': typeof SitemapDotxmlRoute
   '/napredak': typeof AppNapredakRoute
   '/pocetna': typeof AppPocetnaRoute
-  '/privatnost': typeof SitePrivatnostRoute
-  '/uvjeti': typeof SiteUvjetiRoute
+  '/pravila-privatnosti': typeof SitePravilaPrivatnostiRoute
+  '/uvjeti-koristenja': typeof SiteUvjetiKoristenjaRoute
   '/vizuali': typeof SiteVizualiRoute
   '/racun': typeof AppAuthedRacunRoute
   '/ispit/$sessionId': typeof AppIspitSessionIdRoute
   '/ispit/povijest': typeof AppIspitPovijestRoute
+  '/ucenje/pojmovnik': typeof AppUcenjePojmovnikRoute
   '/vjezba/serija': typeof AppVjezbaSerijaRoute
   '/pitanja/$area': typeof SitePitanjaAreaRoute
   '/api/auth/$': typeof ApiAuthSplatRoute
+  '/api/reminders/run': typeof ApiRemindersRunRoute
   '/ispit/': typeof AppIspitIndexRoute
   '/ucenje/': typeof AppUcenjeIndexRoute
   '/vjezba/': typeof AppVjezbaIndexRoute
@@ -196,15 +210,17 @@ export interface FileRoutesByTo {
   '/sitemap.xml': typeof SitemapDotxmlRoute
   '/napredak': typeof AppNapredakRoute
   '/pocetna': typeof AppPocetnaRoute
-  '/privatnost': typeof SitePrivatnostRoute
-  '/uvjeti': typeof SiteUvjetiRoute
+  '/pravila-privatnosti': typeof SitePravilaPrivatnostiRoute
+  '/uvjeti-koristenja': typeof SiteUvjetiKoristenjaRoute
   '/vizuali': typeof SiteVizualiRoute
   '/racun': typeof AppAuthedRacunRoute
   '/ispit/$sessionId': typeof AppIspitSessionIdRoute
   '/ispit/povijest': typeof AppIspitPovijestRoute
+  '/ucenje/pojmovnik': typeof AppUcenjePojmovnikRoute
   '/vjezba/serija': typeof AppVjezbaSerijaRoute
   '/pitanja/$area': typeof SitePitanjaAreaRoute
   '/api/auth/$': typeof ApiAuthSplatRoute
+  '/api/reminders/run': typeof ApiRemindersRunRoute
   '/ispit': typeof AppIspitIndexRoute
   '/ucenje': typeof AppUcenjeIndexRoute
   '/vjezba': typeof AppVjezbaIndexRoute
@@ -224,16 +240,18 @@ export interface FileRoutesById {
   '/_app/_authed': typeof AppAuthedRouteWithChildren
   '/_app/napredak': typeof AppNapredakRoute
   '/_app/pocetna': typeof AppPocetnaRoute
-  '/_site/privatnost': typeof SitePrivatnostRoute
-  '/_site/uvjeti': typeof SiteUvjetiRoute
+  '/_site/pravila-privatnosti': typeof SitePravilaPrivatnostiRoute
+  '/_site/uvjeti-koristenja': typeof SiteUvjetiKoristenjaRoute
   '/_site/vizuali': typeof SiteVizualiRoute
   '/_site/': typeof SiteIndexRoute
   '/_app/_authed/racun': typeof AppAuthedRacunRoute
   '/_app/ispit/$sessionId': typeof AppIspitSessionIdRoute
   '/_app/ispit/povijest': typeof AppIspitPovijestRoute
+  '/_app/ucenje/pojmovnik': typeof AppUcenjePojmovnikRoute
   '/_app/vjezba/serija': typeof AppVjezbaSerijaRoute
   '/_site/pitanja/$area': typeof SitePitanjaAreaRoute
   '/api/auth/$': typeof ApiAuthSplatRoute
+  '/api/reminders/run': typeof ApiRemindersRunRoute
   '/_app/ispit/': typeof AppIspitIndexRoute
   '/_app/ucenje/': typeof AppUcenjeIndexRoute
   '/_app/vjezba/': typeof AppVjezbaIndexRoute
@@ -252,15 +270,17 @@ export interface FileRouteTypes {
     | '/sitemap.xml'
     | '/napredak'
     | '/pocetna'
-    | '/privatnost'
-    | '/uvjeti'
+    | '/pravila-privatnosti'
+    | '/uvjeti-koristenja'
     | '/vizuali'
     | '/racun'
     | '/ispit/$sessionId'
     | '/ispit/povijest'
+    | '/ucenje/pojmovnik'
     | '/vjezba/serija'
     | '/pitanja/$area'
     | '/api/auth/$'
+    | '/api/reminders/run'
     | '/ispit/'
     | '/ucenje/'
     | '/vjezba/'
@@ -277,15 +297,17 @@ export interface FileRouteTypes {
     | '/sitemap.xml'
     | '/napredak'
     | '/pocetna'
-    | '/privatnost'
-    | '/uvjeti'
+    | '/pravila-privatnosti'
+    | '/uvjeti-koristenja'
     | '/vizuali'
     | '/racun'
     | '/ispit/$sessionId'
     | '/ispit/povijest'
+    | '/ucenje/pojmovnik'
     | '/vjezba/serija'
     | '/pitanja/$area'
     | '/api/auth/$'
+    | '/api/reminders/run'
     | '/ispit'
     | '/ucenje'
     | '/vjezba'
@@ -304,16 +326,18 @@ export interface FileRouteTypes {
     | '/_app/_authed'
     | '/_app/napredak'
     | '/_app/pocetna'
-    | '/_site/privatnost'
-    | '/_site/uvjeti'
+    | '/_site/pravila-privatnosti'
+    | '/_site/uvjeti-koristenja'
     | '/_site/vizuali'
     | '/_site/'
     | '/_app/_authed/racun'
     | '/_app/ispit/$sessionId'
     | '/_app/ispit/povijest'
+    | '/_app/ucenje/pojmovnik'
     | '/_app/vjezba/serija'
     | '/_site/pitanja/$area'
     | '/api/auth/$'
+    | '/api/reminders/run'
     | '/_app/ispit/'
     | '/_app/ucenje/'
     | '/_app/vjezba/'
@@ -331,6 +355,7 @@ export interface RootRouteChildren {
   OfflineRoute: typeof OfflineRoute
   SitemapDotxmlRoute: typeof SitemapDotxmlRoute
   ApiAuthSplatRoute: typeof ApiAuthSplatRoute
+  ApiRemindersRunRoute: typeof ApiRemindersRunRoute
 }
 
 declare module '@tanstack/react-router' {
@@ -391,18 +416,18 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof SiteIndexRouteImport
       parentRoute: typeof SiteRoute
     }
-    '/_site/privatnost': {
-      id: '/_site/privatnost'
-      path: '/privatnost'
-      fullPath: '/privatnost'
-      preLoaderRoute: typeof SitePrivatnostRouteImport
+    '/_site/pravila-privatnosti': {
+      id: '/_site/pravila-privatnosti'
+      path: '/pravila-privatnosti'
+      fullPath: '/pravila-privatnosti'
+      preLoaderRoute: typeof SitePravilaPrivatnostiRouteImport
       parentRoute: typeof SiteRoute
     }
-    '/_site/uvjeti': {
-      id: '/_site/uvjeti'
-      path: '/uvjeti'
-      fullPath: '/uvjeti'
-      preLoaderRoute: typeof SiteUvjetiRouteImport
+    '/_site/uvjeti-koristenja': {
+      id: '/_site/uvjeti-koristenja'
+      path: '/uvjeti-koristenja'
+      fullPath: '/uvjeti-koristenja'
+      preLoaderRoute: typeof SiteUvjetiKoristenjaRouteImport
       parentRoute: typeof SiteRoute
     }
     '/_site/vizuali': {
@@ -447,6 +472,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof AppUcenjeIndexRouteImport
       parentRoute: typeof AppRoute
     }
+    '/_app/ucenje/pojmovnik': {
+      id: '/_app/ucenje/pojmovnik'
+      path: '/ucenje/pojmovnik'
+      fullPath: '/ucenje/pojmovnik'
+      preLoaderRoute: typeof AppUcenjePojmovnikRouteImport
+      parentRoute: typeof AppRoute
+    }
     '/_app/vjezba/': {
       id: '/_app/vjezba/'
       path: '/vjezba'
@@ -480,6 +512,13 @@ declare module '@tanstack/react-router' {
       path: '/api/auth/$'
       fullPath: '/api/auth/$'
       preLoaderRoute: typeof ApiAuthSplatRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/api/reminders/run': {
+      id: '/api/reminders/run'
+      path: '/api/reminders/run'
+      fullPath: '/api/reminders/run'
+      preLoaderRoute: typeof ApiRemindersRunRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/_app/ispit/rezultat/$sessionId': {
@@ -538,6 +577,7 @@ interface AppRouteChildren {
   AppPocetnaRoute: typeof AppPocetnaRoute
   AppIspitSessionIdRoute: typeof AppIspitSessionIdRoute
   AppIspitPovijestRoute: typeof AppIspitPovijestRoute
+  AppUcenjePojmovnikRoute: typeof AppUcenjePojmovnikRoute
   AppVjezbaSerijaRoute: typeof AppVjezbaSerijaRoute
   AppIspitIndexRoute: typeof AppIspitIndexRoute
   AppUcenjeIndexRoute: typeof AppUcenjeIndexRoute
@@ -555,6 +595,7 @@ const AppRouteChildren: AppRouteChildren = {
   AppPocetnaRoute: AppPocetnaRoute,
   AppIspitSessionIdRoute: AppIspitSessionIdRoute,
   AppIspitPovijestRoute: AppIspitPovijestRoute,
+  AppUcenjePojmovnikRoute: AppUcenjePojmovnikRoute,
   AppVjezbaSerijaRoute: AppVjezbaSerijaRoute,
   AppIspitIndexRoute: AppIspitIndexRoute,
   AppUcenjeIndexRoute: AppUcenjeIndexRoute,
@@ -569,8 +610,8 @@ const AppRouteChildren: AppRouteChildren = {
 const AppRouteWithChildren = AppRoute._addFileChildren(AppRouteChildren)
 
 interface SiteRouteChildren {
-  SitePrivatnostRoute: typeof SitePrivatnostRoute
-  SiteUvjetiRoute: typeof SiteUvjetiRoute
+  SitePravilaPrivatnostiRoute: typeof SitePravilaPrivatnostiRoute
+  SiteUvjetiKoristenjaRoute: typeof SiteUvjetiKoristenjaRoute
   SiteVizualiRoute: typeof SiteVizualiRoute
   SiteIndexRoute: typeof SiteIndexRoute
   SitePitanjaAreaRoute: typeof SitePitanjaAreaRoute
@@ -578,8 +619,8 @@ interface SiteRouteChildren {
 }
 
 const SiteRouteChildren: SiteRouteChildren = {
-  SitePrivatnostRoute: SitePrivatnostRoute,
-  SiteUvjetiRoute: SiteUvjetiRoute,
+  SitePravilaPrivatnostiRoute: SitePravilaPrivatnostiRoute,
+  SiteUvjetiKoristenjaRoute: SiteUvjetiKoristenjaRoute,
   SiteVizualiRoute: SiteVizualiRoute,
   SiteIndexRoute: SiteIndexRoute,
   SitePitanjaAreaRoute: SitePitanjaAreaRoute,
@@ -594,6 +635,7 @@ const rootRouteChildren: RootRouteChildren = {
   OfflineRoute: OfflineRoute,
   SitemapDotxmlRoute: SitemapDotxmlRoute,
   ApiAuthSplatRoute: ApiAuthSplatRoute,
+  ApiRemindersRunRoute: ApiRemindersRunRoute,
 }
 export const routeTree = rootRouteImport
   ._addFileChildren(rootRouteChildren)

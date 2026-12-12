@@ -134,7 +134,7 @@ const lessons: ILesson[] = [
 				type: "text",
 				level: "B",
 				markdown:
-					"**Snaga:** najveća dopuštena snaga brodske VHF postaje je **25 W**, a uređaj mora moći prijeći na **1 W**. Ručni uređaji obično imaju od 1 do 5 W. Malu snagu koristi za bliske razgovore (marina, susjedni brod), veliku za veće udaljenosti i za pogibelj, žurnost i sigurnost.\n\n**Domet** ovisi najviše o visini antene. Za brodicu se obično navodi 20 do 30 Nm.",
+					"**Snaga:** najveća dopuštena snaga brodske VHF postaje je **25 W**, a uređaj mora moći prijeći na **1 W**. Ručni uređaji obično imaju od 1 do 5 W. Malu snagu koristi za bliske razgovore (marina, susjedni brod), veliku za veće udaljenosti i za pogibelj, žurnost i sigurnost.\n\n**Domet** ovisi najviše o visini antene. Za brodicu se obično navodi 20 do 30 NM.",
 			},
 			{
 				type: "remember",

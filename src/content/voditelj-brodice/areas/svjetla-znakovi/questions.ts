@@ -440,7 +440,8 @@ const questions: IQuestion[] = [
 		lesson: "svjetla-jedrilica-i-vesla",
 		level: "common",
 		type: "single",
-		prompt: "Što mora imati čamac na vesla dug 4 m kad je vani noću?",
+		prompt:
+			"Što mora imati čamac na vesla dug 4 m kad je vani noću i ne pokazuje svjetla jedrilice?",
 		options: [
 			{
 				id: "a",
@@ -456,7 +457,7 @@ const questions: IQuestion[] = [
 			},
 		],
 		explanation:
-			"Mali čamac na vesla ne mora imati stalna svjetla, ali mora imati spremnu bijelu svjetiljku. Upali je na vrijeme da spriječi sudar.",
+			"Čamac na vesla smije nositi svjetla jedrilice. Ako ih nema, mora imati spremnu bijelu svjetiljku. Upali je na vrijeme da spriječi sudar.",
 		ruleRef: "COLREG, pravilo 25",
 		difficulty: 1,
 		source: "original",
@@ -587,7 +588,7 @@ const questions: IQuestion[] = [
 		],
 		explanation:
 			"Koćar nosi zeleno iznad bijelog. Kad se kreće kroz vodu, pali još bočna i krmeno svjetlo.",
-		ruleRef: "COLREG, pravilo 26",
+		ruleRef: "NN 52/25, čl. 29. st. 2. (COLREG, pravilo 26)",
 		difficulty: 2,
 		source: "original",
 	},
@@ -610,7 +611,7 @@ const questions: IQuestion[] = [
 		],
 		explanation:
 			"Crveno iznad bijelog nosi plovilo zauzeto ribolovom osim koćarenja, na primjer mrežama stajaćicama ili parangalom. Obrnuti redoslijed, bijelo iznad crvenog, ima peljar.",
-		ruleRef: "COLREG, pravilo 26",
+		ruleRef: "NN 52/25, čl. 29. st. 3. (COLREG, pravilo 26)",
 		difficulty: 2,
 		source: "original",
 	},
@@ -798,8 +799,8 @@ const questions: IQuestion[] = [
 			{ id: "d", text: "Plovilo je usidreno", correct: false },
 		],
 		explanation:
-			"Stošci spojeni vrhovima (oblik pješčanog sata) znak su ribolova. Plovilo kraće od 20 m smije umjesto njih istaknuti košaru.",
-		ruleRef: "COLREG, pravilo 26",
+			"Stošci spojeni vrhovima (oblik pješčanog sata) znak su ribolova.",
+		ruleRef: "NN 52/25, čl. 29. st. 2. i 3. (COLREG, pravilo 26)",
 		difficulty: 2,
 		source: "original",
 	},

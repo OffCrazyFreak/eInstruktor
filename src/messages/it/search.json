@@ -1,0 +1,12 @@
+{
+	"title": "Cerca",
+	"shortcut": "Ctrl K",
+	"description": "Cerca tra le lezioni e i termini.",
+	"placeholder": "Lezione o termine",
+	"hint": "Scrivi una parola, per esempio ancora, bora o segnale cardinale.",
+	"empty": "Nessun risultato per \"{query}\". Prova con una parola più corta o diversa.",
+	"count": "{count, plural, one {# risultato} other {# risultati}}",
+	"terms": "Termini",
+	"lessons": "Lezioni",
+	"allTerms": "Tutti i termini del glossario"
+}

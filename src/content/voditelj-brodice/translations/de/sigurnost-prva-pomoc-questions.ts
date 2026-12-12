@@ -197,7 +197,7 @@ const questions: IQuestion[] = [
 		options: [
 			{
 				id: "a",
-				text: "In den Gebieten II und I und auf Booten, die nachts schneller als 20 kn fahren",
+				text: "In den Gebieten II und I und auf Booten, die nachts schneller als 20 Knoten fahren",
 				correct: true,
 			},
 			{ id: "b", text: "Nur in Häfen", correct: false },
@@ -205,7 +205,7 @@ const questions: IQuestion[] = [
 			{ id: "d", text: "Nur auf Segelbooten", correct: false },
 		],
 		explanation:
-			"Die Verordnung verlangt eine Weste mit Pfeife und selbsteinschaltendem Licht in den Gebieten II und I und, näher an der Küste, wenn ein Boot nachts schneller als 20 kn fährt.",
+			"Die Verordnung verlangt eine Weste mit Pfeife und selbsteinschaltendem Licht in den Gebieten II und I und, näher an der Küste, wenn ein Boot nachts schneller als 20 Knoten fährt.",
 		ruleRef:
 			"Verordnung über Boote, kleine Fahrzeuge und Yachten (Pravilnik o brodicama, čamcima i jahtama, NN 13/20), Ausrüstungstabelle",
 		difficulty: 3,
@@ -403,7 +403,7 @@ const questions: IQuestion[] = [
 			{ id: "f", text: "Falsch", correct: true },
 		],
 		explanation:
-			"Ein Notsignal ist für ernste Lebensgefahr da. Bei einem Defekt oder leerem Tank ohne unmittelbare Gefahr holst du dir anders Hilfe, zum Beispiel mit einem Dringlichkeitsruf (PAN PAN) oder per Telefon.",
+			"Ein Notsignal ist für ernste Lebensgefahr da. Bei einem Defekt oder leerem Tank ohne unmittelbare Gefahr holst du dir auf andere Weise Hilfe, zum Beispiel mit einem Dringlichkeitsruf (PAN PAN) oder per Telefon.",
 		difficulty: 2,
 		source: "original",
 	},
@@ -620,7 +620,7 @@ const questions: IQuestion[] = [
 		options: [
 			{
 				id: "a",
-				text: "Es aus dem Fahrwasser bringen und auf geeignetem Grund auf Grund setzen, dabei auf die Menschen achten",
+				text: "Es aus dem Fahrwasser bringen und auf geeignetem Untergrund auflaufen lassen, dabei auf die Menschen achten",
 				correct: true,
 			},
 			{
@@ -940,7 +940,7 @@ const questions: IQuestion[] = [
 			},
 		],
 		explanation:
-			"Das sind Anzeichen eines Hitzschlags. Die Person muss so schnell wie möglich abgekühlt werden und bekommt Flüssigkeit, wenn sie bei Bewusstsein ist. Verwirrung bedeutet, dass ärztliche Hilfe nötig ist.",
+			"Das sind Anzeichen eines Hitzschlags. Ruf sofort 112 (auf See auch 195), bring die Person in den Schatten und kühle sie, bis Hilfe kommt.",
 		difficulty: 2,
 		source: "original",
 	},

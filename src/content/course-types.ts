@@ -1,5 +1,6 @@
 import type {
 	IArea,
+	IGlossaryTerm,
 	ILesson,
 	IQuestion,
 	IStudyCard,
@@ -51,6 +52,12 @@ export interface IExamOffice {
 	notes: IExamOfficeNote[];
 }
 
+/** A glossary term as the learner reads it. */
+export interface ICourseTerm extends IGlossaryTerm {
+	/** The Croatian term, in a course in another language where the two differ: the exam and the signs use it. */
+	croatian?: string;
+}
+
 export interface ICourse {
 	slug: string;
 	title: string;
@@ -63,6 +70,7 @@ export interface ICourse {
 	lessons: ILesson[];
 	questions: IQuestion[];
 	studyCards: IStudyCard[];
+	glossary: ICourseTerm[];
 	recurringTopics: IRecurringTopic[];
 	/** Lessons a learner with a driving licence is exempt from at the B exam, so mock exams and readiness leave their questions out. */
 	firstAidLessonSlugs: string[];

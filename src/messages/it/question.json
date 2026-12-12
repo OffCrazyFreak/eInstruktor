@@ -1,0 +1,13 @@
+{
+	"note": {
+		"correctChosen": "La tua risposta, corretta",
+		"correctMissed": "Risposta corretta",
+		"wrongChosen": "La tua risposta, errata"
+	},
+	"correct": "Corretta",
+	"incorrect": "Errata",
+	"rule": "REGOLA",
+	"readLesson": "Leggi la lezione",
+	"selectAll": "Scegli tutte le risposte corrette.",
+	"recurring": "Esce spesso all'esame"
+}

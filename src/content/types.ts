@@ -155,3 +155,16 @@ export interface IStudyCard {
 	ref: string;
 	source: StudyCardSource;
 }
+
+/** One entry of the glossary. A translation keeps `id`, `area` and `lesson`; its `aka` list is its own, because other names differ by language. */
+export interface IGlossaryTerm {
+	/** Kebab-case Croatian term without diacritics; it is the anchor in the page address, so keep it once published. */
+	id: string;
+	area: AreaSlug;
+	term: string;
+	/** Other names and spellings a learner may look for. */
+	aka?: string[];
+	definition: string;
+	/** Slug of the lesson that explains it. */
+	lesson?: string;
+}

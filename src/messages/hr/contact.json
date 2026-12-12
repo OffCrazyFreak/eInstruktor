@@ -1,0 +1,14 @@
+{
+	"title": "Javi nam se",
+	"description": "Nešto ti smeta ili ne radi? Piši nam na e-adresu, čitamo svaku poruku.",
+	"menuLabel": "Podrška",
+	"questionTitle": "Prijavi problem s pitanjem",
+	"questionDescription": "Nešto nije u redu s ovim pitanjem? Piši nam i navedi oznaku pitanja.",
+	"questionId": "Oznaka pitanja",
+	"reportQuestion": "Prijavi problem s pitanjem",
+	"copyEmail": "Kopiraj e-adresu",
+	"emailCopied": "E-adresa je kopirana.",
+	"copyQuestionId": "Kopiraj oznaku pitanja",
+	"questionIdCopied": "Oznaka pitanja je kopirana.",
+	"copyFailed": "Kopiranje nije uspjelo."
+}

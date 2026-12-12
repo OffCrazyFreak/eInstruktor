@@ -1,0 +1,190 @@
+{
+	"shared": {
+		"loading": "Carico la simulazione d'esame"
+	},
+	"start": {
+		"title": "Simulazione d'esame",
+		"historyLink": "Cronologia degli esami",
+		"startButton": "Inizia l'esame",
+		"startNewButton": "Inizia un nuovo esame",
+		"category": {
+			"heading": "Categoria",
+			"title": "Categoria {level}",
+			"learning": "È la categoria che stai studiando.",
+			"detailA": "Solo le basi della navigazione.",
+			"detailB": "Tutte e cinque le materie."
+		},
+		"timer": {
+			"heading": "Tempo",
+			"titles": {
+				"standard": "Standard",
+				"extended": "Esteso",
+				"none": "Senza tempo"
+			},
+			"noneDetail": "Vai al tuo ritmo, l'orologio non corre.",
+			"standardDetail": "{minutes, plural, one {# minuto} other {# minuti}}, come nella nostra simulazione.",
+			"extendedDetail": "{minutes, plural, one {# minuto} other {# minuti}}, tempo doppio."
+		},
+		"rules": {
+			"heading": "Regole",
+			"questionsA": "{count, plural, one {# domanda} other {# domande}} sulle basi della navigazione.",
+			"time": "{minutes, plural, one {# minuto} other {# minuti}}, se non scegli diversamente.",
+			"passA": "Superi l'esame con il {percent}% di risposte corrette, cioè {needed} su {total}.",
+			"questionsB": "{total, plural, one {# domanda} other {# domande}}, {perSubject} per ciascuna delle {subjects} materie, una materia alla volta.",
+			"passB": "Superi una materia con {needed} risposte corrette su {total}, e l'esame solo se superi tutte le materie.",
+			"firstAidExempt": "Hai la patente di guida, quindi il primo soccorso non te lo chiediamo, come all'esame vero.",
+			"navigation": "Puoi tornare a qualsiasi domanda, segnarla per dopo e consegnare l'esame prima della fine.",
+			"simulationNote": "L'esame vero è orale, davanti a una commissione di tre membri, e ogni materia viene valutata a parte. Non esistono un elenco ufficiale né un numero ufficiale di domande, quindi questa è la nostra simulazione."
+		},
+		"practiceHint": {
+			"recommended": "Consigliata quando la tua percentuale di risposte corrette negli esercizi supera il {percent}%.",
+			"reached": "Sei al {percent}%, puoi iniziare.",
+			"current": "Ora sei al {percent}%."
+		},
+		"resume": {
+			"eyebrow": "ESAME IN CORSO · CATEGORIA {level}",
+			"timeUpTitle": "Tempo scaduto",
+			"waitingTitle": "L'esame ti aspetta",
+			"answered": "Risposte date: {answered} su {total}",
+			"timeLeft": "Ancora {time}",
+			"viewResult": "Vedi il risultato",
+			"continue": "Continua l'esame",
+			"timeUpNote": "Se ricominci, questo esame viene consegnato e resta nella cronologia.",
+			"discardNote": "Se ricominci, questo esame viene eliminato."
+		},
+		"newExamDialog": {
+			"title": "Iniziare un nuovo esame?",
+			"description": "Hai un esame in corso, con {answered} risposte su {total}. Se ricominci, quell'esame viene eliminato.",
+			"keep": "Tieni il vecchio esame",
+			"confirm": "Inizia il nuovo"
+		}
+	},
+	"runner": {
+		"backToStart": "Alla simulazione",
+		"missing": {
+			"title": "Questo esame non esiste",
+			"description": "Un esame ancora in corso è salvato solo in questo browser. Forse è stato iniziato su un altro dispositivo o è stato sostituito da un nuovo esame."
+		},
+		"outdated": {
+			"title": "Questo esame non può più continuare",
+			"description": "Nel frattempo abbiamo cambiato le domande, quindi questo esame non è più completo. Abbandonalo e inizia un nuovo esame.",
+			"discard": "Abbandona"
+		},
+		"topBar": {
+			"exit": "Esci dall'esame, le risposte restano salvate",
+			"flag": "Segna la domanda per dopo"
+		},
+		"clock": {
+			"noLimit": "Senza tempo",
+			"label": "Tempo rimasto",
+			"minutesLeft": "{count, plural, =1 {Ancora un minuto.} one {Ancora # minuto.} other {Ancora # minuti.}}"
+		},
+		"subjectHeader": {
+			"position": "MATERIA {number} DI {count}",
+			"single": "UNA MATERIA",
+			"question": "Domanda {number} di {count}"
+		},
+		"actionBar": {
+			"previous": "Indietro",
+			"gridLabel": "Panoramica di tutte le domande",
+			"grid": "Panoramica",
+			"submit": "Consegna",
+			"next": "Avanti"
+		},
+		"grid": {
+			"title": "Panoramica",
+			"description": "Tocca un numero per aprire la domanda.",
+			"answered": "Con risposta",
+			"unanswered": "Senza risposta",
+			"flagged": "Segnate",
+			"cellLabel": "Domanda {number}, {answered, select, yes {con risposta} other {senza risposta}}{flagged, select, yes {, segnata} other {}}",
+			"submit": "Consegna l'esame"
+		},
+		"submitDialog": {
+			"title": "Consegnare l'esame?",
+			"answered": "Risposte date: {answered} su {total}.",
+			"unanswered": "{unanswered, plural, one {# domanda è senza risposta} other {# domande sono senza risposta}}. Una domanda senza risposta conta come errata.",
+			"flagged": "{flagged, plural, one {# domanda è segnata} other {# domande sono segnate}}. Una domanda senza risposta conta come errata.",
+			"unansweredAndFlagged": "{unanswered, plural, one {# domanda è senza risposta} other {# domande sono senza risposta}}, e {flagged, plural, one {# domanda è segnata} other {# domande sono segnate}}. Una domanda senza risposta conta come errata.",
+			"final": "Dopo la consegna le risposte non si possono più cambiare.",
+			"cancel": "Continua l'esame",
+			"confirm": "Consegna l'esame"
+		}
+	},
+	"result": {
+		"running": {
+			"title": "Questo esame è ancora in corso",
+			"description": "Il risultato arriva quando consegni l'esame.",
+			"continue": "Continua l'esame"
+		},
+		"missing": {
+			"title": "Questo risultato non esiste",
+			"descriptionSignedIn": "Il risultato di un altro dispositivo arriva quando i progressi si sincronizzano con l'account.",
+			"descriptionSignedOut": "I risultati sono salvati solo in questo browser.",
+			"back": "Alla simulazione"
+		},
+		"actions": {
+			"reviewMistakes": "Rivedi gli errori",
+			"reviewAll": "Rivedi le domande",
+			"practice": "Agli esercizi",
+			"newExam": "Nuovo esame",
+			"history": "Cronologia degli esami"
+		},
+		"subjects": {
+			"heading": "Per materia",
+			"allPassed": "Tutte superate",
+			"failedCount": "Non superate: {failed} su {total}",
+			"requirementA": "Serve il {percent}%",
+			"requirementB": "Servono {needed} su {total}",
+			"passed": "Superata",
+			"failed": "Non superata"
+		},
+		"simulationNote": "L'esame vero è orale, davanti a una commissione di tre membri, e ogni materia viene valutata a parte. Non esistono un elenco ufficiale né un numero ufficiale di domande, quindi questa è la nostra simulazione.",
+		"verdict": {
+			"eyebrow": "VERBALE DELLA SIMULAZIONE · CATEGORIA {level}",
+			"date": "{date} alle {time}",
+			"dateWithDuration": "{date} alle {time}, durata {minutes} min",
+			"passed": "SUPERATO",
+			"failed": "NON SUPERATO",
+			"correctAnswers": "risposte corrette",
+			"passedA": "Simulazione superata. Ripetila ancora qualche volta prima dell'esame vero.",
+			"passedB": "Tutte le materie sono superate. Ripeti la simulazione ancora qualche volta prima dell'esame vero.",
+			"failedA": "Per superare servono il {percent}% di risposte corrette. Guarda gli errori ed esercitati.",
+			"failedB": "Per superare l'esame bisogna superare ogni materia. Guarda quali ti hanno fermato.",
+			"timeUp": "Tempo scaduto."
+		},
+		"review": {
+			"back": "Risultato",
+			"title": "Revisione dell'esame",
+			"tabsLabel": "Cosa mostrare",
+			"mistakesTab": "Errori ({count})",
+			"allTab": "Tutte le domande ({count})",
+			"noMistakes": "Nessun errore. Ogni domanda è corretta.",
+			"questionNumber": "DOMANDA {number}",
+			"status": {
+				"correct": "Corretta",
+				"wrong": "Errata",
+				"empty": "Senza risposta"
+			}
+		}
+	},
+	"history": {
+		"back": "Simulazione",
+		"title": "Cronologia degli esami",
+		"empty": "Non c'è ancora nessuna simulazione consegnata. Quando ne consegni una, qui vedi la data, il risultato per materia e come migliori.",
+		"firstExam": "Fai il primo esame",
+		"passedCount": "Superate {passed} su {total}.",
+		"savedAccount": "Salvata anche nel tuo account.",
+		"savedBrowser": "Salvata solo in questo browser.",
+		"passed": "Superata",
+		"failed": "Non superata",
+		"subjectsLabel": "Per materia",
+		"subjectStatus": "{subject}, {passed, select, yes {superata} other {non superata}}:",
+		"trend": {
+			"heading": "Andamento",
+			"range": "Ultime {count}, le più vecchie a sinistra",
+			"percent": "{value}%",
+			"summary": "Percentuale di risposte corrette dalla più vecchia alla più recente: {values}."
+		}
+	}
+}
